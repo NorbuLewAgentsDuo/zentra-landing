@@ -1,20 +1,12 @@
 import './globals.css';
 import Script from 'next/script';
 
-// Sora + DM Mono are self-hosted via @font-face in globals.css. The newest
-// design also uses Archivo (the .z-disp display face), which isn't bundled —
-// it's loaded from Google Fonts via the <link> in the layout head below.
-
-// Microsoft Clarity (heatmaps + session analytics). Override/disable in Vercel
-// via NEXT_PUBLIC_CLARITY_ID; loaded after hydration so it never blocks render.
 const clarityId = process.env.NEXT_PUBLIC_CLARITY_ID || 'xfoiggn8mm';
 
-// Production URL drives canonical + Open Graph absolute image URLs.
-// Override in Vercel via NEXT_PUBLIC_SITE_URL. TODO: bake the real domain here.
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://zentra-landing.vercel.app';
-const title = 'Zentra MY: Stop abandoning the leads you already paid for';
+const title = 'Zentra MY · AI Sprint Install for software companies';
 const description =
-  'Done-for-you lead-to-viewing system for Malaysian property agents. Zentra replies on WhatsApp, qualifies, follows up across the full decision cycle, revives your dormant leads, and books the viewing. Five founding implementations.';
+  'In 14 days we message your quiet WhatsApp demo enquiries in small waves, in your tone, answer replies within minutes, and book the warm ones into your calendar. You approve everything before it goes out.';
 
 export const metadata = {
   metadataBase: new URL(siteUrl),
