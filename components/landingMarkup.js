@@ -1,6 +1,6 @@
 // Hand-edited on 17 Dec 2026 for Single Funnel Offer Page v2 (Malaysian software companies on WhatsApp).
 // Static markup preserving the command-board design & CSS hooks; interactivity lives in DesignInteractions.jsx.
-// Every CTA resolves __LEAK_FINDER_URL__ via lib/config.js (https://go.zentramy.com/web).
+// Every CTA resolves __LEAK_FINDER_URL__ via lib/config.js (/leads?niche=software&utm_source=website&utm_medium=referral&utm_campaign=leakfinder).
 
 const markup = `
 <div style="position:relative; background:#050406; min-height:100vh; overflow:hidden;">
