@@ -1,15 +1,12 @@
 import './globals.css';
 import Script from 'next/script';
 
-// Analytics stays off unless a production deployment explicitly supplies an ID.
-const clarityId = process.env.NODE_ENV === 'production' ? process.env.NEXT_PUBLIC_CLARITY_ID : '';
+const clarityId = process.env.NEXT_PUBLIC_CLARITY_ID || 'xfoiggn8mm';
 
-// Production URL drives canonical + Open Graph absolute image URLs.
-// Override in Vercel via NEXT_PUBLIC_SITE_URL. TODO: bake the real domain here.
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://zentra-landing.vercel.app';
-const title = 'Zentra MY | Enquiry-to-Consultation Systems';
+const title = 'Zentra MY · AI Sprint Install for software companies';
 const description =
-  'Zentra helps businesses in Klang Valley qualify enquiries, follow up consistently, coordinate consultations and track attendance.';
+  'In 14 days we message your quiet WhatsApp demo enquiries in small waves, in your tone, answer replies within minutes, and book the warm ones into your calendar. You approve everything before it goes out.';
 
 export const metadata = {
   metadataBase: new URL(siteUrl),
@@ -24,11 +21,13 @@ export const metadata = {
     title,
     description,
     locale: 'en_MY',
+    images: [{ url: '/assets/zentralogo.png', width: 512, height: 512, alt: 'Zentra MY' }],
   },
   twitter: {
-    card: 'summary',
+    card: 'summary_large_image',
     title,
     description,
+    images: ['/assets/zentralogo.png'],
   },
 };
 
@@ -41,6 +40,14 @@ export const viewport = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link
+          href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&display=swap"
+          rel="stylesheet"
+        />
+      </head>
       <body>{children}</body>
       {clarityId ? (
         <Script id="ms-clarity" strategy="afterInteractive">

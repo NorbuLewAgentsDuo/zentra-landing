@@ -1,30 +1,21 @@
-import { siteUrl, whatsappBase } from '@/lib/config';
+import { siteUrl, leakFinderUrl } from '@/lib/config';
 
-// FAQ content mirrors the on-page FAQ section (keep in sync if the copy changes).
 const FAQS = [
   {
-    q: "Isn't this just a chatbot?",
-    a: 'No. A chatbot answers a few canned questions. Zentra is a full lead system: it replies, qualifies, nurtures, alerts you, and shows everything in a live dashboard. The auto-reply is one small part of what you’re getting.',
+    q: 'Will it spam my leads?',
+    a: "No. We message in small waves, in your tone, and nothing goes out that you haven't approved. Anyone can reply STOP.",
   },
   {
-    q: 'Why not just hire an assistant or VA?',
-    a: "A VA sleeps, takes leave, and still can't reply in 60 seconds at 11pm. Zentra runs 24/7, never forgets a follow-up, and costs less than a part-time hire, with none of the managing, training or turnover.",
+    q: 'Do I need new software?',
+    a: 'No. We work with your existing WhatsApp Business number and your old chats or lead list.',
   },
   {
-    q: 'Will it sound robotic to my leads?',
-    a: 'We train it on your listings, your tone and the questions you actually get. Most leads assume they’re chatting with your team, it just happens to reply instantly, every time.',
+    q: 'What does it cost?',
+    a: 'Shown upfront on the page right after your Leak Finder result, before you book.',
   },
   {
-    q: 'Is my WhatsApp and client data safe?',
-    a: 'Yes. It runs on your own number and accounts, your data stays yours, and nothing is shared or sold. You keep full control, and can step into any conversation the moment you want to.',
-  },
-  {
-    q: 'I already pay for respond.io / Wati. Do I scrap it?',
-    a: 'No, we can build on top of it. The tool was never the problem; running it daily is. We take that off your plate entirely and add the outreach, content and dashboard those tools don’t.',
-  },
-  {
-    q: "What's the catch with the 60-second guarantee?",
-    a: 'None. We control reply speed, not you. If we ever miss 60 seconds across a month, that month is free. We can only promise it because the system, not your schedule, does the replying.',
+    q: 'What happens after 14 days?',
+    a: 'You choose a monthly plan to keep it running on every new enquiry, with a Monday report. Or you stop. Nothing bills automatically.',
   },
 ];
 
@@ -34,15 +25,15 @@ export default function StructuredData() {
     '@type': 'ProfessionalService',
     name: 'Zentra MY',
     description:
-      'Done-for-you AI lead system for Malaysian property agents. Every enquiry answered in 60 seconds, qualified, and followed up automatically.',
+      '14-day AI Sprint Install for Malaysian software companies selling through WhatsApp demo ads. Reactivates quiet demo enquiries in small, human-approved waves and books warm replies onto your calendar.',
     url: siteUrl,
     areaServed: { '@type': 'Country', name: 'Malaysia' },
     address: { '@type': 'PostalAddress', addressLocality: 'Kuala Lumpur', addressCountry: 'MY' },
     contactPoint: {
       '@type': 'ContactPoint',
       contactType: 'sales',
-      url: whatsappBase,
-      availableLanguage: ['en', 'ms'],
+      url: leakFinderUrl,
+      availableLanguage: ['en', 'ms', 'zh'],
     },
   };
 
@@ -58,8 +49,14 @@ export default function StructuredData() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(business) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqPage) }} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(business) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqPage) }}
+      />
     </>
   );
 }
