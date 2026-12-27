@@ -158,7 +158,9 @@ export default function WhatsAppFollowUpMalaysiaPage() {
     <div className="z-page">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(structuredData).replace(/</g, '\\u003c'),
+        }}
       />
       <div className="z-ambient" aria-hidden="true" />
 

@@ -2,7 +2,8 @@ import './globals.css';
 import Script from 'next/script';
 import { siteUrl } from '@/lib/config';
 
-const clarityId = process.env.NEXT_PUBLIC_CLARITY_ID || 'xfoiggn8mm';
+const rawClarityId = (process.env.NEXT_PUBLIC_CLARITY_ID || 'xfoiggn8mm').trim();
+const clarityId = /^[a-z0-9]+$/i.test(rawClarityId) ? rawClarityId : '';
 
 const defaultTitle = 'WhatsApp Follow-Up Service Malaysia · Zentra MY (RM997)';
 const description =
