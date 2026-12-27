@@ -99,63 +99,81 @@ const markup = `
 <!-- ===================== THE PROBLEM ===================== -->
 <section id="problem" class="z-section">
   <div class="z-wrap">
-    <div class="reveal z-eyebrow">
-      <span class="z-eyebrow-dot" aria-hidden="true"></span>
-      <span>The problem</span>
-    </div>
-    <h2 class="reveal z-h2" style="max-width:26ch;">No reply doesn&rsquo;t mean no sale.</h2>
-
-    <div class="z-problem-grid">
+    <div class="reveal z-prob-head">
       <div>
-        <p class="reveal z-lead" style="margin-bottom:28px; max-width:52ch;">
-          People ask for your price, get busy, and forget to reply. Their chat sits in your WhatsApp while your team handles new messages &mdash; so nobody follows them up.
-        </p>
-
-        <div class="reveal">
-          <div class="z-problem-row">
-            <span class="z-mono" style="color:var(--accent-soft); font-size:13px; font-weight:500; width:26px; flex-shrink:0; padding-top:2px;">01</span>
-            <div>
-              <h3 style="margin:0 0 4px; font-size:15.5px; font-weight:600; color:#fff;">Unreplied chats get buried fast</h3>
-              <div style="font-size:14px; color:var(--text-muted); line-height:1.6;">New messages push yesterday&rsquo;s customers down your WhatsApp list.</div>
-            </div>
-          </div>
-          <div class="z-problem-row">
-            <span class="z-mono" style="color:var(--accent-soft); font-size:13px; font-weight:500; width:26px; flex-shrink:0; padding-top:2px;">02</span>
-            <div>
-              <h3 style="margin:0 0 4px; font-size:15.5px; font-weight:600; color:#fff;">Mass blasts feel like spam</h3>
-              <div style="font-size:14px; color:var(--text-muted); line-height:1.6;">Polite, personal follow-ups get real replies without annoying customers.</div>
-            </div>
-          </div>
-          <div class="z-problem-row">
-            <span class="z-mono" style="color:var(--accent-soft); font-size:13px; font-weight:500; width:26px; flex-shrink:0; padding-top:2px;">03</span>
-            <div>
-              <h3 style="margin:0 0 4px; font-size:15.5px; font-weight:600; color:#fff;">Slow replies lose ready buyers</h3>
-              <div style="font-size:14px; color:var(--text-muted); line-height:1.6;">When someone replies, we draft the answer quickly for you to approve and book.</div>
-            </div>
-          </div>
+        <div class="z-eyebrow">
+          <span class="z-eyebrow-dot" aria-hidden="true"></span>
+          <span>The problem</span>
         </div>
+        <h2 class="z-h2" style="margin:0; max-width:18ch;">No reply doesn&rsquo;t mean no sale.</h2>
       </div>
+      <p class="z-lead" style="margin:0; max-width:46ch;">
+        People ask for your price, get busy, and forget to reply. Their chat sits in your WhatsApp while your team handles new messages &mdash; so nobody follows them up.
+      </p>
+    </div>
 
-      <div class="reveal z-diag-card">
-        <div class="z-mono" style="font-size:11.5px; letter-spacing:0.14em; text-transform:uppercase; color:var(--accent-soft); margin-bottom:10px;">2-minute check · no charge</div>
-        <h3 style="margin:0 0 8px; font-size:clamp(20px,2vw,24px); color:#fff; font-weight:700; line-height:1.25; letter-spacing:-0.015em;">
-          Find where you lose WhatsApp customers.
-        </h3>
-        <p style="margin:0 0 18px; font-size:14px; color:var(--text-muted); line-height:1.55;">
-          Answer 6 quick questions. We check 5 key areas:
-        </p>
+    <div class="reveal z-prob-strip">
+      <div class="z-prob-col">
+        <span class="z-prob-num">01</span>
+        <h3 class="z-prob-title">Unreplied chats get buried fast</h3>
+        <p class="z-prob-text">New messages push yesterday&rsquo;s customers down your WhatsApp list.</p>
+      </div>
+      <div class="z-prob-col">
+        <span class="z-prob-num">02</span>
+        <h3 class="z-prob-title">Mass blasts feel like spam</h3>
+        <p class="z-prob-text">Polite, personal follow-ups get real replies without annoying customers.</p>
+      </div>
+      <div class="z-prob-col">
+        <span class="z-prob-num">03</span>
+        <h3 class="z-prob-title">Slow replies lose ready buyers</h3>
+        <p class="z-prob-text">When someone replies, we draft the answer quickly for you to approve and book.</p>
+      </div>
+    </div>
+
+    <div class="reveal z-diag-banner">
+      <div class="z-diag-banner-head">
         <div>
-          <div class="z-diag-item"><span class="z-mono" style="color:var(--accent-soft); font-weight:500;">01</span><span><strong style="color:#fff; font-weight:600;">After-hours replies</strong> &mdash; how fast evening messages get answered</span></div>
-          <div class="z-diag-item"><span class="z-mono" style="color:var(--accent-soft); font-weight:500;">02</span><span><strong style="color:#fff; font-weight:600;">Price follow-up</strong> &mdash; what happens after someone stops replying</span></div>
-          <div class="z-diag-item"><span class="z-mono" style="color:var(--accent-soft); font-weight:500;">03</span><span><strong style="color:#fff; font-weight:600;">Customer needs</strong> &mdash; knowing budget and timing before quoting</span></div>
-          <div class="z-diag-item"><span class="z-mono" style="color:var(--accent-soft); font-weight:500;">04</span><span><strong style="color:#fff; font-weight:600;">Team alerts</strong> &mdash; how fast staff know someone is ready to buy</span></div>
-          <div class="z-diag-item"><span class="z-mono" style="color:var(--accent-soft); font-weight:500;">05</span><span><strong style="color:#fff; font-weight:600;">Ad tracking</strong> &mdash; knowing which ad or post brings real bookings</span></div>
+          <div class="z-mono" style="font-size:11.5px; letter-spacing:0.14em; text-transform:uppercase; color:var(--accent-soft); margin-bottom:8px;">2-minute check · no charge</div>
+          <h3 style="margin:0 0 6px; font-size:clamp(21px,2.2vw,26px); color:#fff; font-weight:700; line-height:1.22; letter-spacing:-0.015em;">
+            Find where you lose WhatsApp customers.
+          </h3>
+          <p style="margin:0; font-size:14.5px; color:var(--text-muted); line-height:1.55;">
+            Answer 6 quick questions. We check 5 key areas:
+          </p>
         </div>
-        <a href="__LEAK_FINDER_URL__" class="z-btn-primary" style="width:100%;">
+        <a href="__LEAK_FINDER_URL__" class="z-btn-primary" style="flex-shrink:0;">
           Find your leak (2 minutes)
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
         </a>
       </div>
+
+      <ol class="z-diag-strip" aria-label="Five key areas checked">
+        <li class="z-diag-step">
+          <span class="z-diag-step-num">01</span>
+          <strong class="z-diag-step-title">After-hours replies</strong>
+          <span class="z-diag-step-text">How fast evening messages get answered</span>
+        </li>
+        <li class="z-diag-step">
+          <span class="z-diag-step-num">02</span>
+          <strong class="z-diag-step-title">Price follow-up</strong>
+          <span class="z-diag-step-text">What happens after someone stops replying</span>
+        </li>
+        <li class="z-diag-step">
+          <span class="z-diag-step-num">03</span>
+          <strong class="z-diag-step-title">Customer needs</strong>
+          <span class="z-diag-step-text">Knowing budget and timing before quoting</span>
+        </li>
+        <li class="z-diag-step">
+          <span class="z-diag-step-num">04</span>
+          <strong class="z-diag-step-title">Team alerts</strong>
+          <span class="z-diag-step-text">How fast staff know someone is ready to buy</span>
+        </li>
+        <li class="z-diag-step">
+          <span class="z-diag-step-num">05</span>
+          <strong class="z-diag-step-title">Ad tracking</strong>
+          <span class="z-diag-step-text">Knowing which ad or post brings real bookings</span>
+        </li>
+      </ol>
     </div>
   </div>
 </section>
