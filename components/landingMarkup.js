@@ -400,17 +400,8 @@ const markup = `
             <span class="z-ftab-pill">01 · Save hours every day</span>
             <p><strong style="color:#fff; font-weight:600;">Stop replying to the same questions at 11 pm.</strong> Approve replies while training the AI on your prices, then switch on 24/7 Autopilot once you trust it.</p>
           </div>
-          <div class="z-app-chrome">
-            <div class="z-app-brand">
-              <span class="z-app-dot" aria-hidden="true"></span>
-              <span>Zentra MY</span>
-              <span class="z-app-sep">/</span>
-              <span class="z-app-path">Zen AI &rsaquo; Approvals &amp; Autopilot</span>
-            </div>
-            <span class="z-app-example-tag">Real app · Example data</span>
-          </div>
           <div class="z-app-shot-wrap">
-            <img src="/assets/app/feature-01-approvals.png" alt="Zentra MY Zen AI screen showing Approve first, Auto plus review, and Full auto modes beside the Approval Queue with a drafted WhatsApp reply" width="1280" height="800" class="z-app-shot" loading="eager">
+            <img src="/assets/app/feature-01-approvals.png" alt="Zentra MY Zen AI screen showing Approve first, Auto plus review, and Full auto modes beside the Approval Queue with a drafted WhatsApp reply" width="809" height="560" class="z-app-shot" loading="eager">
           </div>
           <div class="z-app-caption">
             <span class="z-app-caption-label">SHOWN HERE</span>
@@ -424,17 +415,8 @@ const markup = `
             <span class="z-ftab-pill">02 · Close hot buyers faster</span>
             <p><strong style="color:#fff; font-weight:600;">Stop scrolling through 200 WhatsApp chats.</strong> See only ready buyers and urgent replies in one short daily list &mdash; plus instant Telegram &amp; WhatsApp alerts.</p>
           </div>
-          <div class="z-app-chrome">
-            <div class="z-app-brand">
-              <span class="z-app-dot" aria-hidden="true"></span>
-              <span>Zentra MY</span>
-              <span class="z-app-sep">/</span>
-              <span class="z-app-path">Dashboard &rsaquo; Needs you today</span>
-            </div>
-            <span class="z-app-example-tag">Real app · Example data</span>
-          </div>
           <div class="z-app-shot-wrap">
-            <img src="/assets/app/feature-02-needs-you.png" alt="Zentra MY Dashboard showing Bookings today, Hot buyers, Replies by Zen, and the Needs you today priority list with Reply Now alerts" width="1280" height="800" class="z-app-shot" loading="lazy">
+            <img src="/assets/app/feature-02-needs-you.png" alt="Zentra MY Needs you today priority list showing Reply Now buyers, today's bookings, and follow-ups" width="819" height="448" class="z-app-shot" loading="lazy">
           </div>
           <div class="z-app-caption">
             <span class="z-app-caption-label">SHOWN HERE</span>
@@ -448,17 +430,8 @@ const markup = `
             <span class="z-ftab-pill">03 · Win back quiet chats</span>
             <p><strong style="color:#fff; font-weight:600;">Turn quiet chats into bookings without spam or surprise bills.</strong> Sends polite follow-ups a few at a time (15/day Starter, 50/day Growth) with upfront fee estimates and instant STOP.</p>
           </div>
-          <div class="z-app-chrome">
-            <div class="z-app-brand">
-              <span class="z-app-dot" aria-hidden="true"></span>
-              <span>Zentra MY</span>
-              <span class="z-app-sep">/</span>
-              <span class="z-app-path">Outreach &rsaquo; Paced Follow-Ups</span>
-            </div>
-            <span class="z-app-example-tag">Real app · Example data</span>
-          </div>
           <div class="z-app-shot-wrap">
-            <img src="/assets/app/feature-03-followups.png" alt="Zentra MY Outreach screen showing recipient filters, approved WhatsApp follow-up template preview with STOP opt-out, and upfront Meta fee estimate" width="1280" height="800" class="z-app-shot" loading="lazy">
+            <img src="/assets/app/feature-03-followups.png" alt="Zentra MY Outreach screen showing recipient filters, approved WhatsApp follow-up template preview with STOP opt-out, and upfront Meta fee estimate" width="783" height="490" class="z-app-shot" loading="lazy">
           </div>
           <div class="z-app-caption">
             <span class="z-app-caption-label">SHOWN HERE</span>
@@ -472,17 +445,8 @@ const markup = `
             <span class="z-ftab-pill">04 · Stay in full control</span>
             <p><strong style="color:#fff; font-weight:600;">AI never talks over your team or invents discounts.</strong> Reply on WhatsApp and AI steps back for 24 hours &mdash; and always asks before quoting off-list prices.</p>
           </div>
-          <div class="z-app-chrome">
-            <div class="z-app-brand">
-              <span class="z-app-dot" aria-hidden="true"></span>
-              <span>Zentra MY</span>
-              <span class="z-app-sep">/</span>
-              <span class="z-app-path">Inbox &rsaquo; Live Guardrails</span>
-            </div>
-            <span class="z-app-example-tag">Real app · Example data</span>
-          </div>
           <div class="z-app-shot-wrap">
-            <img src="/assets/app/feature-04-inbox.png" alt="Zentra MY Inbox showing an off-list discount handed over to the team with Auto-reply silenced, Hot label, and customer tags" width="1280" height="800" class="z-app-shot" loading="lazy">
+            <img src="/assets/app/feature-04-inbox.png" alt="Zentra MY Inbox showing an off-list discount handed over to the team with Auto-reply silenced, Hot label, and customer tags" width="601" height="579" class="z-app-shot" loading="lazy">
           </div>
           <div class="z-app-caption">
             <span class="z-app-caption-label">SHOWN HERE</span>
@@ -496,17 +460,8 @@ const markup = `
             <span class="z-ftab-pill">05 · No repeating yourself</span>
             <p><strong style="color:#fff; font-weight:600;">Answer new questions once, never 50 times.</strong> New questions land in &ldquo;Didn&rsquo;t Know&rdquo; for one quick answer &mdash; replies in EN, BM, or 中文 and reads voice notes into text.</p>
           </div>
-          <div class="z-app-chrome">
-            <div class="z-app-brand">
-              <span class="z-app-dot" aria-hidden="true"></span>
-              <span>Zentra MY</span>
-              <span class="z-app-sep">/</span>
-              <span class="z-app-path">Zen AI &rsaquo; Brain</span>
-            </div>
-            <span class="z-app-example-tag">Real app · Example data</span>
-          </div>
           <div class="z-app-shot-wrap">
-            <img src="/assets/app/feature-05-brain.png" alt="Zentra MY Zen AI Brain screen showing Customers asked Zen didn't know questions in English and BM, document upload, and saved objection rules" width="1280" height="800" class="z-app-shot" loading="lazy">
+            <img src="/assets/app/feature-05-brain.png" alt="Zentra MY Zen AI Brain screen showing Customers asked Zen didn't know questions in English and BM, document upload, and saved objection rules" width="819" height="570" class="z-app-shot" loading="lazy">
           </div>
           <div class="z-app-caption">
             <span class="z-app-caption-label">SHOWN HERE</span>
@@ -520,17 +475,8 @@ const markup = `
             <span class="z-ftab-pill">06 · Know what brings sales</span>
             <p><strong style="color:#fff; font-weight:600;">Your whole team on one number, plus clear weekly proof.</strong> Auto Hot/Warm/Cold sorting, Monday Telegram report, and Growth tracks which ad brought each booking.</p>
           </div>
-          <div class="z-app-chrome">
-            <div class="z-app-brand">
-              <span class="z-app-dot" aria-hidden="true"></span>
-              <span>Zentra MY</span>
-              <span class="z-app-sep">/</span>
-              <span class="z-app-path">Dashboard &rsaquo; Monday Report &amp; Conversion</span>
-            </div>
-            <span class="z-app-example-tag">Real app · Example data</span>
-          </div>
           <div class="z-app-shot-wrap">
-            <img src="/assets/app/feature-06-report.png" alt="Zentra MY Dashboard showing the weekly Monday report with appointments booked and time saved alongside the Conversion funnel and By Source ad tracking table" width="1280" height="800" class="z-app-shot" loading="lazy">
+            <img src="/assets/app/feature-06-report.png" alt="Zentra MY Dashboard showing the weekly Monday report with appointments booked and time saved alongside the Conversion funnel and By Source ad tracking table" width="819" height="570" class="z-app-shot" loading="lazy">
           </div>
           <div class="z-app-caption">
             <span class="z-app-caption-label">SHOWN HERE</span>

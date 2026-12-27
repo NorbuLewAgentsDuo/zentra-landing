@@ -261,7 +261,7 @@ a, button, [role="button"] { touch-action: manipulation; }
 .z-section {
   position: relative;
   z-index: 1;
-  padding: clamp(64px, 8vw, 108px) clamp(18px, 5vw, 40px);
+  padding: clamp(88px, 10.5vw, 136px) clamp(20px, 5vw, 44px);
   border-top: 1px solid var(--border);
 }
 
@@ -308,8 +308,8 @@ a, button, [role="button"] { touch-action: manipulation; }
   justify-content: space-between;
   align-items: flex-end;
   flex-wrap: wrap;
-  gap: 16px 32px;
-  margin-bottom: clamp(32px, 4vw, 48px);
+  gap: 20px 40px;
+  margin-bottom: clamp(42px, 5vw, 64px);
 }
 
 /* --- buttons & links --- */
@@ -541,7 +541,7 @@ a, button, [role="button"] { touch-action: manipulation; }
 .z-hero {
   position: relative;
   z-index: 1;
-  padding: clamp(104px, 11vw, 134px) clamp(18px, 5vw, 40px) clamp(60px, 7vw, 92px);
+  padding: clamp(118px, 12vw, 152px) clamp(20px, 5vw, 44px) clamp(84px, 9.5vw, 124px);
 }
 
 .z-hero-grid {
@@ -745,9 +745,9 @@ a, button, [role="button"] { touch-action: manipulation; }
   display: flex;
   align-items: flex-end;
   justify-content: space-between;
-  gap: 20px 44px;
+  gap: 24px 48px;
   flex-wrap: wrap;
-  margin-bottom: clamp(30px, 4vw, 44px);
+  margin-bottom: clamp(40px, 5vw, 60px);
 }
 
 .z-prob-strip {
@@ -755,11 +755,11 @@ a, button, [role="button"] { touch-action: manipulation; }
   grid-template-columns: repeat(3, minmax(0, 1fr));
   border-top: 1px solid var(--border-strong);
   border-bottom: 1px solid var(--border);
-  margin-bottom: clamp(28px, 4vw, 42px);
+  margin-bottom: clamp(40px, 5vw, 60px);
 }
 
 .z-prob-col {
-  padding: clamp(22px, 3vw, 32px) clamp(18px, 2.5vw, 28px);
+  padding: clamp(28px, 3.6vw, 40px) clamp(20px, 2.8vw, 32px);
 }
 
 .z-prob-col:first-child {
@@ -803,7 +803,7 @@ a, button, [role="button"] { touch-action: manipulation; }
   background: linear-gradient(135deg, rgba(0, 33, 243, 0.16) 0%, rgba(13, 13, 26, 0.94) 55%, rgba(11, 10, 22, 0.98) 100%);
   border: 1px solid rgba(164, 180, 255, 0.34);
   border-radius: 18px;
-  padding: clamp(24px, 3.4vw, 36px);
+  padding: clamp(28px, 3.8vw, 44px);
   box-shadow: 0 26px 64px -32px rgba(0, 33, 243, 0.52);
 }
 
@@ -811,10 +811,10 @@ a, button, [role="button"] { touch-action: manipulation; }
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 18px 28px;
+  gap: 20px 32px;
   flex-wrap: wrap;
-  padding-bottom: 22px;
-  margin-bottom: 22px;
+  padding-bottom: 26px;
+  margin-bottom: 26px;
   border-bottom: 1px solid rgba(164, 180, 255, 0.18);
 }
 
@@ -824,17 +824,17 @@ a, button, [role="button"] { touch-action: manipulation; }
   padding: 0;
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 14px;
+  gap: 16px;
 }
 
 .z-diag-step {
   background: rgba(5, 4, 12, 0.56);
   border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 12px;
-  padding: 14px 14px 16px;
+  padding: 18px 16px 20px;
   display: flex;
   flex-direction: column;
-  gap: 5px;
+  gap: 7px;
 }
 
 .z-diag-step-num {
@@ -903,10 +903,10 @@ a, button, [role="button"] { touch-action: manipulation; }
 .z-stack {
   list-style: none;
   margin: 0;
-  padding: 0 0 44px;
+  padding: 0 0 68px;
   display: flex;
   flex-direction: column;
-  gap: 28px;
+  gap: 36px;
 }
 
 .z-stack-card {
@@ -1142,15 +1142,15 @@ a, button, [role="button"] { touch-action: manipulation; }
 /* --- inside the Zentra MY app (#features WATI-style tabbed showcase) --- */
 .z-showcase {
   display: grid;
-  grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.32fr);
-  gap: clamp(20px, 3vw, 34px);
+  grid-template-columns: minmax(0, 0.68fr) minmax(0, 1.42fr);
+  gap: clamp(28px, 4vw, 48px);
   align-items: start;
 }
 
 .z-showcase-tabs {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 12px;
 }
 
 .z-ftab {
@@ -1161,11 +1161,11 @@ a, button, [role="button"] { touch-action: manipulation; }
   border: 1px solid var(--border);
   border-left: 3px solid transparent;
   border-radius: 14px;
-  padding: 15px 18px;
+  padding: 17px 20px;
   cursor: pointer;
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 7px;
   color: inherit;
   font: inherit;
   touch-action: manipulation;
@@ -1275,55 +1275,9 @@ a, button, [role="button"] { touch-action: manipulation; }
   color: var(--text-body);
 }
 
-.z-app-chrome {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  flex-wrap: wrap;
-  padding: 13px 18px;
-  background: #101222;
-  border-bottom: 1px solid var(--border);
-}
-
-.z-app-brand {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  font-family: 'DM Mono', monospace;
-  font-size: 12px;
-  color: #ffffff;
-}
-
-.z-app-dot {
-  width: 9px;
-  height: 9px;
-  border-radius: 999px;
-  background: #0021F3;
-  box-shadow: 0 0 12px rgba(0, 33, 243, 0.9);
-  flex-shrink: 0;
-}
-
-.z-app-sep {
-  color: var(--text-muted);
-}
-
-.z-app-path {
-  color: var(--accent-soft);
-}
-
-.z-app-example-tag {
-  font-family: 'DM Mono', monospace;
-  font-size: 10.5px;
-  letter-spacing: 0.06em;
-  color: var(--text-muted);
-  border: 1px solid var(--border);
-  padding: 3px 8px;
-  border-radius: 999px;
-}
-
 .z-app-shot-wrap {
-  background: #080911;
+  background: #090a14;
+  padding: clamp(10px, 1.4vw, 18px);
   line-height: 0;
 }
 
@@ -1331,20 +1285,18 @@ a, button, [role="button"] { touch-action: manipulation; }
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 16 / 10;
-  object-fit: cover;
-  object-position: top left;
+  border-radius: 10px;
 }
 
 .z-app-caption {
   display: flex;
   align-items: center;
-  gap: 10px;
-  padding: 13px 18px;
+  gap: 12px;
+  padding: 16px 20px;
   background: rgba(0, 33, 243, 0.14);
   border-top: 1px solid rgba(164, 180, 255, 0.24);
-  font-size: 13px;
-  line-height: 1.45;
+  font-size: 13.5px;
+  line-height: 1.5;
   color: #ffffff;
 }
 
@@ -1455,7 +1407,7 @@ a, button, [role="button"] { touch-action: manipulation; }
 }
 
 .z-pricing-divider {
-  margin: 34px 0 18px;
+  margin: 46px 0 24px;
   font-family: 'DM Mono', monospace;
   font-size: 12.5px;
   letter-spacing: 0.1em;
@@ -1466,7 +1418,7 @@ a, button, [role="button"] { touch-action: manipulation; }
 .z-pricing-tiers {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 18px;
+  gap: 24px;
   align-items: stretch;
 }
 
@@ -1699,7 +1651,7 @@ a, button, [role="button"] { touch-action: manipulation; }
 .z-final-cta {
   position: relative;
   z-index: 1;
-  padding: clamp(72px, 9vw, 118px) clamp(18px, 5vw, 40px);
+  padding: clamp(92px, 11vw, 144px) clamp(20px, 5vw, 44px);
   border-top: 1px solid var(--border);
   text-align: center;
   overflow: hidden;
