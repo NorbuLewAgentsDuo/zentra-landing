@@ -107,6 +107,50 @@ export default function DesignInteractions() {
       cleanups.push(() => b.removeEventListener('click', onFaq));
     });
 
+    // --- Feature showcase tabs (click + keyboard Arrow/Home/End navigation) ---
+    document.querySelectorAll('[data-feat-showcase]').forEach((root) => {
+      const tabs = Array.from(root.querySelectorAll('[data-feat-tab]'));
+      const panels = Array.from(root.querySelectorAll('[data-feat-panel]'));
+      if (!tabs.length || !panels.length) return;
+
+      const activate = (id, moveFocus = false) => {
+        tabs.forEach((tab) => {
+          const on = tab.getAttribute('data-feat-tab') === id;
+          tab.classList.toggle('is-active', on);
+          tab.setAttribute('aria-selected', on ? 'true' : 'false');
+          tab.setAttribute('tabindex', on ? '0' : '-1');
+          if (on && moveFocus) tab.focus();
+        });
+        panels.forEach((panel) => {
+          const on = panel.getAttribute('data-feat-panel') === id;
+          panel.classList.toggle('is-active', on);
+          if (on) panel.removeAttribute('hidden');
+          else panel.setAttribute('hidden', '');
+        });
+      };
+
+      tabs.forEach((tab, idx) => {
+        const onClick = () => activate(tab.getAttribute('data-feat-tab'));
+        const onKey = (e) => {
+          let next = null;
+          if (e.key === 'ArrowDown' || e.key === 'ArrowRight') next = (idx + 1) % tabs.length;
+          else if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') next = (idx - 1 + tabs.length) % tabs.length;
+          else if (e.key === 'Home') next = 0;
+          else if (e.key === 'End') next = tabs.length - 1;
+          if (next !== null) {
+            e.preventDefault();
+            activate(tabs[next].getAttribute('data-feat-tab'), true);
+          }
+        };
+        tab.addEventListener('click', onClick);
+        tab.addEventListener('keydown', onKey);
+        cleanups.push(() => {
+          tab.removeEventListener('click', onClick);
+          tab.removeEventListener('keydown', onKey);
+        });
+      });
+    });
+
     // --- scroll-spy: highlight active section in the nav ---
     const navLinks = Array.from(document.querySelectorAll('.z-nav-links a[href^="#"]'));
     if ('IntersectionObserver' in window && navLinks.length) {

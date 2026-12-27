@@ -309,77 +309,418 @@ const markup = `
       <span>Inside the Zentra MY app · Main features</span>
     </div>
     <div class="reveal z-section-head">
-      <h2 class="z-h2" style="margin:0; max-width:24ch;">What each feature does for your business.</h2>
+      <h2 class="z-h2" style="margin:0; max-width:24ch;">See every feature inside the app.</h2>
       <p style="font-size:15px; line-height:1.62; color:var(--text-body); max-width:46ch; margin:0;">
-        Every feature is built to save your team time, protect your WhatsApp number, and bring back bookings without complex software.
+        Tap any feature to see where it lives in Zentra MY and how it saves your team time, protects your WhatsApp number, and brings back bookings.
       </p>
     </div>
 
-    <div class="reveal z-feat-grid">
-      <div class="z-feat-card">
-        <div class="z-feat-head">
-          <div class="z-feat-icon" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 7h7l-5.5 4.2L18.5 21 12 16.8 5.5 21l2-7.8L2 9h7z"/></svg>
-          </div>
-          <span class="z-feat-benefit">Save hours every day</span>
-        </div>
-        <h3 class="z-card-title">24/7 AI Replies (Approval &rarr; Autopilot)</h3>
-        <p class="z-card-text"><strong style="color:#fff; font-weight:600;">Helps you stop replying to the same questions at 11 pm.</strong> Start by approving replies while we train the AI on your prices, then switch on 24/7 Autopilot once you trust it.</p>
+    <!-- WATI-style interactive tabbed feature showcase.
+         To swap any panel with a real scrubbed PNG later, place images in public/assets/app/
+         and replace the inner .z-app-screen markup inside the matching [data-feat-panel]. -->
+    <div class="reveal z-showcase" data-feat-showcase>
+      <div class="z-showcase-tabs" role="tablist" aria-label="Zentra MY main features">
+        <button type="button" class="z-ftab is-active" role="tab" id="ftab-1" aria-selected="true" aria-controls="fpanel-1" data-feat-tab="1">
+          <span class="z-ftab-top">
+            <span class="z-ftab-num">01</span>
+            <span class="z-ftab-pill">Save hours every day</span>
+          </span>
+          <span class="z-ftab-title">24/7 AI Replies (Approval &rarr; Autopilot)</span>
+          <span class="z-ftab-desc"><strong style="color:#fff; font-weight:600;">Stop replying to the same questions at 11 pm.</strong> Approve replies while training the AI on your prices, then switch on 24/7 Autopilot once you trust it.</span>
+        </button>
+
+        <button type="button" class="z-ftab" role="tab" id="ftab-2" aria-selected="false" aria-controls="fpanel-2" tabindex="-1" data-feat-tab="2">
+          <span class="z-ftab-top">
+            <span class="z-ftab-num">02</span>
+            <span class="z-ftab-pill">Close hot buyers faster</span>
+          </span>
+          <span class="z-ftab-title">&ldquo;Needs You Today&rdquo; &amp; Instant Alerts</span>
+          <span class="z-ftab-desc"><strong style="color:#fff; font-weight:600;">Stop scrolling through 200 WhatsApp chats.</strong> See only ready buyers and urgent replies in one short daily list &mdash; plus instant Telegram &amp; WhatsApp alerts.</span>
+        </button>
+
+        <button type="button" class="z-ftab" role="tab" id="ftab-3" aria-selected="false" aria-controls="fpanel-3" tabindex="-1" data-feat-tab="3">
+          <span class="z-ftab-top">
+            <span class="z-ftab-num">03</span>
+            <span class="z-ftab-pill">Win back quiet chats</span>
+          </span>
+          <span class="z-ftab-title">Paced Follow-Ups &amp; Fee Guard</span>
+          <span class="z-ftab-desc"><strong style="color:#fff; font-weight:600;">Turn quiet chats into bookings without spam or surprise bills.</strong> Sends polite follow-ups a few at a time (15/day Starter, 50/day Growth) with upfront fee estimates and instant STOP.</span>
+        </button>
+
+        <button type="button" class="z-ftab" role="tab" id="ftab-4" aria-selected="false" aria-controls="fpanel-4" tabindex="-1" data-feat-tab="4">
+          <span class="z-ftab-top">
+            <span class="z-ftab-num">04</span>
+            <span class="z-ftab-pill">Stay in full control</span>
+          </span>
+          <span class="z-ftab-title">Auto-Pause &amp; Price Protection</span>
+          <span class="z-ftab-desc"><strong style="color:#fff; font-weight:600;">AI never talks over your team or invents discounts.</strong> Reply on WhatsApp and AI steps back for 24 hours &mdash; and always asks before quoting off-list prices.</span>
+        </button>
+
+        <button type="button" class="z-ftab" role="tab" id="ftab-5" aria-selected="false" aria-controls="fpanel-5" tabindex="-1" data-feat-tab="5">
+          <span class="z-ftab-top">
+            <span class="z-ftab-num">05</span>
+            <span class="z-ftab-pill">No repeating yourself</span>
+          </span>
+          <span class="z-ftab-title">Price-List Brain, EN/BM/中文 &amp; Voice</span>
+          <span class="z-ftab-desc"><strong style="color:#fff; font-weight:600;">Answer new questions once, never 50 times.</strong> New questions land in &ldquo;Didn&rsquo;t Know&rdquo; for one quick answer &mdash; replies in EN, BM, or 中文 and reads voice notes into text.</span>
+        </button>
+
+        <button type="button" class="z-ftab" role="tab" id="ftab-6" aria-selected="false" aria-controls="fpanel-6" tabindex="-1" data-feat-tab="6">
+          <span class="z-ftab-top">
+            <span class="z-ftab-num">06</span>
+            <span class="z-ftab-pill">Know what brings sales</span>
+          </span>
+          <span class="z-ftab-title">Team Inbox, Monday Report &amp; Ads</span>
+          <span class="z-ftab-desc"><strong style="color:#fff; font-weight:600;">Your whole team on one number, plus clear weekly proof.</strong> Auto Hot/Warm/Cold sorting, Monday Telegram report, and Growth tracks which ad brought each booking.</span>
+        </button>
       </div>
 
-      <div class="z-feat-card">
-        <div class="z-feat-head">
-          <div class="z-feat-icon" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+      <div class="z-showcase-stage">
+        <!-- PANEL 1: Approval -> Autopilot -->
+        <div class="z-app-window is-active" role="tabpanel" id="fpanel-1" aria-labelledby="ftab-1" data-feat-panel="1">
+          <div class="z-app-mobile-summary">
+            <span class="z-ftab-pill">01 · Save hours every day</span>
+            <p><strong style="color:#fff; font-weight:600;">Stop replying to the same questions at 11 pm.</strong> Approve replies while training the AI on your prices, then switch on 24/7 Autopilot once you trust it.</p>
           </div>
-          <span class="z-feat-benefit">Close hot buyers faster</span>
-        </div>
-        <h3 class="z-card-title">&ldquo;Needs You Today&rdquo; List &amp; Instant Alerts</h3>
-        <p class="z-card-text"><strong style="color:#fff; font-weight:600;">Helps you stop scrolling through 200 WhatsApp chats.</strong> See only ready buyers and pending replies in one short daily list &mdash; plus instant Telegram &amp; WhatsApp alerts when someone is ready to buy.</p>
-      </div>
+          <div class="z-app-chrome">
+            <div class="z-app-brand">
+              <span class="z-app-dot" aria-hidden="true"></span>
+              <span>Zentra MY</span>
+              <span class="z-app-sep">/</span>
+              <span class="z-app-path">Zen AI &rsaquo; Approvals</span>
+            </div>
+            <span class="z-app-example-tag">Example view · CoolAir Servicing</span>
+          </div>
 
-      <div class="z-feat-card">
-        <div class="z-feat-head">
-          <div class="z-feat-icon" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-          </div>
-          <span class="z-feat-benefit">Win back quiet chats</span>
-        </div>
-        <h3 class="z-card-title">Smart Paced Follow-Ups &amp; Fee Guard</h3>
-        <p class="z-card-text"><strong style="color:#fff; font-weight:600;">Helps you turn quiet enquiries into bookings without spam or surprise bills.</strong> Sends polite follow-ups a few at a time (15/day Starter, 50/day Growth) with instant STOP opt-out and daily cost caps.</p>
-      </div>
+          <div class="z-app-screen">
+            <div class="z-ui-bar">
+              <div>
+                <div class="z-ui-title">Approval Queue <span class="z-ui-muted">(1 of 3)</span></div>
+                <div class="z-ui-sub">Farah A. &middot; WhatsApp &middot; <span class="z-ui-chip z-ui-chip-hot">HOT</span></div>
+              </div>
+              <div class="z-ui-mode-switch" aria-label="Mode progression">
+                <span class="z-ui-mode is-on">Approval</span>
+                <span class="z-ui-mode-arrow">&rarr;</span>
+                <span class="z-ui-mode">24/7 Autopilot</span>
+              </div>
+            </div>
 
-      <div class="z-feat-card">
-        <div class="z-feat-head">
-          <div class="z-feat-icon" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
-          </div>
-          <span class="z-feat-benefit">Stay in full control</span>
-        </div>
-        <h3 class="z-card-title">Auto-Pause &amp; Price Protection</h3>
-        <p class="z-card-text"><strong style="color:#fff; font-weight:600;">Helps you avoid AI talking over your team or quoting wrong prices.</strong> When your staff replies in WhatsApp, AI steps back for 24 hours &mdash; and always asks before quoting off-list prices.</p>
-      </div>
+            <div class="z-ui-chat-in">
+              <div class="z-ui-bubble-meta">Customer &middot; 10:42 PM</div>
+              <div>Hi, how much to service 3 aircond units in PJ? Saturday morning ok?</div>
+            </div>
 
-      <div class="z-feat-card">
-        <div class="z-feat-head">
-          <div class="z-feat-icon" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            <div class="z-ui-highlight">
+              <div class="z-ui-callout-row">
+                <span class="z-ui-callout-badge">1. AI writes reply in your tone</span>
+                <span class="z-ui-muted">From your price list</span>
+              </div>
+              <div class="z-ui-reply-box">
+                Hi Farah! Chemical wash for 3 units is RM420 (RM140/unit). Saturday 10:00 am is open &mdash; would you like me to lock in that slot for you?
+              </div>
+              <div class="z-ui-actions">
+                <span class="z-ui-btn-primary">Approve &amp; send</span>
+                <span class="z-ui-btn-ghost">Edit reply</span>
+                <span class="z-ui-btn-ghost">Skip</span>
+              </div>
+            </div>
           </div>
-          <span class="z-feat-benefit">No repeating yourself</span>
-        </div>
-        <h3 class="z-card-title">Price-List Brain, EN/BM/中文 &amp; Voice Notes</h3>
-        <p class="z-card-text"><strong style="color:#fff; font-weight:600;">Helps you answer new questions once, never 50 times.</strong> Upload your price list once; new questions land in &ldquo;Didn&rsquo;t Know&rdquo; for one quick answer &mdash; replies in English, BM, or 中文 and reads voice notes into text.</p>
-      </div>
 
-      <div class="z-feat-card">
-        <div class="z-feat-head">
-          <div class="z-feat-icon" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          <div class="z-app-caption">
+            <span class="z-app-caption-label">SHOWN HERE</span>
+            <span>Review &amp; edit AI replies at the start, then turn on 24/7 Autopilot whenever you&rsquo;re ready.</span>
           </div>
-          <span class="z-feat-benefit">Know what brings sales</span>
         </div>
-        <h3 class="z-card-title">Team Inbox, Monday Report &amp; Ad Tracking</h3>
-        <p class="z-card-text"><strong style="color:#fff; font-weight:600;">Helps your whole team work on your existing WhatsApp number and see what brings bookings.</strong> Auto Hot/Warm/Cold sorting, weekly Monday report, and Growth tracks which Facebook or Instagram ad brought each booking.</p>
+
+        <!-- PANEL 2: Needs You Today & Alerts -->
+        <div class="z-app-window" role="tabpanel" id="fpanel-2" aria-labelledby="ftab-2" hidden data-feat-panel="2">
+          <div class="z-app-mobile-summary">
+            <span class="z-ftab-pill">02 · Close hot buyers faster</span>
+            <p><strong style="color:#fff; font-weight:600;">Stop scrolling through 200 WhatsApp chats.</strong> See only ready buyers and urgent replies in one short daily list &mdash; plus instant Telegram &amp; WhatsApp alerts.</p>
+          </div>
+          <div class="z-app-chrome">
+            <div class="z-app-brand">
+              <span class="z-app-dot" aria-hidden="true"></span>
+              <span>Zentra MY</span>
+              <span class="z-app-sep">/</span>
+              <span class="z-app-path">Dashboard &rsaquo; Needs you today</span>
+            </div>
+            <span class="z-app-example-tag">Example view · CoolAir Servicing</span>
+          </div>
+
+          <div class="z-app-screen">
+            <div class="z-ui-bar">
+              <div>
+                <div class="z-ui-title">Needs you today</div>
+                <div class="z-ui-sub">2 waiting on a reply &middot; 1 booking today</div>
+              </div>
+              <div class="z-ui-big-num">3</div>
+            </div>
+
+            <div class="z-ui-list">
+              <div class="z-ui-row z-ui-row-urgent">
+                <div class="z-ui-row-top">
+                  <span class="z-ui-row-name">Farah A.</span>
+                  <span class="z-ui-chip z-ui-chip-hot">REPLY NOW</span>
+                  <span class="z-ui-muted">2m ago</span>
+                </div>
+                <div class="z-ui-row-note">Ready to confirm 3 units Saturday 10am &mdash; asked for deposit details.</div>
+              </div>
+
+              <div class="z-ui-row z-ui-row-urgent">
+                <div class="z-ui-row-top">
+                  <span class="z-ui-row-name">Kevin Tan</span>
+                  <span class="z-ui-chip z-ui-chip-hot">REPLY NOW</span>
+                  <span class="z-ui-muted">9m ago</span>
+                </div>
+                <div class="z-ui-row-note">Asked for bulk quote on 8 office units (held for your approval).</div>
+              </div>
+
+              <div class="z-ui-row">
+                <div class="z-ui-row-top">
+                  <span class="z-ui-row-name">Nadia R.</span>
+                  <span class="z-ui-chip">BOOKING</span>
+                  <span class="z-ui-muted">Today 2:00 PM</span>
+                </div>
+                <div class="z-ui-row-note">2 units chemical wash &middot; booked via your calendar link.</div>
+              </div>
+            </div>
+
+            <div class="z-ui-alert-toast">
+              <span class="z-ui-callout-badge">Telegram &amp; WhatsApp Alert</span>
+              <span>Ready buyer: Farah A. wants to book Saturday 10am &rarr; Tap to open chat</span>
+            </div>
+          </div>
+
+          <div class="z-app-caption">
+            <span class="z-app-caption-label">SHOWN HERE</span>
+            <span>Urgent buyers stay pinned at the top and ping your team on Telegram &amp; WhatsApp immediately.</span>
+          </div>
+        </div>
+
+        <!-- PANEL 3: Paced Follow-Ups & Fee Guard -->
+        <div class="z-app-window" role="tabpanel" id="fpanel-3" aria-labelledby="ftab-3" hidden data-feat-panel="3">
+          <div class="z-app-mobile-summary">
+            <span class="z-ftab-pill">03 · Win back quiet chats</span>
+            <p><strong style="color:#fff; font-weight:600;">Turn quiet chats into bookings without spam or surprise bills.</strong> Sends polite follow-ups a few at a time (15/day Starter, 50/day Growth) with upfront fee estimates and instant STOP.</p>
+          </div>
+          <div class="z-app-chrome">
+            <div class="z-app-brand">
+              <span class="z-app-dot" aria-hidden="true"></span>
+              <span>Zentra MY</span>
+              <span class="z-app-sep">/</span>
+              <span class="z-app-path">Outreach &rsaquo; Paced Follow-Ups</span>
+            </div>
+            <span class="z-app-example-tag">Example view · CoolAir Servicing</span>
+          </div>
+
+          <div class="z-app-screen">
+            <div class="z-ui-bar">
+              <div>
+                <div class="z-ui-title">Quiet Price Enquiries <span class="z-ui-muted">(7+ days)</span></div>
+                <div class="z-ui-sub">WhatsApp Quality: <span class="z-ui-ok">High</span> &middot; Daily cap active</div>
+              </div>
+              <span class="z-ui-chip z-ui-chip-blue">12 / 15 TODAY</span>
+            </div>
+
+            <div class="z-ui-progress-track" aria-hidden="true">
+              <div class="z-ui-progress-fill" style="width:80%;"></div>
+            </div>
+
+            <div class="z-ui-reply-box" style="margin-top:12px;">
+              <div class="z-ui-bubble-meta">Approved Follow-Up Template &middot; English</div>
+              &ldquo;Hi {{name}}, checking in on your aircond quote from last week. Still looking for a slot this weekend? Reply STOP anytime if you&rsquo;re all set.&rdquo;
+            </div>
+
+            <div class="z-ui-guard-grid">
+              <div class="z-ui-guard-box">
+                <div class="z-ui-guard-k">META FEE PREVIEW</div>
+                <div class="z-ui-guard-v">~RM0.35 / msg</div>
+                <div class="z-ui-muted">15 msgs &asymp; RM5.25 est. shown before send</div>
+              </div>
+              <div class="z-ui-guard-box">
+                <div class="z-ui-guard-k">STOP OPT-OUT</div>
+                <div class="z-ui-guard-v">Instant &amp; permanent</div>
+                <div class="z-ui-muted">Anyone replying STOP is never messaged again</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="z-app-caption">
+            <span class="z-app-caption-label">SHOWN HERE</span>
+            <span>Daily cap (15/day Starter, 50/day Growth), upfront Meta fee estimate, and automatic STOP protection.</span>
+          </div>
+        </div>
+
+        <!-- PANEL 4: Auto-Pause & Price Protection -->
+        <div class="z-app-window" role="tabpanel" id="fpanel-4" aria-labelledby="ftab-4" hidden data-feat-panel="4">
+          <div class="z-app-mobile-summary">
+            <span class="z-ftab-pill">04 · Stay in full control</span>
+            <p><strong style="color:#fff; font-weight:600;">AI never talks over your team or invents discounts.</strong> Reply on WhatsApp and AI steps back for 24 hours &mdash; and always asks before quoting off-list prices.</p>
+          </div>
+          <div class="z-app-chrome">
+            <div class="z-app-brand">
+              <span class="z-app-dot" aria-hidden="true"></span>
+              <span>Zentra MY</span>
+              <span class="z-app-sep">/</span>
+              <span class="z-app-path">Inbox &rsaquo; Live Guardrails</span>
+            </div>
+            <span class="z-app-example-tag">Example view · CoolAir Servicing</span>
+          </div>
+
+          <div class="z-app-screen">
+            <div class="z-ui-bar">
+              <div>
+                <div class="z-ui-title">Kevin Tan <span class="z-ui-muted">&middot; 8 office units</span></div>
+                <div class="z-ui-sub">WhatsApp Business number</div>
+              </div>
+              <span class="z-ui-chip z-ui-chip-warn">AI PAUSED &middot; 24H</span>
+            </div>
+
+            <div class="z-ui-chat-in">
+              <div class="z-ui-bubble-meta">Customer &middot; 2:14 PM</div>
+              <div>If I do 8 units together can give RM110 per unit?</div>
+            </div>
+
+            <div class="z-ui-highlight z-ui-highlight-warn">
+              <div class="z-ui-callout-row">
+                <span class="z-ui-callout-badge z-ui-badge-warn">Price Protection Triggered</span>
+                <span class="z-ui-muted">Off-list discount</span>
+              </div>
+              <div style="font-size:13px; color:var(--text-body); line-height:1.5;">
+                Zen did not promise RM110/unit. Held for your team to quote safely.
+              </div>
+            </div>
+
+            <div class="z-ui-chat-out">
+              <div class="z-ui-bubble-meta">Your staff replied on WhatsApp &middot; 2:18 PM</div>
+              <div>Hi Kevin, for 8 units we can do RM120/unit including gas check.</div>
+            </div>
+
+            <div class="z-ui-divider-pill">Staff took over &mdash; AI auto-paused for 24 hours</div>
+          </div>
+
+          <div class="z-app-caption">
+            <span class="z-app-caption-label">SHOWN HERE</span>
+            <span>Reply from your phone anytime: AI steps back for 24 hours and never invents off-list discounts.</span>
+          </div>
+        </div>
+
+        <!-- PANEL 5: Price-List Brain, EN/BM/中文 & Voice -->
+        <div class="z-app-window" role="tabpanel" id="fpanel-5" aria-labelledby="ftab-5" hidden data-feat-panel="5">
+          <div class="z-app-mobile-summary">
+            <span class="z-ftab-pill">05 · No repeating yourself</span>
+            <p><strong style="color:#fff; font-weight:600;">Answer new questions once, never 50 times.</strong> New questions land in &ldquo;Didn&rsquo;t Know&rdquo; for one quick answer &mdash; replies in EN, BM, or 中文 and reads voice notes into text.</p>
+          </div>
+          <div class="z-app-chrome">
+            <div class="z-app-brand">
+              <span class="z-app-dot" aria-hidden="true"></span>
+              <span>Zentra MY</span>
+              <span class="z-app-sep">/</span>
+              <span class="z-app-path">Zen AI &rsaquo; Brain &amp; Voice</span>
+            </div>
+            <span class="z-app-example-tag">Example view · CoolAir Servicing</span>
+          </div>
+
+          <div class="z-app-screen">
+            <div class="z-ui-highlight">
+              <div class="z-ui-callout-row">
+                <span class="z-ui-callout-badge">Customers asked, Zen didn&rsquo;t know</span>
+                <span class="z-ui-muted">Asked 3x</span>
+              </div>
+              <div class="z-ui-title" style="font-size:14px; margin-bottom:8px;">&ldquo;Do you charge extra for condo parking in Mont Kiara?&rdquo;</div>
+              <div class="z-ui-inline-answer">
+                <span>No extra charge if visitor parking is provided.</span>
+                <span class="z-ui-btn-primary" style="padding:5px 10px; font-size:11.5px;">Save to Brain</span>
+              </div>
+            </div>
+
+            <div class="z-ui-voice-card">
+              <div class="z-ui-callout-row" style="margin-bottom:8px;">
+                <span class="z-ui-chip z-ui-chip-blue">VOICE NOTE &rarr; TEXT</span>
+                <span class="z-ui-muted">EN &middot; BM &middot; 中文</span>
+              </div>
+              <div class="z-ui-voice-bar">
+                <span class="z-ui-play" aria-hidden="true">&#9654;</span>
+                <span class="z-ui-wave" aria-hidden="true"></span>
+                <span class="z-ui-muted">0:14</span>
+              </div>
+              <div class="z-ui-voice-text">&ldquo;Boleh datang hari Sabtu pagi untuk servis 3 unit?&rdquo;</div>
+              <div class="z-ui-ok" style="font-size:12px; margin-top:6px;">&#10003; Zen transcribed the voice note and replied in BM from your price list</div>
+            </div>
+          </div>
+
+          <div class="z-app-caption">
+            <span class="z-app-caption-label">SHOWN HERE</span>
+            <span>Answer a new question once in &ldquo;Didn&rsquo;t Know&rdquo; and Zen handles future chats + voice notes in EN, BM, or 中文.</span>
+          </div>
+        </div>
+
+        <!-- PANEL 6: Team Inbox, Monday Report & Ad Tracking -->
+        <div class="z-app-window" role="tabpanel" id="fpanel-6" aria-labelledby="ftab-6" hidden data-feat-panel="6">
+          <div class="z-app-mobile-summary">
+            <span class="z-ftab-pill">06 · Know what brings sales</span>
+            <p><strong style="color:#fff; font-weight:600;">Your whole team on one number, plus clear weekly proof.</strong> Auto Hot/Warm/Cold sorting, Monday Telegram report, and Growth tracks which ad brought each booking.</p>
+          </div>
+          <div class="z-app-chrome">
+            <div class="z-app-brand">
+              <span class="z-app-dot" aria-hidden="true"></span>
+              <span>Zentra MY</span>
+              <span class="z-app-sep">/</span>
+              <span class="z-app-path">Dashboard &rsaquo; Monday Report</span>
+            </div>
+            <span class="z-app-example-tag">Example view · CoolAir Servicing</span>
+          </div>
+
+          <div class="z-app-screen">
+            <div class="z-ui-bar">
+              <div>
+                <div class="z-ui-title">Monday report</div>
+                <div class="z-ui-sub">Sent on Telegram every Monday at 9:00 AM</div>
+              </div>
+              <span class="z-ui-chip z-ui-chip-blue">WEEKLY SUMMARY</span>
+            </div>
+
+            <div class="z-ui-metrics-grid">
+              <div class="z-ui-metric">
+                <div class="z-ui-guard-k">BOOKINGS</div>
+                <div class="z-ui-metric-num">14</div>
+                <div class="z-ui-muted">Example week</div>
+              </div>
+              <div class="z-ui-metric">
+                <div class="z-ui-guard-k">REPLIES SENT</div>
+                <div class="z-ui-metric-num">75</div>
+                <div class="z-ui-muted">Zen 64 &middot; Team 11</div>
+              </div>
+              <div class="z-ui-metric">
+                <div class="z-ui-guard-k">TIME SAVED</div>
+                <div class="z-ui-metric-num">3h 40m</div>
+                <div class="z-ui-muted">Est. 3 min / reply</div>
+              </div>
+            </div>
+
+            <div class="z-ui-guard-grid" style="margin-top:12px;">
+              <div class="z-ui-guard-box">
+                <div class="z-ui-guard-k">AUTO LEAD LABELS</div>
+                <div style="display:flex; gap:6px; flex-wrap:wrap; margin-top:6px;">
+                  <span class="z-ui-chip z-ui-chip-hot">9 HOT</span>
+                  <span class="z-ui-chip z-ui-chip-warn">12 WARM</span>
+                  <span class="z-ui-chip">7 COLD</span>
+                </div>
+              </div>
+              <div class="z-ui-guard-box">
+                <div class="z-ui-guard-k">TOP AD SOURCE (GROWTH)</div>
+                <div class="z-ui-guard-v" style="font-size:13px;">FB Ad: PJ 3-Unit Service</div>
+                <div class="z-ui-ok" style="font-size:11.5px; margin-top:2px;">9 of 14 bookings from this ad</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="z-app-caption">
+            <span class="z-app-caption-label">SHOWN HERE</span>
+            <span>Monday Telegram summary, automatic Hot/Warm/Cold sorting, and ad-to-booking tracking (Growth).</span>
+          </div>
+        </div>
       </div>
     </div>
   </div>
