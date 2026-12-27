@@ -158,7 +158,7 @@ const markup = `
   </div>
 </section>
 
-<!-- ===================== WHAT YOU GET ===================== -->
+<!-- ===================== WHAT YOU GET (STICKY STACKING CARDS) ===================== -->
 <section id="what-you-get" class="z-section">
   <div class="z-wrap-narrow">
     <div class="reveal z-eyebrow">
@@ -168,66 +168,74 @@ const markup = `
     <div class="reveal" style="margin-bottom:clamp(32px,4vw,44px);">
       <h2 class="z-h2" style="margin:0 0 12px;">Done for you in 14 days.</h2>
       <p class="z-lead" style="max-width:56ch;">
-        We use your existing WhatsApp Business number and customer list. Nothing is sent without your approval.
+        Scroll down through each step. We use your existing WhatsApp Business number and customer list — nothing sends without your approval.
       </p>
     </div>
 
-    <ol class="reveal z-timeline" aria-label="What you get step by step">
-      <li class="z-tl-item">
-        <span class="z-tl-node" aria-hidden="true">1</span>
-        <div class="z-tl-card">
-          <span class="z-tl-step">STEP 1</span>
-          <h3 class="z-card-title">Clean your contact list</h3>
-          <p class="z-card-text">Send us your WhatsApp contacts, Excel, or CSV. We remove duplicates and anyone who asked not to be contacted.</p>
+    <ol class="z-stack" aria-label="What you get step by step">
+      <li class="z-stack-card" style="--i:0;">
+        <div class="z-stack-top">
+          <span class="z-stack-num">01</span>
+          <span class="z-stack-tag">STEP 1 · SETUP</span>
         </div>
+        <h3 class="z-stack-title">Clean your contact list</h3>
+        <p class="z-stack-text">Send us your WhatsApp contacts, Excel, or CSV. We remove duplicates and anyone who asked not to be contacted.</p>
       </li>
-      <li class="z-tl-item">
-        <span class="z-tl-node" aria-hidden="true">2</span>
-        <div class="z-tl-card">
-          <span class="z-tl-step">STEP 2</span>
-          <h3 class="z-card-title">Approve 3 follow-up messages</h3>
-          <p class="z-card-text">We write 3 polite messages in your tone (English, BM, or 中文) from your price list. Nothing sends until you approve.</p>
+
+      <li class="z-stack-card" style="--i:1;">
+        <div class="z-stack-top">
+          <span class="z-stack-num">02</span>
+          <span class="z-stack-tag">STEP 2 · YOUR APPROVAL</span>
         </div>
+        <h3 class="z-stack-title">Approve 3 follow-up messages</h3>
+        <p class="z-stack-text">We write 3 polite messages in your tone (English, BM, or 中文) from your price list. Nothing sends until you say yes.</p>
       </li>
-      <li class="z-tl-item">
-        <span class="z-tl-node" aria-hidden="true">3</span>
-        <div class="z-tl-card">
-          <span class="z-tl-step">STEP 3</span>
-          <h3 class="z-card-title">Send a few at a time</h3>
-          <p class="z-card-text">Messages go out steadily in small groups — never a mass blast. Anyone can reply STOP anytime.</p>
+
+      <li class="z-stack-card" style="--i:2;">
+        <div class="z-stack-top">
+          <span class="z-stack-num">03</span>
+          <span class="z-stack-tag">STEP 3 · SAFE PACING</span>
         </div>
+        <h3 class="z-stack-title">Send a few at a time</h3>
+        <p class="z-stack-text">Messages go out steadily in small groups &mdash; never a mass blast. Anyone can reply STOP anytime.</p>
       </li>
-      <li class="z-tl-item">
-        <span class="z-tl-node" aria-hidden="true">4</span>
-        <div class="z-tl-card">
-          <span class="z-tl-step">STEP 4</span>
-          <h3 class="z-card-title">Human-approved replies</h3>
-          <p class="z-card-text">When a customer answers, we draft a reply quickly and a person checks it before sending.</p>
+
+      <li class="z-stack-card" style="--i:3;">
+        <div class="z-stack-top">
+          <span class="z-stack-num">04</span>
+          <span class="z-stack-tag">STEP 4 · SMART REPLIES</span>
         </div>
+        <h3 class="z-stack-title">Replies drafted in your tone</h3>
+        <p class="z-stack-text">When a customer answers, we draft a reply quickly and a person approves it before sending &mdash; so every reply sounds like your team.</p>
       </li>
-      <li class="z-tl-item">
-        <span class="z-tl-node" aria-hidden="true">5</span>
-        <div class="z-tl-card">
-          <span class="z-tl-step">STEP 5</span>
-          <h3 class="z-card-title">Bookings &amp; team alerts</h3>
-          <p class="z-card-text">Interested customers get your booking link. Ready buyers trigger an instant alert to your team.</p>
+
+      <li class="z-stack-card" style="--i:4;">
+        <div class="z-stack-top">
+          <span class="z-stack-num">05</span>
+          <span class="z-stack-tag">STEP 5 · HANDOVER</span>
         </div>
+        <h3 class="z-stack-title">Bookings &amp; instant team alerts</h3>
+        <p class="z-stack-text">Interested customers get your booking link. Ready buyers trigger an instant alert to your team.</p>
       </li>
-      <li class="z-tl-item">
-        <span class="z-tl-node" aria-hidden="true">6</span>
-        <div class="z-tl-card">
-          <span class="z-tl-step">STEP 6</span>
-          <h3 class="z-card-title">Day 14 results report</h3>
-          <p class="z-card-text">One clear page: how many we messaged, how many replied, how many booked, and why others didn&rsquo;t buy.</p>
+
+      <li class="z-stack-card" style="--i:5;">
+        <div class="z-stack-top">
+          <span class="z-stack-num">06</span>
+          <span class="z-stack-tag">STEP 6 · DAY 14 REPORT</span>
         </div>
+        <h3 class="z-stack-title">Clear Day 14 results report</h3>
+        <p class="z-stack-text">One simple page: how many we messaged, how many replied, how many booked, and why others didn&rsquo;t buy.</p>
       </li>
-      <li class="z-tl-item z-tl-item-final">
-        <span class="z-tl-node" aria-hidden="true">7</span>
-        <div class="z-tl-card z-tl-card-final">
+
+      <li class="z-stack-card z-stack-card-final" style="--i:6;">
+        <div class="z-stack-top">
+          <span class="z-stack-num">07</span>
+          <span class="z-stack-tag">STEP 7 · INCLUDED IN YOUR RM997</span>
+        </div>
+        <div class="z-stack-final-row">
           <div>
-            <span class="z-tl-step">STEP 7 · INCLUDED IN YOUR RM997</span>
-            <h3 class="z-card-title">Rest of Month 1 included</h3>
-            <p class="z-card-text">After Day 14, we keep following up new WhatsApp enquiries until your first month ends. Then you decide whether to continue or stop.</p>
+            <h3 class="z-stack-title">Rest of Month 1 included</h3>
+            <p class="z-stack-text">After Day 14, we keep following up new WhatsApp enquiries until your first month ends. Then you decide whether to continue or stop.</p>
           </div>
           <a href="#pricing" class="z-btn-white" style="flex-shrink:0;">See pricing</a>
         </div>
@@ -236,70 +244,56 @@ const markup = `
   </div>
 </section>
 
-<!-- ===================== HOW THE 14 DAYS RUN ===================== -->
+<!-- ===================== HOW THE 14 DAYS RUN (OPTION 1 HORIZONTAL ROADMAP) ===================== -->
 <section id="how" class="z-section">
-  <div class="z-wrap-narrow">
+  <div class="z-wrap">
     <div class="reveal z-eyebrow">
       <span class="z-eyebrow-dot" aria-hidden="true"></span>
-      <span>How it works · Day by day</span>
+      <span>How it works · 14-day schedule</span>
     </div>
-    <div class="reveal" style="margin-bottom:clamp(32px,4vw,44px);">
-      <h2 class="z-h2" style="margin:0 0 12px;">How the 14 days run.</h2>
-      <p class="z-lead" style="max-width:56ch;">
+    <div class="reveal z-section-head">
+      <h2 class="z-h2" style="margin:0;">How the 14 days run.</h2>
+      <p style="font-size:15px; line-height:1.62; color:var(--text-body); max-width:46ch; margin:0;">
         Setup starts within 3 working days after payment and receiving your list and prices.
       </p>
     </div>
 
-    <ol class="reveal z-timeline z-timeline-compact" aria-label="14-day timeline">
-      <li class="z-tl-item">
-        <span class="z-tl-node" aria-hidden="true">1</span>
-        <div class="z-tl-card">
-          <span class="z-tl-step">DAY 0</span>
-          <h3 class="z-card-title">15-minute start call</h3>
-          <p class="z-card-text">Send your contact list, price list, and common customer questions.</p>
-        </div>
+    <ol class="reveal z-roadmap" aria-label="14-day schedule">
+      <li class="z-rm-step">
+        <div class="z-rm-rail" aria-hidden="true"><span class="z-rm-dot"></span></div>
+        <div class="z-rm-day">DAY 0</div>
+        <h3 class="z-rm-title">15-minute start call</h3>
+        <p class="z-rm-text">Send your contact list, price list, and common customer questions.</p>
       </li>
-      <li class="z-tl-item">
-        <span class="z-tl-node" aria-hidden="true">2</span>
-        <div class="z-tl-card">
-          <span class="z-tl-step">DAY 1</span>
-          <h3 class="z-card-title">Approve your 3 messages</h3>
-          <p class="z-card-text">Review the messages we wrote in your tone. Nothing sends until you say yes.</p>
-        </div>
+      <li class="z-rm-step">
+        <div class="z-rm-rail" aria-hidden="true"><span class="z-rm-dot"></span></div>
+        <div class="z-rm-day">DAY 1</div>
+        <h3 class="z-rm-title">Approve your 3 messages</h3>
+        <p class="z-rm-text">Review the messages we wrote in your tone. Nothing sends until you say yes.</p>
       </li>
-      <li class="z-tl-item">
-        <span class="z-tl-node" aria-hidden="true">3</span>
-        <div class="z-tl-card">
-          <span class="z-tl-step">DAYS 2 TO 9</span>
-          <h3 class="z-card-title">Steady follow-ups &amp; bookings</h3>
-          <p class="z-card-text">Messages go out a few at a time. Replies are drafted, approved by a person, and interested customers get booked.</p>
-        </div>
+      <li class="z-rm-step">
+        <div class="z-rm-rail" aria-hidden="true"><span class="z-rm-dot"></span></div>
+        <div class="z-rm-day">DAYS 2 TO 9</div>
+        <h3 class="z-rm-title">Steady follow-ups &amp; bookings</h3>
+        <p class="z-rm-text">Messages go out a few at a time. Replies are drafted, approved by a person, and interested customers get booked.</p>
       </li>
-      <li class="z-tl-item">
-        <span class="z-tl-node" aria-hidden="true">4</span>
-        <div class="z-tl-card">
-          <span class="z-tl-step">DAY 7</span>
-          <h3 class="z-card-title">20-minute check-in</h3>
-          <p class="z-card-text">We review real replies together and fine-tune the rest of the messages.</p>
-        </div>
+      <li class="z-rm-step">
+        <div class="z-rm-rail" aria-hidden="true"><span class="z-rm-dot"></span></div>
+        <div class="z-rm-day">DAY 7</div>
+        <h3 class="z-rm-title">20-minute check-in</h3>
+        <p class="z-rm-text">We review real replies together and fine-tune the rest of the messages.</p>
       </li>
-      <li class="z-tl-item">
-        <span class="z-tl-node" aria-hidden="true">5</span>
-        <div class="z-tl-card">
-          <span class="z-tl-step">DAYS 10 TO 13</span>
-          <h3 class="z-card-title">Final follow-ups</h3>
-          <p class="z-card-text">Remaining contacts receive polite follow-ups, with STOP respected immediately.</p>
-        </div>
+      <li class="z-rm-step">
+        <div class="z-rm-rail" aria-hidden="true"><span class="z-rm-dot"></span></div>
+        <div class="z-rm-day">DAYS 10 TO 13</div>
+        <h3 class="z-rm-title">Final follow-ups</h3>
+        <p class="z-rm-text">Remaining contacts receive polite follow-ups, with STOP respected immediately.</p>
       </li>
-      <li class="z-tl-item z-tl-item-final">
-        <span class="z-tl-node" aria-hidden="true">6</span>
-        <div class="z-tl-card z-tl-card-final">
-          <div>
-            <span class="z-tl-step">DAY 14 · FINISH</span>
-            <h3 class="z-card-title">Results report &amp; your choice</h3>
-            <p class="z-card-text">You see the exact numbers and choose to continue or stop. Nothing bills automatically.</p>
-          </div>
-        </div>
+      <li class="z-rm-step z-rm-step-final">
+        <div class="z-rm-rail" aria-hidden="true"><span class="z-rm-dot"></span></div>
+        <div class="z-rm-day">DAY 14 · FINISH</div>
+        <h3 class="z-rm-title">Results report &amp; your choice</h3>
+        <p class="z-rm-text">You see the exact numbers and choose to continue or stop. Nothing bills automatically.</p>
       </li>
     </ol>
   </div>
