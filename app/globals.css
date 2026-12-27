@@ -1050,6 +1050,14 @@ a, button, [role="button"] { touch-action: manipulation; }
   transition: border-color 180ms ease;
 }
 
+.z-feat-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
 .z-feat-icon {
   width: 40px;
   height: 40px;
@@ -1060,7 +1068,20 @@ a, button, [role="button"] { touch-action: manipulation; }
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  margin-bottom: 16px;
+  flex-shrink: 0;
+}
+
+.z-feat-benefit {
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-soft);
+  background: rgba(0, 33, 243, 0.14);
+  border: 1px solid rgba(164, 180, 255, 0.26);
+  padding: 5px 10px;
+  border-radius: 999px;
 }
 
 @media (hover: hover) and (pointer: fine) {

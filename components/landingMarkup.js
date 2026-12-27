@@ -306,62 +306,80 @@ const markup = `
   <div class="z-wrap">
     <div class="reveal z-eyebrow">
       <span class="z-eyebrow-dot" aria-hidden="true"></span>
-      <span>Inside the Zentra MY app</span>
+      <span>Inside the Zentra MY app · Main features</span>
     </div>
     <div class="reveal z-section-head">
-      <h2 class="z-h2" style="margin:0; max-width:22ch;">Built to save your team time and money.</h2>
+      <h2 class="z-h2" style="margin:0; max-width:24ch;">What each feature does for your business.</h2>
       <p style="font-size:15px; line-height:1.62; color:var(--text-body); max-width:46ch; margin:0;">
-        No complicated software to learn. We connect your existing WhatsApp Business number to your private Zentra MY workspace and set everything up for you.
+        Every feature is built to save your team time, protect your WhatsApp number, and bring back bookings without complex software.
       </p>
     </div>
 
     <div class="reveal z-feat-grid">
       <div class="z-feat-card">
-        <div class="z-feat-icon" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 7h7l-5.5 4.2L18.5 21 12 16.8 5.5 21l2-7.8L2 9h7z"/></svg>
+        <div class="z-feat-head">
+          <div class="z-feat-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 7h7l-5.5 4.2L18.5 21 12 16.8 5.5 21l2-7.8L2 9h7z"/></svg>
+          </div>
+          <span class="z-feat-benefit">Save hours every day</span>
         </div>
-        <h3 class="z-card-title">Train first, then turn on Autopilot</h3>
-        <p class="z-card-text">Start in Approval Mode while we train the AI on your real prices and tone. Once you trust it, switch on 24/7 Autopilot &mdash; it still asks before quoting off-list prices.</p>
+        <h3 class="z-card-title">24/7 AI Replies (Approval &rarr; Autopilot)</h3>
+        <p class="z-card-text"><strong style="color:#fff; font-weight:600;">Helps you stop replying to the same questions at 11 pm.</strong> Start by approving replies while we train the AI on your prices, then switch on 24/7 Autopilot once you trust it.</p>
       </div>
 
       <div class="z-feat-card">
-        <div class="z-feat-icon" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+        <div class="z-feat-head">
+          <div class="z-feat-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+          </div>
+          <span class="z-feat-benefit">Close hot buyers faster</span>
         </div>
-        <h3 class="z-card-title">Never interrupts your team</h3>
-        <p class="z-card-text">The moment you or your staff reply in WhatsApp, the AI steps back automatically for 24 hours so AI and humans never talk over each other.</p>
+        <h3 class="z-card-title">&ldquo;Needs You Today&rdquo; List &amp; Instant Alerts</h3>
+        <p class="z-card-text"><strong style="color:#fff; font-weight:600;">Helps you stop scrolling through 200 WhatsApp chats.</strong> See only ready buyers and pending replies in one short daily list &mdash; plus instant Telegram &amp; WhatsApp alerts when someone is ready to buy.</p>
       </div>
 
       <div class="z-feat-card">
-        <div class="z-feat-icon" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        <div class="z-feat-head">
+          <div class="z-feat-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <span class="z-feat-benefit">Win back quiet chats</span>
         </div>
-        <h3 class="z-card-title">One &ldquo;Needs You Today&rdquo; list</h3>
-        <p class="z-card-text">Stop scrolling through 200 chats. See only ready buyers, pending approvals, and today&rsquo;s bookings in one place &mdash; plus instant Telegram &amp; WhatsApp handover alerts.</p>
+        <h3 class="z-card-title">Smart Paced Follow-Ups &amp; Fee Guard</h3>
+        <p class="z-card-text"><strong style="color:#fff; font-weight:600;">Helps you turn quiet enquiries into bookings without spam or surprise bills.</strong> Sends polite follow-ups a few at a time (15/day Starter, 50/day Growth) with instant STOP opt-out and daily cost caps.</p>
       </div>
 
       <div class="z-feat-card">
-        <div class="z-feat-icon" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        <div class="z-feat-head">
+          <div class="z-feat-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+          </div>
+          <span class="z-feat-benefit">Stay in full control</span>
         </div>
-        <h3 class="z-card-title">Answer once, AI remembers forever</h3>
-        <p class="z-card-text">Upload your price list once. New questions land in a simple &ldquo;Didn&rsquo;t Know&rdquo; list &mdash; answer once and it replies in English, BM, or 中文, and reads voice notes too.</p>
+        <h3 class="z-card-title">Auto-Pause &amp; Price Protection</h3>
+        <p class="z-card-text"><strong style="color:#fff; font-weight:600;">Helps you avoid AI talking over your team or quoting wrong prices.</strong> When your staff replies in WhatsApp, AI steps back for 24 hours &mdash; and always asks before quoting off-list prices.</p>
       </div>
 
       <div class="z-feat-card">
-        <div class="z-feat-icon" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        <div class="z-feat-head">
+          <div class="z-feat-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <span class="z-feat-benefit">No repeating yourself</span>
         </div>
-        <h3 class="z-card-title">Safe follow-ups &amp; Meta fee guard</h3>
-        <p class="z-card-text">Daily follow-up caps (15/day Starter, 50/day Growth), instant STOP opt-out, and smart 24-hour reply windows keep your Meta costs low and your number healthy.</p>
+        <h3 class="z-card-title">Price-List Brain, EN/BM/中文 &amp; Voice Notes</h3>
+        <p class="z-card-text"><strong style="color:#fff; font-weight:600;">Helps you answer new questions once, never 50 times.</strong> Upload your price list once; new questions land in &ldquo;Didn&rsquo;t Know&rdquo; for one quick answer &mdash; replies in English, BM, or 中文 and reads voice notes into text.</p>
       </div>
 
       <div class="z-feat-card">
-        <div class="z-feat-icon" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        <div class="z-feat-head">
+          <div class="z-feat-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <span class="z-feat-benefit">Know what brings sales</span>
         </div>
-        <h3 class="z-card-title">Your number + shared team inbox</h3>
-        <p class="z-card-text">Keep your current WhatsApp number. Staff can log in to reply to hot leads while only the owner controls pricing and broadcasts &mdash; plus a weekly Monday report.</p>
+        <h3 class="z-card-title">Team Inbox, Monday Report &amp; Ad Tracking</h3>
+        <p class="z-card-text"><strong style="color:#fff; font-weight:600;">Helps your whole team work on your existing WhatsApp number and see what brings bookings.</strong> Auto Hot/Warm/Cold sorting, weekly Monday report, and Growth tracks which Facebook or Instagram ad brought each booking.</p>
       </div>
     </div>
   </div>
