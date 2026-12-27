@@ -158,17 +158,17 @@ const markup = `
   </div>
 </section>
 
-<!-- ===================== WHAT YOU GET (STICKY STACKING CARDS) ===================== -->
-<section id="what-you-get" class="z-section">
+<!-- ===================== WHAT YOU GET (PINNED HEADING + STICKY STACKING CARDS) ===================== -->
+<section id="what-you-get" class="z-section z-section-stack">
   <div class="z-wrap-narrow">
-    <div class="reveal z-eyebrow">
-      <span class="z-eyebrow-dot" aria-hidden="true"></span>
-      <span>What you get · Step by step</span>
-    </div>
-    <div class="reveal" style="margin-bottom:clamp(32px,4vw,44px);">
-      <h2 class="z-h2" style="margin:0 0 12px;">Done for you in 14 days.</h2>
-      <p class="z-lead" style="max-width:56ch;">
-        Scroll down through each step. We use your existing WhatsApp Business number and customer list — nothing sends without your approval.
+    <div class="z-stack-head">
+      <div class="z-eyebrow" style="margin-bottom:10px;">
+        <span class="z-eyebrow-dot" aria-hidden="true"></span>
+        <span>What you get · Step by step</span>
+      </div>
+      <h2 class="z-h2" style="margin:0 0 8px;">Done for you in 14 days.</h2>
+      <p class="z-lead" style="max-width:56ch; font-size:clamp(14.5px,1.25vw,16px); line-height:1.5;">
+        We use your existing WhatsApp Business number and customer list &mdash; nothing sends without your approval.
       </p>
     </div>
 

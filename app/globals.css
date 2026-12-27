@@ -780,26 +780,39 @@ a, button, [role="button"] { touch-action: manipulation; }
   margin-bottom: 22px;
 }
 
-/* --- sticky stacking cards (#what-you-get) --- */
+/* --- pinned heading + sticky stacking cards (#what-you-get) --- */
+.z-section-stack {
+  padding-top: clamp(44px, 6vw, 72px);
+}
+
+.z-stack-head {
+  position: sticky;
+  top: calc(60px + env(safe-area-inset-top, 0px));
+  z-index: 40;
+  padding: 18px 0 22px;
+  margin-bottom: 12px;
+  background: linear-gradient(180deg, var(--bg) 0%, var(--bg) 84%, rgba(5, 4, 6, 0) 100%);
+}
+
 .z-stack {
   list-style: none;
   margin: 0;
-  padding: 0 0 24px;
+  padding: 0 0 44px;
   display: flex;
   flex-direction: column;
-  gap: 24px;
+  gap: 28px;
 }
 
 .z-stack-card {
   position: sticky;
-  top: calc(88px + var(--i, 0) * 20px);
+  top: calc(214px + env(safe-area-inset-top, 0px) + var(--i, 0) * 16px);
   z-index: calc(10 + var(--i, 0));
   background: linear-gradient(175deg, #12112b 0%, #0b0a1a 100%);
   border: 1px solid var(--border-strong);
   border-radius: 18px;
   padding: clamp(22px, 3vw, 30px);
-  min-height: 168px;
-  box-shadow: 0 -16px 38px rgba(5, 4, 6, 0.88), 0 18px 40px -24px rgba(0, 0, 0, 0.9);
+  min-height: 176px;
+  box-shadow: 0 -16px 38px rgba(5, 4, 6, 0.9), 0 18px 40px -24px rgba(0, 0, 0, 0.9);
   transition: border-color 180ms ease;
 }
 
@@ -976,12 +989,20 @@ a, button, [role="button"] { touch-action: manipulation; }
 }
 
 @media (max-width: 620px) {
+  .z-stack-head {
+    top: calc(58px + env(safe-area-inset-top, 0px));
+    padding: 14px 0 18px;
+  }
+  .z-stack-head .z-h2 {
+    font-size: clamp(25px, 7vw, 32px);
+  }
   .z-stack {
-    gap: 18px;
+    gap: 20px;
+    padding-bottom: 32px;
   }
   .z-stack-card {
-    top: calc(76px + var(--i, 0) * 14px);
-    min-height: 148px;
+    top: calc(198px + env(safe-area-inset-top, 0px) + var(--i, 0) * 12px);
+    min-height: 152px;
     padding: 20px 18px;
   }
   .z-stack-final-row .z-btn-white {
@@ -1006,6 +1027,7 @@ a, button, [role="button"] { touch-action: manipulation; }
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .z-stack-head,
   .z-stack-card {
     position: static;
   }
