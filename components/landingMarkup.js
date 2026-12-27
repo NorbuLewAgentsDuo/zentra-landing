@@ -405,48 +405,16 @@ const markup = `
               <span class="z-app-dot" aria-hidden="true"></span>
               <span>Zentra MY</span>
               <span class="z-app-sep">/</span>
-              <span class="z-app-path">Zen AI &rsaquo; Approvals</span>
+              <span class="z-app-path">Zen AI &rsaquo; Approvals &amp; Autopilot</span>
             </div>
-            <span class="z-app-example-tag">Example view · CoolAir Servicing</span>
+            <span class="z-app-example-tag">Real app · Example data</span>
           </div>
-
-          <div class="z-app-screen">
-            <div class="z-ui-bar">
-              <div>
-                <div class="z-ui-title">Approval Queue <span class="z-ui-muted">(1 of 3)</span></div>
-                <div class="z-ui-sub">Farah A. &middot; WhatsApp &middot; <span class="z-ui-chip z-ui-chip-hot">HOT</span></div>
-              </div>
-              <div class="z-ui-mode-switch" aria-label="Mode progression">
-                <span class="z-ui-mode is-on">Approval</span>
-                <span class="z-ui-mode-arrow">&rarr;</span>
-                <span class="z-ui-mode">24/7 Autopilot</span>
-              </div>
-            </div>
-
-            <div class="z-ui-chat-in">
-              <div class="z-ui-bubble-meta">Customer &middot; 10:42 PM</div>
-              <div>Hi, how much to service 3 aircond units in PJ? Saturday morning ok?</div>
-            </div>
-
-            <div class="z-ui-highlight">
-              <div class="z-ui-callout-row">
-                <span class="z-ui-callout-badge">1. AI writes reply in your tone</span>
-                <span class="z-ui-muted">From your price list</span>
-              </div>
-              <div class="z-ui-reply-box">
-                Hi Farah! Chemical wash for 3 units is RM420 (RM140/unit). Saturday 10:00 am is open &mdash; would you like me to lock in that slot for you?
-              </div>
-              <div class="z-ui-actions">
-                <span class="z-ui-btn-primary">Approve &amp; send</span>
-                <span class="z-ui-btn-ghost">Edit reply</span>
-                <span class="z-ui-btn-ghost">Skip</span>
-              </div>
-            </div>
+          <div class="z-app-shot-wrap">
+            <img src="/assets/app/feature-01-approvals.png" alt="Zentra MY Zen AI screen showing Approve first, Auto plus review, and Full auto modes beside the Approval Queue with a drafted WhatsApp reply" width="1280" height="800" class="z-app-shot" loading="eager">
           </div>
-
           <div class="z-app-caption">
             <span class="z-app-caption-label">SHOWN HERE</span>
-            <span>Review &amp; edit AI replies at the start, then turn on 24/7 Autopilot whenever you&rsquo;re ready.</span>
+            <span>Start on &ldquo;Approve first&rdquo; to check drafted replies in Approval Queue, then switch on &ldquo;Auto + review&rdquo; or &ldquo;Full auto&rdquo; whenever you&rsquo;re ready.</span>
           </div>
         </div>
 
@@ -463,56 +431,14 @@ const markup = `
               <span class="z-app-sep">/</span>
               <span class="z-app-path">Dashboard &rsaquo; Needs you today</span>
             </div>
-            <span class="z-app-example-tag">Example view · CoolAir Servicing</span>
+            <span class="z-app-example-tag">Real app · Example data</span>
           </div>
-
-          <div class="z-app-screen">
-            <div class="z-ui-bar">
-              <div>
-                <div class="z-ui-title">Needs you today</div>
-                <div class="z-ui-sub">2 waiting on a reply &middot; 1 booking today</div>
-              </div>
-              <div class="z-ui-big-num">3</div>
-            </div>
-
-            <div class="z-ui-list">
-              <div class="z-ui-row z-ui-row-urgent">
-                <div class="z-ui-row-top">
-                  <span class="z-ui-row-name">Farah A.</span>
-                  <span class="z-ui-chip z-ui-chip-hot">REPLY NOW</span>
-                  <span class="z-ui-muted">2m ago</span>
-                </div>
-                <div class="z-ui-row-note">Ready to confirm 3 units Saturday 10am &mdash; asked for deposit details.</div>
-              </div>
-
-              <div class="z-ui-row z-ui-row-urgent">
-                <div class="z-ui-row-top">
-                  <span class="z-ui-row-name">Kevin Tan</span>
-                  <span class="z-ui-chip z-ui-chip-hot">REPLY NOW</span>
-                  <span class="z-ui-muted">9m ago</span>
-                </div>
-                <div class="z-ui-row-note">Asked for bulk quote on 8 office units (held for your approval).</div>
-              </div>
-
-              <div class="z-ui-row">
-                <div class="z-ui-row-top">
-                  <span class="z-ui-row-name">Nadia R.</span>
-                  <span class="z-ui-chip">BOOKING</span>
-                  <span class="z-ui-muted">Today 2:00 PM</span>
-                </div>
-                <div class="z-ui-row-note">2 units chemical wash &middot; booked via your calendar link.</div>
-              </div>
-            </div>
-
-            <div class="z-ui-alert-toast">
-              <span class="z-ui-callout-badge">Telegram &amp; WhatsApp Alert</span>
-              <span>Ready buyer: Farah A. wants to book Saturday 10am &rarr; Tap to open chat</span>
-            </div>
+          <div class="z-app-shot-wrap">
+            <img src="/assets/app/feature-02-needs-you.png" alt="Zentra MY Dashboard showing Bookings today, Hot buyers, Replies by Zen, and the Needs you today priority list with Reply Now alerts" width="1280" height="800" class="z-app-shot" loading="lazy">
           </div>
-
           <div class="z-app-caption">
             <span class="z-app-caption-label">SHOWN HERE</span>
-            <span>Urgent buyers stay pinned at the top and ping your team on Telegram &amp; WhatsApp immediately.</span>
+            <span>Ready buyers stay pinned at the top under &ldquo;Needs you today&rdquo; with instant Telegram &amp; WhatsApp alerts to your team.</span>
           </div>
         </div>
 
@@ -529,44 +455,14 @@ const markup = `
               <span class="z-app-sep">/</span>
               <span class="z-app-path">Outreach &rsaquo; Paced Follow-Ups</span>
             </div>
-            <span class="z-app-example-tag">Example view · CoolAir Servicing</span>
+            <span class="z-app-example-tag">Real app · Example data</span>
           </div>
-
-          <div class="z-app-screen">
-            <div class="z-ui-bar">
-              <div>
-                <div class="z-ui-title">Quiet Price Enquiries <span class="z-ui-muted">(7+ days)</span></div>
-                <div class="z-ui-sub">WhatsApp Quality: <span class="z-ui-ok">High</span> &middot; Daily cap active</div>
-              </div>
-              <span class="z-ui-chip z-ui-chip-blue">12 / 15 TODAY</span>
-            </div>
-
-            <div class="z-ui-progress-track" aria-hidden="true">
-              <div class="z-ui-progress-fill" style="width:80%;"></div>
-            </div>
-
-            <div class="z-ui-reply-box" style="margin-top:12px;">
-              <div class="z-ui-bubble-meta">Approved Follow-Up Template &middot; English</div>
-              &ldquo;Hi {{name}}, checking in on your aircond quote from last week. Still looking for a slot this weekend? Reply STOP anytime if you&rsquo;re all set.&rdquo;
-            </div>
-
-            <div class="z-ui-guard-grid">
-              <div class="z-ui-guard-box">
-                <div class="z-ui-guard-k">META FEE PREVIEW</div>
-                <div class="z-ui-guard-v">~RM0.35 / msg</div>
-                <div class="z-ui-muted">15 msgs &asymp; RM5.25 est. shown before send</div>
-              </div>
-              <div class="z-ui-guard-box">
-                <div class="z-ui-guard-k">STOP OPT-OUT</div>
-                <div class="z-ui-guard-v">Instant &amp; permanent</div>
-                <div class="z-ui-muted">Anyone replying STOP is never messaged again</div>
-              </div>
-            </div>
+          <div class="z-app-shot-wrap">
+            <img src="/assets/app/feature-03-followups.png" alt="Zentra MY Outreach screen showing recipient filters, approved WhatsApp follow-up template preview with STOP opt-out, and upfront Meta fee estimate" width="1280" height="800" class="z-app-shot" loading="lazy">
           </div>
-
           <div class="z-app-caption">
             <span class="z-app-caption-label">SHOWN HERE</span>
-            <span>Daily cap (15/day Starter, 50/day Growth), upfront Meta fee estimate, and automatic STOP protection.</span>
+            <span>Pick quiet customers, preview the approved WhatsApp message with STOP opt-out, and see exact Meta fee estimates before sending.</span>
           </div>
         </div>
 
@@ -583,44 +479,14 @@ const markup = `
               <span class="z-app-sep">/</span>
               <span class="z-app-path">Inbox &rsaquo; Live Guardrails</span>
             </div>
-            <span class="z-app-example-tag">Example view · CoolAir Servicing</span>
+            <span class="z-app-example-tag">Real app · Example data</span>
           </div>
-
-          <div class="z-app-screen">
-            <div class="z-ui-bar">
-              <div>
-                <div class="z-ui-title">Kevin Tan <span class="z-ui-muted">&middot; 8 office units</span></div>
-                <div class="z-ui-sub">WhatsApp Business number</div>
-              </div>
-              <span class="z-ui-chip z-ui-chip-warn">AI PAUSED &middot; 24H</span>
-            </div>
-
-            <div class="z-ui-chat-in">
-              <div class="z-ui-bubble-meta">Customer &middot; 2:14 PM</div>
-              <div>If I do 8 units together can give RM110 per unit?</div>
-            </div>
-
-            <div class="z-ui-highlight z-ui-highlight-warn">
-              <div class="z-ui-callout-row">
-                <span class="z-ui-callout-badge z-ui-badge-warn">Price Protection Triggered</span>
-                <span class="z-ui-muted">Off-list discount</span>
-              </div>
-              <div style="font-size:13px; color:var(--text-body); line-height:1.5;">
-                Zen did not promise RM110/unit. Held for your team to quote safely.
-              </div>
-            </div>
-
-            <div class="z-ui-chat-out">
-              <div class="z-ui-bubble-meta">Your staff replied on WhatsApp &middot; 2:18 PM</div>
-              <div>Hi Kevin, for 8 units we can do RM120/unit including gas check.</div>
-            </div>
-
-            <div class="z-ui-divider-pill">Staff took over &mdash; AI auto-paused for 24 hours</div>
+          <div class="z-app-shot-wrap">
+            <img src="/assets/app/feature-04-inbox.png" alt="Zentra MY Inbox showing an off-list discount handed over to the team with Auto-reply silenced, Hot label, and customer tags" width="1280" height="800" class="z-app-shot" loading="lazy">
           </div>
-
           <div class="z-app-caption">
             <span class="z-app-caption-label">SHOWN HERE</span>
-            <span>Reply from your phone anytime: AI steps back for 24 hours and never invents off-list discounts.</span>
+            <span>Off-list discounts trigger a &ldquo;Needs you&rdquo; handover, and Auto-reply pauses automatically whenever your team steps in.</span>
           </div>
         </div>
 
@@ -635,42 +501,16 @@ const markup = `
               <span class="z-app-dot" aria-hidden="true"></span>
               <span>Zentra MY</span>
               <span class="z-app-sep">/</span>
-              <span class="z-app-path">Zen AI &rsaquo; Brain &amp; Voice</span>
+              <span class="z-app-path">Zen AI &rsaquo; Brain</span>
             </div>
-            <span class="z-app-example-tag">Example view · CoolAir Servicing</span>
+            <span class="z-app-example-tag">Real app · Example data</span>
           </div>
-
-          <div class="z-app-screen">
-            <div class="z-ui-highlight">
-              <div class="z-ui-callout-row">
-                <span class="z-ui-callout-badge">Customers asked, Zen didn&rsquo;t know</span>
-                <span class="z-ui-muted">Asked 3x</span>
-              </div>
-              <div class="z-ui-title" style="font-size:14px; margin-bottom:8px;">&ldquo;Do you charge extra for condo parking in Mont Kiara?&rdquo;</div>
-              <div class="z-ui-inline-answer">
-                <span>No extra charge if visitor parking is provided.</span>
-                <span class="z-ui-btn-primary" style="padding:5px 10px; font-size:11.5px;">Save to Brain</span>
-              </div>
-            </div>
-
-            <div class="z-ui-voice-card">
-              <div class="z-ui-callout-row" style="margin-bottom:8px;">
-                <span class="z-ui-chip z-ui-chip-blue">VOICE NOTE &rarr; TEXT</span>
-                <span class="z-ui-muted">EN &middot; BM &middot; 中文</span>
-              </div>
-              <div class="z-ui-voice-bar">
-                <span class="z-ui-play" aria-hidden="true">&#9654;</span>
-                <span class="z-ui-wave" aria-hidden="true"></span>
-                <span class="z-ui-muted">0:14</span>
-              </div>
-              <div class="z-ui-voice-text">&ldquo;Boleh datang hari Sabtu pagi untuk servis 3 unit?&rdquo;</div>
-              <div class="z-ui-ok" style="font-size:12px; margin-top:6px;">&#10003; Zen transcribed the voice note and replied in BM from your price list</div>
-            </div>
+          <div class="z-app-shot-wrap">
+            <img src="/assets/app/feature-05-brain.png" alt="Zentra MY Zen AI Brain screen showing Customers asked Zen didn't know questions in English and BM, document upload, and saved objection rules" width="1280" height="800" class="z-app-shot" loading="lazy">
           </div>
-
           <div class="z-app-caption">
             <span class="z-app-caption-label">SHOWN HERE</span>
-            <span>Answer a new question once in &ldquo;Didn&rsquo;t Know&rdquo; and Zen handles future chats + voice notes in EN, BM, or 中文.</span>
+            <span>Unanswered EN/BM/中文 questions appear under &ldquo;Customers asked, Zen didn&rsquo;t know&rdquo; &mdash; add the answer once or upload your price list PDF/Excel.</span>
           </div>
         </div>
 
@@ -685,58 +525,16 @@ const markup = `
               <span class="z-app-dot" aria-hidden="true"></span>
               <span>Zentra MY</span>
               <span class="z-app-sep">/</span>
-              <span class="z-app-path">Dashboard &rsaquo; Monday Report</span>
+              <span class="z-app-path">Dashboard &rsaquo; Monday Report &amp; Conversion</span>
             </div>
-            <span class="z-app-example-tag">Example view · CoolAir Servicing</span>
+            <span class="z-app-example-tag">Real app · Example data</span>
           </div>
-
-          <div class="z-app-screen">
-            <div class="z-ui-bar">
-              <div>
-                <div class="z-ui-title">Monday report</div>
-                <div class="z-ui-sub">Sent on Telegram every Monday at 9:00 AM</div>
-              </div>
-              <span class="z-ui-chip z-ui-chip-blue">WEEKLY SUMMARY</span>
-            </div>
-
-            <div class="z-ui-metrics-grid">
-              <div class="z-ui-metric">
-                <div class="z-ui-guard-k">BOOKINGS</div>
-                <div class="z-ui-metric-num">14</div>
-                <div class="z-ui-muted">Example week</div>
-              </div>
-              <div class="z-ui-metric">
-                <div class="z-ui-guard-k">REPLIES SENT</div>
-                <div class="z-ui-metric-num">75</div>
-                <div class="z-ui-muted">Zen 64 &middot; Team 11</div>
-              </div>
-              <div class="z-ui-metric">
-                <div class="z-ui-guard-k">TIME SAVED</div>
-                <div class="z-ui-metric-num">3h 40m</div>
-                <div class="z-ui-muted">Est. 3 min / reply</div>
-              </div>
-            </div>
-
-            <div class="z-ui-guard-grid" style="margin-top:12px;">
-              <div class="z-ui-guard-box">
-                <div class="z-ui-guard-k">AUTO LEAD LABELS</div>
-                <div style="display:flex; gap:6px; flex-wrap:wrap; margin-top:6px;">
-                  <span class="z-ui-chip z-ui-chip-hot">9 HOT</span>
-                  <span class="z-ui-chip z-ui-chip-warn">12 WARM</span>
-                  <span class="z-ui-chip">7 COLD</span>
-                </div>
-              </div>
-              <div class="z-ui-guard-box">
-                <div class="z-ui-guard-k">TOP AD SOURCE (GROWTH)</div>
-                <div class="z-ui-guard-v" style="font-size:13px;">FB Ad: PJ 3-Unit Service</div>
-                <div class="z-ui-ok" style="font-size:11.5px; margin-top:2px;">9 of 14 bookings from this ad</div>
-              </div>
-            </div>
+          <div class="z-app-shot-wrap">
+            <img src="/assets/app/feature-06-report.png" alt="Zentra MY Dashboard showing the weekly Monday report with appointments booked and time saved alongside the Conversion funnel and By Source ad tracking table" width="1280" height="800" class="z-app-shot" loading="lazy">
           </div>
-
           <div class="z-app-caption">
             <span class="z-app-caption-label">SHOWN HERE</span>
-            <span>Monday Telegram summary, automatic Hot/Warm/Cold sorting, and ad-to-booking tracking (Growth).</span>
+            <span>Weekly Monday report (Dashboard + Telegram) next to your Conversion funnel and By-Source ad tracking (Growth).</span>
           </div>
         </div>
       </div>
