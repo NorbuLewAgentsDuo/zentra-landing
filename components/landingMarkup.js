@@ -101,50 +101,53 @@ const markup = `
       <span class="z-eyebrow-dot" aria-hidden="true"></span>
       <span>The problem</span>
     </div>
-    <h2 class="reveal z-h2">Quiet doesn&rsquo;t always mean no.</h2>
+    <h2 class="reveal z-h2" style="max-width:26ch;">No reply doesn&rsquo;t mean no sale.</h2>
 
     <div class="z-problem-grid">
       <div>
-        <p class="reveal z-lead" style="margin-bottom:28px; max-width:54ch;">
-          Someone asked for your price, then got busy, compared a few shops, or waited for their partner to decide. Their chat is still sitting in your WhatsApp. Your team is busy replying to today&rsquo;s customers, so nobody goes back to follow them up.
+        <p class="reveal z-lead" style="margin-bottom:28px; max-width:52ch;">
+          People ask for your price, get busy, and forget to reply. Their chat sits in your WhatsApp while your team handles new messages &mdash; so nobody follows them up.
         </p>
 
         <div class="reveal">
           <div class="z-problem-row">
             <span class="z-mono" style="color:var(--accent-soft); font-size:13px; font-weight:500; width:26px; flex-shrink:0; padding-top:2px;">01</span>
             <div>
-              <h3 style="margin:0 0 4px; font-size:15.5px; font-weight:600; color:#fff;">Quiet chats get buried fast</h3>
-              <div style="font-size:14px; color:var(--text-muted); line-height:1.6;">Customers message during lunch or after work, get distracted, and drop below today&rsquo;s new enquiries.</div>
+              <h3 style="margin:0 0 4px; font-size:15.5px; font-weight:600; color:#fff;">Unreplied chats get buried fast</h3>
+              <div style="font-size:14px; color:var(--text-muted); line-height:1.6;">New messages push yesterday&rsquo;s customers down your WhatsApp list.</div>
             </div>
           </div>
           <div class="z-problem-row">
             <span class="z-mono" style="color:var(--accent-soft); font-size:13px; font-weight:500; width:26px; flex-shrink:0; padding-top:2px;">02</span>
             <div>
-              <h3 style="margin:0 0 4px; font-size:15.5px; font-weight:600; color:#fff;">Blasting everyone at once hurts trust</h3>
-              <div style="font-size:14px; color:var(--text-muted); line-height:1.6;">Sending a mass promo feels like spam. Polite follow-ups sent a few at a time get real replies.</div>
+              <h3 style="margin:0 0 4px; font-size:15.5px; font-weight:600; color:#fff;">Mass blasts feel like spam</h3>
+              <div style="font-size:14px; color:var(--text-muted); line-height:1.6;">Polite, personal follow-ups get real replies without annoying customers.</div>
             </div>
           </div>
           <div class="z-problem-row">
             <span class="z-mono" style="color:var(--accent-soft); font-size:13px; font-weight:500; width:26px; flex-shrink:0; padding-top:2px;">03</span>
             <div>
-              <h3 style="margin:0 0 4px; font-size:15.5px; font-weight:600; color:#fff;">Interested replies cool off when you&rsquo;re busy</h3>
-              <div style="font-size:14px; color:var(--text-muted); line-height:1.6;">When a customer replies, a message needs to be drafted quickly, checked by a person, and turned into a booking.</div>
+              <h3 style="margin:0 0 4px; font-size:15.5px; font-weight:600; color:#fff;">Slow replies lose ready buyers</h3>
+              <div style="font-size:14px; color:var(--text-muted); line-height:1.6;">When someone replies, we draft the answer quickly for you to approve and book.</div>
             </div>
           </div>
         </div>
       </div>
 
       <div class="reveal z-diag-card">
-        <div class="z-mono" style="font-size:11.5px; letter-spacing:0.14em; text-transform:uppercase; color:var(--accent-soft); margin-bottom:12px;">2-minute check · no charge</div>
-        <h3 style="margin:0 0 20px; font-size:clamp(20px,2vw,24px); color:#fff; font-weight:700; line-height:1.3; letter-spacing:-0.015em;">
-          See which of 5 places loses you the most WhatsApp enquiries.
+        <div class="z-mono" style="font-size:11.5px; letter-spacing:0.14em; text-transform:uppercase; color:var(--accent-soft); margin-bottom:10px;">2-minute check · no charge</div>
+        <h3 style="margin:0 0 8px; font-size:clamp(20px,2vw,24px); color:#fff; font-weight:700; line-height:1.25; letter-spacing:-0.015em;">
+          Find where you lose WhatsApp customers.
         </h3>
+        <p style="margin:0 0 18px; font-size:14px; color:var(--text-muted); line-height:1.55;">
+          Answer 6 quick questions. We check 5 key areas:
+        </p>
         <div>
-          <div class="z-diag-item"><span class="z-mono" style="color:var(--accent-soft); font-weight:500;">01</span><span>Reply speed after hours</span></div>
-          <div class="z-diag-item"><span class="z-mono" style="color:var(--accent-soft); font-weight:500;">02</span><span>Follow-up when a customer asks for your price and goes quiet</span></div>
-          <div class="z-diag-item"><span class="z-mono" style="color:var(--accent-soft); font-weight:500;">03</span><span>Knowing what they need before you quote or book</span></div>
-          <div class="z-diag-item"><span class="z-mono" style="color:var(--accent-soft); font-weight:500;">04</span><span>How fast your team knows someone is ready to buy</span></div>
-          <div class="z-diag-item"><span class="z-mono" style="color:var(--accent-soft); font-weight:500;">05</span><span>Knowing which ad or post brought in last month&rsquo;s customers</span></div>
+          <div class="z-diag-item"><span class="z-mono" style="color:var(--accent-soft); font-weight:500;">01</span><span><strong style="color:#fff; font-weight:600;">After-hours replies</strong> &mdash; how fast evening messages get answered</span></div>
+          <div class="z-diag-item"><span class="z-mono" style="color:var(--accent-soft); font-weight:500;">02</span><span><strong style="color:#fff; font-weight:600;">Price follow-up</strong> &mdash; what happens after someone stops replying</span></div>
+          <div class="z-diag-item"><span class="z-mono" style="color:var(--accent-soft); font-weight:500;">03</span><span><strong style="color:#fff; font-weight:600;">Customer needs</strong> &mdash; knowing budget and timing before quoting</span></div>
+          <div class="z-diag-item"><span class="z-mono" style="color:var(--accent-soft); font-weight:500;">04</span><span><strong style="color:#fff; font-weight:600;">Team alerts</strong> &mdash; how fast staff know someone is ready to buy</span></div>
+          <div class="z-diag-item"><span class="z-mono" style="color:var(--accent-soft); font-weight:500;">05</span><span><strong style="color:#fff; font-weight:600;">Ad tracking</strong> &mdash; knowing which ad or post brings real bookings</span></div>
         </div>
         <a href="__LEAK_FINDER_URL__" class="z-btn-primary" style="width:100%;">
           Find your leak (2 minutes)
@@ -320,7 +323,7 @@ const markup = `
           <span style="font-size:16px; font-weight:500; color:rgba(255,255,255,0.88);">one time</span>
         </div>
         <p style="margin:0; font-size:15.5px; line-height:1.65; color:rgba(255,255,255,0.92); max-width:54ch;">
-          We set up your system, follow up everyone who went quiet over 14 days, and keep following up new WhatsApp enquiries for the rest of your first month. Paid once before we start.
+          We set up your system, follow up quiet WhatsApp chats for 14 days, and keep following up new enquiries for the rest of month 1. Paid once before we start.
         </p>
         <div class="z-sprint-facts">
           <span>Starts within 3 working days</span>
@@ -353,7 +356,7 @@ const markup = `
             <span class="z-tier-price">RM800</span><span style="font-size:14px; color:var(--text-muted);">/month</span>
           </div>
         </div>
-        <p style="margin:8px 0 0; font-size:14px; color:var(--text-muted); line-height:1.55;">For keeping every new WhatsApp enquiry followed up and booked.</p>
+        <p style="margin:8px 0 0; font-size:14px; color:var(--text-muted); line-height:1.55;">Keep every new WhatsApp enquiry followed up and booked.</p>
         <ul class="z-check-list">
           <li><svg class="z-check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>WhatsApp follow-up on every new enquiry (up to 15 a day)</span></li>
           <li><svg class="z-check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Replies written in your tone, approved by a person before sending</span></li>
@@ -384,7 +387,7 @@ const markup = `
     </div>
 
     <div class="reveal z-meta-note">
-      Meta charges a small fee for each WhatsApp marketing message, about <strong style="color:#fff;">RM0.35 per message</strong>. We pass it on at cost and show you the estimate before anything is sent. Nothing bills automatically after month 1.
+      Meta charges about <strong style="color:#fff;">RM0.35 per WhatsApp marketing message</strong>. You pay Meta&rsquo;s exact cost (we show the estimate first). Nothing bills automatically after month 1.
     </div>
   </div>
 </section>
@@ -419,7 +422,7 @@ __CLIENT_FEEDBACK_SECTION__
       <span class="z-eyebrow-dot" aria-hidden="true"></span>
       <span>Is it right for you?</span>
     </div>
-    <h2 class="reveal z-h2" style="margin-bottom:28px;">Good fit vs not yet.</h2>
+    <h2 class="reveal z-h2" style="margin-bottom:28px; max-width:26ch;">Is this right for your business?</h2>
 
     <div class="reveal z-fit-grid">
       <div class="z-card" style="border-color:rgba(0,33,243,0.45);">
@@ -427,11 +430,11 @@ __CLIENT_FEEDBACK_SECTION__
         <ul class="z-check-list" style="margin-top:0; padding-top:0; border-top:none;">
           <li>
             <svg class="z-check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
-            <span><strong style="color:#fff; font-weight:600;">50 or more quiet WhatsApp enquiries</strong> that never booked</span>
+            <span><strong style="color:#fff; font-weight:600;">50 or more WhatsApp customers</strong> who asked and never booked</span>
           </li>
           <li>
             <svg class="z-check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
-            <span>Someone on your team who can take bookings within 48 hours</span>
+            <span>Someone on your team can reply to bookings within 48 hours</span>
           </li>
         </ul>
       </div>
@@ -441,15 +444,15 @@ __CLIENT_FEEDBACK_SECTION__
         <ul class="z-check-list" style="margin-top:0; padding-top:0; border-top:none;">
           <li style="color:var(--text-muted);">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:3px; flex-shrink:0;" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
-            <span>Fewer than 50 quiet enquiries</span>
+            <span>Fewer than 50 unbooked WhatsApp enquiries</span>
           </li>
           <li style="color:var(--text-muted);">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:3px; flex-shrink:0;" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
-            <span>Sales under RM100 each</span>
+            <span>Average sale under RM100</span>
           </li>
           <li style="color:var(--text-muted);">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:3px; flex-shrink:0;" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
-            <span>You want a bot that runs with nobody checking it</span>
+            <span>You want an auto-bot with nobody checking messages</span>
           </li>
         </ul>
       </div>
@@ -526,9 +529,9 @@ __CLIENT_FEEDBACK_SECTION__
       <span class="z-eyebrow-dot" aria-hidden="true"></span>
       <span>2-minute check · no charge</span>
     </div>
-    <h2 class="z-h2" style="margin:0 auto 14px; max-width:18ch; text-align:center;">See where your enquiries get stuck.</h2>
+    <h2 class="z-h2" style="margin:0 auto 14px; max-width:22ch; text-align:center;">Find where you lose WhatsApp customers.</h2>
     <p style="font-size:16px; line-height:1.65; color:var(--text-body); margin:0 auto 28px; max-width:46ch;">
-      6 quick questions, takes 2 minutes, no charge.
+      6 quick questions. Takes 2 minutes, no charge.
     </p>
     <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:16px 24px;">
       <a href="__LEAK_FINDER_URL__" class="z-btn-primary">
