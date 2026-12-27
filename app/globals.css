@@ -780,34 +780,149 @@ a, button, [role="button"] { touch-action: manipulation; }
   margin-bottom: 22px;
 }
 
-.z-get-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+/* --- vertical connected step timeline --- */
+.z-timeline {
+  position: relative;
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 54px;
+  display: flex;
+  flex-direction: column;
   gap: 16px;
 }
 
-.z-get-banner {
-  grid-column: 1 / -1;
-  background: linear-gradient(125deg, #0b1260 0%, #0021F3 100%);
-  border: 1px solid rgba(164, 180, 255, 0.34);
+.z-timeline::before {
+  content: '';
+  position: absolute;
+  left: 17px;
+  top: 24px;
+  bottom: 24px;
+  width: 2px;
+  background: linear-gradient(
+    180deg,
+    #0021F3 0%,
+    rgba(164, 180, 255, 0.52) 50%,
+    #0021F3 100%
+  );
+  border-radius: 2px;
+}
+
+.z-tl-item {
+  position: relative;
+}
+
+.z-tl-node {
+  position: absolute;
+  left: -54px;
+  top: 20px;
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  border: 1px solid rgba(164, 180, 255, 0.45);
+  box-shadow: 0 0 0 6px var(--bg), 0 8px 22px -6px rgba(0, 33, 243, 0.85);
+  font-family: 'DM Mono', monospace;
+  font-size: 13.5px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+}
+
+.z-tl-item-final .z-tl-node {
+  background: #ffffff;
+  color: #050a38;
+  border-color: #ffffff;
+  box-shadow: 0 0 0 6px var(--bg), 0 10px 26px -4px rgba(0, 33, 243, 0.95);
+}
+
+.z-tl-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
   border-radius: 14px;
-  padding: 24px 26px;
+  padding: 20px 24px;
+  transition: border-color 180ms ease, background-color 180ms ease;
+}
+
+.z-tl-step {
+  display: inline-block;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(0, 33, 243, 0.16);
+  border: 1px solid rgba(164, 180, 255, 0.28);
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--accent-soft);
+  margin-bottom: 10px;
+}
+
+.z-tl-card .z-card-title {
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+.z-tl-card .z-card-text {
+  color: var(--text-body);
+  max-width: 62ch;
+}
+
+.z-tl-card-final {
+  background: linear-gradient(125deg, #0b1260 0%, #0021F3 100%);
+  border-color: rgba(164, 180, 255, 0.42);
   display: flex;
   align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
-  gap: 16px 32px;
+  gap: 16px 28px;
+  padding: 24px 26px;
 }
 
-.z-steps-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
+.z-tl-card-final .z-tl-step {
+  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(255, 255, 255, 0.3);
+  color: #ffffff;
 }
 
-.z-step-final {
-  background: linear-gradient(160deg, #0c1260, #0021F3);
-  border-color: rgba(164, 180, 255, 0.38);
+.z-tl-card-final .z-card-text {
+  color: rgba(255, 255, 255, 0.92);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .z-tl-card:hover {
+    border-color: rgba(164, 180, 255, 0.36);
+  }
+  .z-tl-card-final:hover {
+    border-color: rgba(255, 255, 255, 0.55);
+  }
+}
+
+@media (max-width: 620px) {
+  .z-timeline {
+    padding-left: 44px;
+    gap: 14px;
+  }
+  .z-timeline::before {
+    left: 14px;
+  }
+  .z-tl-node {
+    left: -44px;
+    top: 18px;
+    width: 30px;
+    height: 30px;
+    font-size: 12.5px;
+    box-shadow: 0 0 0 5px var(--bg), 0 6px 18px -5px rgba(0, 33, 243, 0.85);
+  }
+  .z-tl-card,
+  .z-tl-card-final {
+    padding: 18px 18px;
+  }
+  .z-tl-card-final .z-btn-white {
+    width: 100%;
+  }
 }
 
 /* --- pricing --- */

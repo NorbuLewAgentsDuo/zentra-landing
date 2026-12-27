@@ -157,109 +157,148 @@ const markup = `
 
 <!-- ===================== WHAT YOU GET ===================== -->
 <section id="what-you-get" class="z-section">
-  <div class="z-wrap">
+  <div class="z-wrap-narrow">
     <div class="reveal z-eyebrow">
       <span class="z-eyebrow-dot" aria-hidden="true"></span>
-      <span>What you get</span>
+      <span>What you get · Step by step</span>
     </div>
-    <div class="reveal z-section-head">
-      <h2 class="z-h2" style="margin:0;">Done for you in 14 days.</h2>
-      <p style="font-size:15px; line-height:1.62; color:var(--text-body); max-width:44ch; margin:0;">
-        We work with your existing WhatsApp Business number and customer list. Nothing is sent without your approval.
+    <div class="reveal" style="margin-bottom:clamp(32px,4vw,44px);">
+      <h2 class="z-h2" style="margin:0 0 12px;">Done for you in 14 days.</h2>
+      <p class="z-lead" style="max-width:56ch;">
+        We use your existing WhatsApp Business number and customer list. Nothing is sent without your approval.
       </p>
     </div>
 
-    <div class="reveal z-get-grid">
-      <div class="z-card">
-        <span class="z-card-num">01</span>
-        <h3 class="z-card-title">Your enquiry list, cleaned up</h3>
-        <p class="z-card-text">Send us your WhatsApp contacts, Excel or CSV. We remove duplicates and anyone who asked not to be contacted.</p>
-      </div>
-      <div class="z-card">
-        <span class="z-card-num">02</span>
-        <h3 class="z-card-title">Three follow-up messages in your tone</h3>
-        <p class="z-card-text">Written from your price list and common customer questions, in English, BM or 中文. You approve them first.</p>
-      </div>
-      <div class="z-card">
-        <span class="z-card-num">03</span>
-        <h3 class="z-card-title">Sent a few at a time</h3>
-        <p class="z-card-text">We never blast everyone at once, and anyone can reply STOP to opt out immediately.</p>
-      </div>
-      <div class="z-card">
-        <span class="z-card-num">04</span>
-        <h3 class="z-card-title">Replies drafted for you</h3>
-        <p class="z-card-text">When someone answers, a reply is drafted quickly and a person approves it before it goes out.</p>
-      </div>
-      <div class="z-card">
-        <span class="z-card-num">05</span>
-        <h3 class="z-card-title">Bookings straight to your calendar</h3>
-        <p class="z-card-text">Interested customers get your booking link. If someone is ready to buy, your team gets alerted right away.</p>
-      </div>
-      <div class="z-card">
-        <span class="z-card-num">06</span>
-        <h3 class="z-card-title">Clear results report on Day 14</h3>
-        <p class="z-card-text">One simple page: how many we messaged, how many replied, how many booked, how many said stop, and the reasons people didn&rsquo;t buy.</p>
-      </div>
-      <div class="z-get-banner">
-        <div>
-          <span class="z-mono" style="font-size:12px; color:rgba(255,255,255,0.82); letter-spacing:0.08em;">07 · INCLUDED IN YOUR RM997</span>
-          <h3 style="margin:6px 0 6px; font-size:19px; font-weight:700; color:#fff;">The rest of your first month included</h3>
-          <p style="margin:0; font-size:14.5px; line-height:1.6; color:rgba(255,255,255,0.9); max-width:62ch;">
-            After the 14 days, we keep following up new WhatsApp enquiries until your first month ends. Then you decide whether to continue or stop.
-          </p>
+    <ol class="reveal z-timeline" aria-label="What you get step by step">
+      <li class="z-tl-item">
+        <span class="z-tl-node" aria-hidden="true">1</span>
+        <div class="z-tl-card">
+          <span class="z-tl-step">STEP 1</span>
+          <h3 class="z-card-title">Clean your contact list</h3>
+          <p class="z-card-text">Send us your WhatsApp contacts, Excel, or CSV. We remove duplicates and anyone who asked not to be contacted.</p>
         </div>
-        <a href="#pricing" class="z-btn-white">See pricing</a>
-      </div>
-    </div>
+      </li>
+      <li class="z-tl-item">
+        <span class="z-tl-node" aria-hidden="true">2</span>
+        <div class="z-tl-card">
+          <span class="z-tl-step">STEP 2</span>
+          <h3 class="z-card-title">Approve 3 follow-up messages</h3>
+          <p class="z-card-text">We write 3 polite messages in your tone (English, BM, or 中文) from your price list. Nothing sends until you approve.</p>
+        </div>
+      </li>
+      <li class="z-tl-item">
+        <span class="z-tl-node" aria-hidden="true">3</span>
+        <div class="z-tl-card">
+          <span class="z-tl-step">STEP 3</span>
+          <h3 class="z-card-title">Send a few at a time</h3>
+          <p class="z-card-text">Messages go out steadily in small groups — never a mass blast. Anyone can reply STOP anytime.</p>
+        </div>
+      </li>
+      <li class="z-tl-item">
+        <span class="z-tl-node" aria-hidden="true">4</span>
+        <div class="z-tl-card">
+          <span class="z-tl-step">STEP 4</span>
+          <h3 class="z-card-title">Human-approved replies</h3>
+          <p class="z-card-text">When a customer answers, we draft a reply quickly and a person checks it before sending.</p>
+        </div>
+      </li>
+      <li class="z-tl-item">
+        <span class="z-tl-node" aria-hidden="true">5</span>
+        <div class="z-tl-card">
+          <span class="z-tl-step">STEP 5</span>
+          <h3 class="z-card-title">Bookings &amp; team alerts</h3>
+          <p class="z-card-text">Interested customers get your booking link. Ready buyers trigger an instant alert to your team.</p>
+        </div>
+      </li>
+      <li class="z-tl-item">
+        <span class="z-tl-node" aria-hidden="true">6</span>
+        <div class="z-tl-card">
+          <span class="z-tl-step">STEP 6</span>
+          <h3 class="z-card-title">Day 14 results report</h3>
+          <p class="z-card-text">One clear page: how many we messaged, how many replied, how many booked, and why others didn&rsquo;t buy.</p>
+        </div>
+      </li>
+      <li class="z-tl-item z-tl-item-final">
+        <span class="z-tl-node" aria-hidden="true">7</span>
+        <div class="z-tl-card z-tl-card-final">
+          <div>
+            <span class="z-tl-step">STEP 7 · INCLUDED IN YOUR RM997</span>
+            <h3 class="z-card-title">Rest of Month 1 included</h3>
+            <p class="z-card-text">After Day 14, we keep following up new WhatsApp enquiries until your first month ends. Then you decide whether to continue or stop.</p>
+          </div>
+          <a href="#pricing" class="z-btn-white" style="flex-shrink:0;">See pricing</a>
+        </div>
+      </li>
+    </ol>
   </div>
 </section>
 
 <!-- ===================== HOW THE 14 DAYS RUN ===================== -->
 <section id="how" class="z-section">
-  <div class="z-wrap">
+  <div class="z-wrap-narrow">
     <div class="reveal z-eyebrow">
       <span class="z-eyebrow-dot" aria-hidden="true"></span>
-      <span>How it works</span>
+      <span>How it works · Day by day</span>
     </div>
-    <div class="reveal z-section-head">
-      <h2 class="z-h2" style="margin:0;">How the 14 days run.</h2>
-      <p style="font-size:15px; line-height:1.62; color:var(--text-body); max-width:44ch; margin:0;">
+    <div class="reveal" style="margin-bottom:clamp(32px,4vw,44px);">
+      <h2 class="z-h2" style="margin:0 0 12px;">How the 14 days run.</h2>
+      <p class="z-lead" style="max-width:56ch;">
         Setup starts within 3 working days after payment and receiving your list and prices.
       </p>
     </div>
 
-    <div class="reveal z-steps-grid">
-      <div class="z-card">
-        <span class="z-card-num">DAY 0</span>
-        <h3 class="z-card-title">15-minute start call</h3>
-        <p class="z-card-text">You share your contact list, price list, and the common questions customers ask.</p>
-      </div>
-      <div class="z-card">
-        <span class="z-card-num">DAY 1</span>
-        <h3 class="z-card-title">You approve the messages</h3>
-        <p class="z-card-text">We write three polite follow-up messages in your tone. Nothing sends until you say yes.</p>
-      </div>
-      <div class="z-card">
-        <span class="z-card-num">DAYS 2 TO 9</span>
-        <h3 class="z-card-title">Follow-ups go out steadily</h3>
-        <p class="z-card-text">Messages go out a few at a time. Replies are drafted quickly, approved by a person, and interested customers get booked.</p>
-      </div>
-      <div class="z-card">
-        <span class="z-card-num">DAY 7</span>
-        <h3 class="z-card-title">20-minute mid-point check-in</h3>
-        <p class="z-card-text">We review customer replies together and fine-tune the rest of the follow-ups.</p>
-      </div>
-      <div class="z-card">
-        <span class="z-card-num">DAYS 10 TO 13</span>
-        <h3 class="z-card-title">Final follow-ups</h3>
-        <p class="z-card-text">Remaining contacts receive polite follow-ups, with STOP respected immediately.</p>
-      </div>
-      <div class="z-card z-step-final">
-        <span class="z-card-num" style="color:rgba(255,255,255,0.85);">DAY 14</span>
-        <h3 class="z-card-title">Results report &amp; your choice</h3>
-        <p class="z-card-text" style="color:rgba(255,255,255,0.9);">You see the exact numbers and decide what happens next. Nothing bills automatically.</p>
-      </div>
-    </div>
+    <ol class="reveal z-timeline z-timeline-compact" aria-label="14-day timeline">
+      <li class="z-tl-item">
+        <span class="z-tl-node" aria-hidden="true">1</span>
+        <div class="z-tl-card">
+          <span class="z-tl-step">DAY 0</span>
+          <h3 class="z-card-title">15-minute start call</h3>
+          <p class="z-card-text">Send your contact list, price list, and common customer questions.</p>
+        </div>
+      </li>
+      <li class="z-tl-item">
+        <span class="z-tl-node" aria-hidden="true">2</span>
+        <div class="z-tl-card">
+          <span class="z-tl-step">DAY 1</span>
+          <h3 class="z-card-title">Approve your 3 messages</h3>
+          <p class="z-card-text">Review the messages we wrote in your tone. Nothing sends until you say yes.</p>
+        </div>
+      </li>
+      <li class="z-tl-item">
+        <span class="z-tl-node" aria-hidden="true">3</span>
+        <div class="z-tl-card">
+          <span class="z-tl-step">DAYS 2 TO 9</span>
+          <h3 class="z-card-title">Steady follow-ups &amp; bookings</h3>
+          <p class="z-card-text">Messages go out a few at a time. Replies are drafted, approved by a person, and interested customers get booked.</p>
+        </div>
+      </li>
+      <li class="z-tl-item">
+        <span class="z-tl-node" aria-hidden="true">4</span>
+        <div class="z-tl-card">
+          <span class="z-tl-step">DAY 7</span>
+          <h3 class="z-card-title">20-minute check-in</h3>
+          <p class="z-card-text">We review real replies together and fine-tune the rest of the messages.</p>
+        </div>
+      </li>
+      <li class="z-tl-item">
+        <span class="z-tl-node" aria-hidden="true">5</span>
+        <div class="z-tl-card">
+          <span class="z-tl-step">DAYS 10 TO 13</span>
+          <h3 class="z-card-title">Final follow-ups</h3>
+          <p class="z-card-text">Remaining contacts receive polite follow-ups, with STOP respected immediately.</p>
+        </div>
+      </li>
+      <li class="z-tl-item z-tl-item-final">
+        <span class="z-tl-node" aria-hidden="true">6</span>
+        <div class="z-tl-card z-tl-card-final">
+          <div>
+            <span class="z-tl-step">DAY 14 · FINISH</span>
+            <h3 class="z-card-title">Results report &amp; your choice</h3>
+            <p class="z-card-text">You see the exact numbers and choose to continue or stop. Nothing bills automatically.</p>
+          </div>
+        </div>
+      </li>
+    </ol>
   </div>
 </section>
 

@@ -32,19 +32,19 @@ const FAQS = [
 const HOW_IT_WORKS_STEPS = [
   {
     name: 'Day 0: 15-minute start call',
-    text: 'You share your contact list, price list, and the common questions customers ask.',
+    text: 'Send your contact list, price list, and common customer questions.',
   },
   {
-    name: 'Day 1: You approve the messages',
-    text: 'We write three polite follow-up messages in your tone. Nothing sends until you say yes.',
+    name: 'Day 1: Approve your 3 messages',
+    text: 'Review the messages we wrote in your tone. Nothing sends until you say yes.',
   },
   {
-    name: 'Days 2 to 9: Follow-ups go out steadily',
-    text: 'Messages go out a few at a time. Replies are drafted quickly, approved by a person, and interested customers get booked.',
+    name: 'Days 2 to 9: Steady follow-ups and bookings',
+    text: 'Messages go out a few at a time. Replies are drafted, approved by a person, and interested customers get booked.',
   },
   {
-    name: 'Day 7: 20-minute mid-point check-in',
-    text: 'We review customer replies together and fine-tune the rest of the follow-ups.',
+    name: 'Day 7: 20-minute check-in',
+    text: 'We review real replies together and fine-tune the rest of the messages.',
   },
   {
     name: 'Days 10 to 13: Final follow-ups',
@@ -52,7 +52,7 @@ const HOW_IT_WORKS_STEPS = [
   },
   {
     name: 'Day 14: Results report and your choice',
-    text: 'You see the exact numbers and decide what happens next. Nothing bills automatically.',
+    text: 'You see the exact numbers and choose to continue or stop. Nothing bills automatically.',
   },
 ];
 
