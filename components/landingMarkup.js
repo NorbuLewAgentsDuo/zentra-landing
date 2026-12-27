@@ -1,98 +1,92 @@
-// Hand-edited on 17 Dec 2026 for Single Funnel Offer Page v2 (Malaysian software companies on WhatsApp).
-// Static markup preserving the command-board design & CSS hooks; interactivity lives in DesignInteractions.jsx.
-// Every CTA resolves __LEAK_FINDER_URL__ via lib/config.js (/leads?niche=software&utm_source=website&utm_medium=referral&utm_campaign=leakfinder).
+// Hand-edited on 27 Dec 2026 for Zentra MY website v3 (general Malaysian businesses on WhatsApp).
+// Do NOT run scripts/build-markup.mjs — it overwrites this file from an older design export.
+// Interactivity lives in components/DesignInteractions.jsx and components/SiteChrome.jsx.
+// Placeholders (__LEAK_FINDER_URL__, __APPLY_URL__, and client feedback slots) are injected in app/page.js.
 
 const markup = `
-<div style="position:relative; background:#050406; min-height:100vh; overflow:hidden;">
-
-<div style="position:fixed; inset:0; pointer-events:none; z-index:0; background:radial-gradient(900px 560px at 80% -6%, rgba(0,33,243,0.20), transparent 62%), radial-gradient(760px 620px at 2% 34%, rgba(0,33,243,0.10), transparent 60%);"></div>
+<div class="z-page">
+<div class="z-ambient" aria-hidden="true"></div>
 
 <!-- ===================== NAV ===================== -->
-<nav style="position:fixed; top:0; left:0; right:0; z-index:80; display:flex; align-items:center; justify-content:space-between; padding:14px clamp(18px,5vw,44px); background:rgba(5,4,8,0.7); backdrop-filter:blur(18px); -webkit-backdrop-filter:blur(18px); border-bottom:1px solid rgba(193,191,227,0.12);">
-  <a href="#top" data-z-close="" style="display:flex; align-items:center; gap:11px; text-decoration:none;">
-    <img src="/assets/design/06660a1d-9154-4c8e-b479-bf8f9428e4aa.png" alt="Zentra MY" style="height:36px; width:36px; display:block; border-radius:8px;">
-    <span class="z-disp" style="font-size:21px; font-weight:800; letter-spacing:-0.5px; color:#fff; text-transform:uppercase;">Zentra MY</span>
+<nav class="z-nav" aria-label="Primary navigation">
+  <a href="#top" data-z-close="" class="z-brand">
+    <img src="/assets/design/06660a1d-9154-4c8e-b479-bf8f9428e4aa.png" alt="Zentra MY logo" width="34" height="34" loading="eager">
+    <span>Zentra MY</span>
   </a>
-  <ul class="z-nav-links" style="display:flex; gap:28px; list-style:none; margin:0; padding:0;">
-    <li><a href="#problem" class="z-mono" style="font-size:12px; letter-spacing:0.06em; text-transform:uppercase; color:#C1BFE3; text-decoration:none;">Problem</a></li>
-    <li><a href="#what-you-get" class="z-mono" style="font-size:12px; letter-spacing:0.06em; text-transform:uppercase; color:#C1BFE3; text-decoration:none;">What you get</a></li>
-    <li><a href="#how" class="z-mono" style="font-size:12px; letter-spacing:0.06em; text-transform:uppercase; color:#C1BFE3; text-decoration:none;">How it works</a></li>
-    <li><a href="#faq" class="z-mono" style="font-size:12px; letter-spacing:0.06em; text-transform:uppercase; color:#C1BFE3; text-decoration:none;">FAQ</a></li>
+  <ul class="z-nav-links">
+    <li><a href="#what-you-get">What you get</a></li>
+    <li><a href="#how">How it works</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+    __NAV_FEEDBACK_ITEM__
+    <li><a href="#faq">FAQ</a></li>
   </ul>
-  <a href="__LEAK_FINDER_URL__" class="z-nav-cta" style="display:inline-flex; align-items:center; gap:8px; padding:11px 20px; background:#0021F3; color:#fff; font-size:12.5px; font-weight:600; text-decoration:none; box-shadow:0 8px 26px -10px rgba(0,33,243,0.85);">Find your leak
-    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
+  <a href="__LEAK_FINDER_URL__" class="z-nav-cta">
+    Find your leak
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
   </a>
-  <button data-z-toggle="" class="z-hamburger" aria-label="Menu" style="width:42px; height:42px; align-items:center; justify-content:center; background:rgba(255,255,255,0.05); border:1px solid rgba(193,191,227,0.18); color:#fff; cursor:pointer;">
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+  <button type="button" data-z-toggle="" class="z-hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="z-mobile-menu">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
   </button>
 </nav>
 
 <!-- mobile menu -->
-<div class="z-mobilemenu" data-z-menu="" style="position:fixed; top:60px; left:10px; right:10px; z-index:79; background:#0a0919; border:1px solid rgba(193,191,227,0.2); padding:14px; box-shadow:0 24px 60px -20px rgba(0,0,0,0.8);">
-  <a href="#problem" data-z-close="" style="display:block; padding:14px 16px; color:#fff; font-size:16px; font-weight:500; text-decoration:none;">Problem</a>
-  <a href="#what-you-get" data-z-close="" style="display:block; padding:14px 16px; color:#fff; font-size:16px; font-weight:500; text-decoration:none;">What you get</a>
-  <a href="#how" data-z-close="" style="display:block; padding:14px 16px; color:#fff; font-size:16px; font-weight:500; text-decoration:none;">How it works</a>
-  <a href="#faq" data-z-close="" style="display:block; padding:14px 16px; color:#fff; font-size:16px; font-weight:500; text-decoration:none;">FAQ</a>
-  <a href="__LEAK_FINDER_URL__" data-z-close="" style="display:block; margin-top:8px; padding:15px 16px; background:#0021F3; color:#fff; font-size:15px; font-weight:600; text-align:center; text-decoration:none;">Find your leak (2 minutes)</a>
+<div id="z-mobile-menu" class="z-mobilemenu" data-z-menu="" role="navigation" aria-label="Mobile navigation" aria-hidden="true">
+  <a href="#what-you-get" data-z-close="">What you get</a>
+  <a href="#how" data-z-close="">How it works</a>
+  <a href="#pricing" data-z-close="">Pricing</a>
+  __MOBILE_NAV_FEEDBACK_ITEM__
+  <a href="#faq" data-z-close="">FAQ</a>
+  <a href="__LEAK_FINDER_URL__" data-z-close="" class="z-mobilemenu-cta">Find your leak (2 minutes)</a>
 </div>
 
+<main>
 <!-- ===================== HERO ===================== -->
-<section id="top" style="position:relative; z-index:1; padding:clamp(120px,15vw,158px) clamp(18px,5vw,44px) 0;">
-  <div style="max-width:1240px; margin:0 auto;">
-    <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:14px; margin-bottom:clamp(24px,3.5vw,40px);">
-      <div style="display:inline-flex; align-items:center; gap:9px;">
-        <span style="width:7px; height:7px; border-radius:50%; background:#22c55e; animation:zblink 2.2s infinite;"></span>
-        <span class="z-mono" style="font-size:11px; letter-spacing:0.16em; text-transform:uppercase; color:#C1BFE3;">AI Sprint · for Malaysian software companies running WhatsApp ads</span>
+<section id="top" class="z-hero">
+  <div class="z-wrap z-hero-grid">
+    <div>
+      <div class="z-hero-badge">
+        <span class="z-hero-dot" aria-hidden="true"></span>
+        <span>For Malaysian businesses that get enquiries on WhatsApp</span>
       </div>
-      <span class="z-mono z-sidelbl" style="font-size:11px; letter-spacing:0.16em; text-transform:uppercase; color:#56557e; text-align:right; line-height:1.5;">14-day dead-lead sprint<br>Human-approved on your WhatsApp</span>
-    </div>
 
-    <h1 class="z-disp" style="margin:0; font-weight:900; line-height:0.96; letter-spacing:-0.02em; text-transform:uppercase; font-size:clamp(32px,5.4vw,76px); max-width:19ch;">
-      <span style="display:block; color:#fff;">Your old WhatsApp enquiries</span>
-      <span style="display:block; color:#fff;">are booked demos you <span class="z-hl">already paid for.</span></span>
-    </h1>
+      <h1 class="z-h1">Stop losing WhatsApp customers who went quiet.</h1>
 
-    <div class="z-2col" style="display:grid; grid-template-columns:1.1fr 0.9fr; gap:clamp(24px,4vw,60px); align-items:end; margin-top:clamp(28px,4vw,48px);">
-      <p style="font-size:clamp(15px,1.5vw,18px); line-height:1.65; color:#C1BFE3; max-width:580px; margin:0;">In 14 days we follow up every demo enquiry that went quiet, in your tone, in small waves, and book the warm ones into your calendar. Done for you. You approve every message before it goes out.</p>
-      <div style="display:flex; flex-wrap:wrap; gap:12px; justify-self:start;">
-        <a href="__LEAK_FINDER_URL__" style="display:inline-flex; align-items:center; gap:9px; padding:16px 28px; background:#0021F3; color:#fff; font-size:15px; font-weight:600; text-decoration:none; box-shadow:0 14px 40px -12px rgba(0,33,243,0.9);">Find your leak (2 minutes)
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
+      <p class="z-hero-copy">
+        We follow up everyone who messaged you on WhatsApp and went quiet, and book the ones still interested. 14 days, done for you, you approve every message. <span class="z-hero-price">RM997.</span>
+      </p>
+
+      <div class="z-hero-actions" data-z-hero-cta="">
+        <a href="__LEAK_FINDER_URL__" class="z-btn-primary">
+          Find your leak (2 minutes)
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
         </a>
+        <a href="#pricing" class="z-btn-secondary">See pricing</a>
       </div>
-      <p class="z-mono" style="grid-column:1 / -1; margin:0; font-size:11.5px; letter-spacing:0.1em; text-transform:uppercase; color:#56557e;">5 questions. See which of 5 places loses you the most enquiries. Price and terms are shown upfront, right after your result.</p>
-    </div>
-  </div>
 
-  <!-- wave band + phone mock -->
-  <div class="z-herolow" style="position:relative; margin-top:clamp(36px,5vw,64px); display:grid; grid-template-columns:1fr 380px; gap:0; align-items:end; max-width:1400px; margin-left:auto; margin-right:auto;">
-    <div style="position:relative; height:clamp(280px,34vw,440px);">
-      <canvas id="zwave" style="position:absolute; inset:0; width:100%; height:100%; display:block;"></canvas>
-      <div style="position:absolute; left:clamp(4px,3vw,40px); bottom:22px; display:flex; gap:10px; flex-wrap:wrap; z-index:2;">
-        <div style="display:inline-flex; align-items:center; gap:8px; padding:9px 14px; background:rgba(5,4,8,0.7); border:1px solid rgba(193,191,227,0.28); backdrop-filter:blur(6px);"><span class="z-mono" style="font-size:12px; color:#C1BFE3;">Old enquiry → small wave → reply → booked demo</span></div>
-        <div style="display:inline-flex; align-items:center; gap:8px; padding:9px 14px; background:rgba(5,4,8,0.7); border:1px solid rgba(0,33,243,0.45); backdrop-filter:blur(6px);"><span class="z-mono" style="font-size:12px; color:#9fb0ff;">Nothing sends without your approval</span></div>
-      </div>
+      <p class="z-hero-note">6 quick questions · see where customers drop off · takes 2 minutes, no charge.</p>
     </div>
-    <!-- phone -->
-    <div style="position:relative; justify-self:center; width:100%; max-width:340px; padding:0 12px clamp(8px,2vw,20px); z-index:3;">
-      <div style="position:absolute; inset:-8% -4% 6% -4%; background:radial-gradient(circle at 60% 30%, rgba(0,33,243,0.4), transparent 62%); filter:blur(8px); animation:zglow 6s ease-in-out infinite;"></div>
-      <div style="position:relative; animation:zfloat 8s ease-in-out infinite; background:#0a0919; border:1px solid rgba(193,191,227,0.2); border-radius:26px; padding:13px; box-shadow:0 40px 90px -30px rgba(0,0,0,0.85), inset 0 0 0 1px rgba(255,255,255,0.04);">
-        <div style="display:flex; align-items:center; gap:11px; padding:8px 6px 12px;">
-          <div style="width:40px; height:40px; border-radius:50%; background:linear-gradient(135deg,#0021F3,#C1BFE3); display:flex; align-items:center; justify-content:center; font-weight:700; color:#fff; font-size:14px;">EX</div>
+
+    <!-- Example conversation -->
+    <div class="z-phone-wrap">
+      <div class="z-phone" role="region" aria-label="Example conversation">
+        <div class="z-phone-head">
+          <div class="z-phone-avatar" aria-hidden="true">AS</div>
           <div style="flex:1; min-width:0;">
-            <div style="font-size:14px; font-weight:600; color:#fff;">Quiet demo lead</div>
-            <div class="z-mono" style="font-size:10.5px; color:#8d8bc4; display:flex; align-items:center; gap:5px;">Software demo · example conversation</div>
+            <div style="font-size:14px; font-weight:600; color:#fff;">Aircon servicing enquiry</div>
+            <div class="z-mono" style="font-size:11px; color:var(--text-muted);">Example conversation</div>
           </div>
-          <svg width="19" height="19" viewBox="0 0 24 24" fill="#25D366"><path d="M12 2a10 10 0 0 0-8.5 15.3L2 22l4.8-1.4A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8.9-.1.2-.3.2-.5.1-1.3-.6-2.1-1.1-3-2.6-.2-.4.2-.4.6-1.2.1-.1 0-.3 0-.4 0-.1-.5-1.3-.7-1.7-.2-.5-.4-.4-.5-.4h-.5c-.1 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2.9 2.4c.1.2 1.6 2.5 4 3.4 1.4.6 2 .7 2.6.6.4-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1z"/></svg>
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="#25D366" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.3L2 22l4.8-1.4A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8.9-.1.2-.3.2-.5.1-1.3-.6-2.1-1.1-3-2.6-.2-.4.2-.4.6-1.2.1-.1 0-.3 0-.4 0-.1-.5-1.3-.7-1.7-.2-.5-.4-.4-.5-.4h-.5c-.1 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2.9 2.4c.1.2 1.6 2.5 4 3.4 1.4.6 2 .7 2.6.6.4-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1z"/></svg>
         </div>
-        <div style="background:#0d0b1c; border-radius:16px; padding:14px 12px; min-height:262px; display:flex; flex-direction:column; gap:9px;">
-          <div class="z-mono" style="align-self:center; font-size:9.5px; color:#8d8bc4; background:rgba(255,255,255,0.04); padding:4px 12px; border-radius:100px;">3 WEEKS AGO · 21:18</div>
-          <div style="align-self:flex-start; max-width:84%; background:#1a1763; color:#fff; padding:10px 13px; border-radius:14px 14px 14px 4px; font-size:12.5px; line-height:1.45;">Hi, saw your HR software ad — does it support 35 staff + PCB/EPF?</div>
-          <div class="z-mono" style="align-self:center; font-size:9.5px; color:#8d8bc4; background:rgba(255,255,255,0.04); padding:4px 12px; border-radius:100px;">SPRINT WAVE 1 · APPROVED</div>
-          <div class="z-replybubble" style="align-self:flex-end; max-width:88%; background:linear-gradient(135deg,#0021F3,#1a3bff); color:#fff; padding:10px 13px; border-radius:14px 14px 4px 14px; font-size:12.5px; line-height:1.45;">Hi — checking back on your 35-staff payroll question. Yes, EPF, SOCSO, EIS and PCB are built in. Still evaluating this month? (Reply STOP anytime.)</div>
-          <div style="align-self:flex-start; max-width:84%; background:#1a1763; color:#fff; padding:10px 13px; border-radius:14px 14px 14px 4px; font-size:12.5px; line-height:1.45;">Yes actually — got busy last month. Can we do a quick demo Thursday?</div>
-          <div style="align-self:flex-end; display:inline-flex; align-items:center; gap:6px; padding:5px 10px; background:rgba(0,33,243,0.16); border:1px solid rgba(0,33,243,0.4);">
-            <svg width="11" height="11" viewBox="0 0 24 24" fill="#9fb0ff"><path d="M13 2L3 14h7l-1 8 10-12h-7z"/></svg>
-            <span class="z-mono" style="font-size:9.5px; color:#9fb0ff;">Demo booked · handed to salesperson</span>
+
+        <div class="z-phone-body">
+          <div class="z-phone-pill">3 WEEKS AGO · 21:14</div>
+          <div class="z-msg-in">Hi, how much to service 3 aircon units in Subang?</div>
+          <div class="z-phone-pill">FOLLOW-UP 1 · APPROVED BY YOU</div>
+          <div class="z-msg-out">Hi — checking back on your aircon servicing enquiry with us. Still looking to get it done this week? (Reply STOP anytime.)</div>
+          <div class="z-msg-in">Hi! Sorry got busy. Yes, 3 units in Subang — do you have Saturday morning?</div>
+          <div class="z-phone-status">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+            <span>Booked Saturday morning · team alerted</span>
           </div>
         </div>
       </div>
@@ -100,46 +94,61 @@ const markup = `
   </div>
 </section>
 
-<!-- ===================== PROBLEM ===================== -->
-<section id="problem" style="position:relative; z-index:1; padding:clamp(80px,11vw,140px) clamp(18px,5vw,44px); border-top:1px solid rgba(193,191,227,0.12);">
-  <div style="max-width:1240px; margin:0 auto;">
-    <div class="reveal" style="display:flex; align-items:center; gap:10px; margin-bottom:26px;">
-      <span style="width:8px; height:8px; background:#0021F3;"></span>
-      <span class="z-mono" style="font-size:11px; letter-spacing:0.22em; text-transform:uppercase; color:#C1BFE3;">Problem</span>
+<!-- ===================== THE PROBLEM ===================== -->
+<section id="problem" class="z-section">
+  <div class="z-wrap">
+    <div class="reveal z-eyebrow">
+      <span class="z-eyebrow-dot" aria-hidden="true"></span>
+      <span>The problem</span>
     </div>
-    <h2 class="z-disp reveal" style="margin:0 0 clamp(32px,4.5vw,52px); font-weight:800; text-transform:uppercase; line-height:0.98; letter-spacing:-0.02em; font-size:clamp(30px,5vw,66px); max-width:17ch;">Quiet chats aren't dead leads. They're <span class="z-hl">unworked demos.</span></h2>
+    <h2 class="reveal z-h2">Quiet doesn&rsquo;t always mean no.</h2>
 
-    <div class="z-2col" style="display:grid; grid-template-columns:1.05fr 0.95fr; gap:clamp(28px,4vw,56px); align-items:start;">
+    <div class="z-problem-grid">
       <div>
-        <p class="reveal" style="font-size:clamp(16px,1.7vw,19px); line-height:1.7; color:#C1BFE3; max-width:540px; margin:0 0 32px;">Every enquiry that asked about a demo and went quiet is still sitting in your WhatsApp. You already paid Meta for those clicks. Most of those people were busy, comparing quotes or waiting on their boss. They weren&rsquo;t saying no. But nobody on your team has time to open 300 old chats one by one and write something that doesn&rsquo;t sound like a blast. New enquiries come first. Old ones just sit there.</p>
-        <div class="reveal" style="display:flex; flex-direction:column;">
-          <div style="display:flex; gap:20px; padding:20px 0; border-top:1px solid rgba(193,191,227,0.14);">
-            <span class="z-mono z-disp" style="color:#0021F3; font-size:14px; font-weight:700; padding-top:2px; width:28px; flex-shrink:0;">01</span>
-            <div><div style="font-size:16px; font-weight:600; margin-bottom:5px; color:#fff;">Paid clicks pile up in chat history</div><div style="font-size:14px; color:#8d8bc4; line-height:1.55;">Prospects ask one question between meetings, get pulled away, and slide below newer WhatsApp threads.</div></div>
+        <p class="reveal z-lead" style="margin-bottom:28px; max-width:54ch;">
+          Someone asked for your price, then got busy, compared a few shops, or waited for their partner to decide. Their chat is still sitting in your WhatsApp. Your team is busy replying to today&rsquo;s customers, so nobody goes back to follow them up.
+        </p>
+
+        <div class="reveal">
+          <div class="z-problem-row">
+            <span class="z-mono" style="color:var(--accent-soft); font-size:13px; font-weight:500; width:26px; flex-shrink:0; padding-top:2px;">01</span>
+            <div>
+              <h3 style="margin:0 0 4px; font-size:15.5px; font-weight:600; color:#fff;">Quiet chats get buried fast</h3>
+              <div style="font-size:14px; color:var(--text-muted); line-height:1.6;">Customers message during lunch or after work, get distracted, and drop below today&rsquo;s new enquiries.</div>
+            </div>
           </div>
-          <div style="display:flex; gap:20px; padding:20px 0; border-top:1px solid rgba(193,191,227,0.14);">
-            <span class="z-mono z-disp" style="color:#0021F3; font-size:14px; font-weight:700; padding-top:2px; width:28px; flex-shrink:0;">02</span>
-            <div><div style="font-size:16px; font-weight:600; margin-bottom:5px; color:#fff;">Broadcast blasts burn trust (and numbers)</div><div style="font-size:14px; color:#8d8bc4; line-height:1.55;">Generic promos feel like spam. Real reactivation takes small waves, your actual tone, and human approval.</div></div>
+          <div class="z-problem-row">
+            <span class="z-mono" style="color:var(--accent-soft); font-size:13px; font-weight:500; width:26px; flex-shrink:0; padding-top:2px;">02</span>
+            <div>
+              <h3 style="margin:0 0 4px; font-size:15.5px; font-weight:600; color:#fff;">Blasting everyone at once hurts trust</h3>
+              <div style="font-size:14px; color:var(--text-muted); line-height:1.6;">Sending a mass promo feels like spam. Polite follow-ups sent a few at a time get real replies.</div>
+            </div>
           </div>
-          <div style="display:flex; gap:20px; padding:20px 0; border-top:1px solid rgba(193,191,227,0.14); border-bottom:1px solid rgba(193,191,227,0.14);">
-            <span class="z-mono z-disp" style="color:#0021F3; font-size:14px; font-weight:700; padding-top:2px; width:28px; flex-shrink:0;">03</span>
-            <div><div style="font-size:16px; font-weight:600; margin-bottom:5px; color:#fff;">Warm replies cool off if nobody answers fast</div><div style="font-size:14px; color:#8d8bc4; line-height:1.55;">Re-opening 200 chats only works when someone answers replies within minutes and moves warm buyers straight to your calendar.</div></div>
+          <div class="z-problem-row">
+            <span class="z-mono" style="color:var(--accent-soft); font-size:13px; font-weight:500; width:26px; flex-shrink:0; padding-top:2px;">03</span>
+            <div>
+              <h3 style="margin:0 0 4px; font-size:15.5px; font-weight:600; color:#fff;">Interested replies cool off when you&rsquo;re busy</h3>
+              <div style="font-size:14px; color:var(--text-muted); line-height:1.6;">When a customer replies, a message needs to be drafted quickly, checked by a person, and turned into a booking.</div>
+            </div>
           </div>
         </div>
       </div>
 
-      <div class="reveal" style="background:linear-gradient(160deg,#0a0919,#0d0b1c); border:1px solid rgba(193,191,227,0.16); padding:clamp(28px,4vw,44px);">
-        <div class="z-mono" style="font-size:11px; letter-spacing:0.16em; text-transform:uppercase; color:#8d8bc4; margin-bottom:18px;">2-minute diagnostic</div>
-        <div style="font-size:clamp(20px,2.2vw,26px); color:#fff; font-weight:600; line-height:1.35; letter-spacing:-0.01em; margin-bottom:22px;">See which of 5 places loses you the most WhatsApp demo enquiries.</div>
-        <div style="display:flex; flex-direction:column; gap:0; margin-bottom:26px;">
-          <div style="display:flex; gap:14px; padding:13px 0; border-top:1px solid rgba(193,191,227,0.14); font-size:14.5px; color:#C1BFE3;"><span style="color:#0021F3; font-weight:700;">01</span>Reply speed after hours</div>
-          <div style="display:flex; gap:14px; padding:13px 0; border-top:1px solid rgba(193,191,227,0.14); font-size:14.5px; color:#C1BFE3;"><span style="color:#0021F3; font-weight:700;">02</span>Follow-up when a demo chat goes quiet</div>
-          <div style="display:flex; gap:14px; padding:13px 0; border-top:1px solid rgba(193,191,227,0.14); font-size:14.5px; color:#C1BFE3;"><span style="color:#0021F3; font-weight:700;">03</span>Qualifying before booking</div>
-          <div style="display:flex; gap:14px; padding:13px 0; border-top:1px solid rgba(193,191,227,0.14); font-size:14.5px; color:#C1BFE3;"><span style="color:#0021F3; font-weight:700;">04</span>Hot-lead handoff to sales</div>
-          <div style="display:flex; gap:14px; padding:13px 0; border-top:1px solid rgba(193,191,227,0.14); border-bottom:1px solid rgba(193,191,227,0.14); font-size:14.5px; color:#C1BFE3;"><span style="color:#0021F3; font-weight:700;">05</span>Ad-to-demo visibility</div>
+      <div class="reveal z-diag-card">
+        <div class="z-mono" style="font-size:11.5px; letter-spacing:0.14em; text-transform:uppercase; color:var(--accent-soft); margin-bottom:12px;">2-minute check · no charge</div>
+        <h3 style="margin:0 0 20px; font-size:clamp(20px,2vw,24px); color:#fff; font-weight:700; line-height:1.3; letter-spacing:-0.015em;">
+          See which of 5 places loses you the most WhatsApp enquiries.
+        </h3>
+        <div>
+          <div class="z-diag-item"><span class="z-mono" style="color:var(--accent-soft); font-weight:500;">01</span><span>Reply speed after hours</span></div>
+          <div class="z-diag-item"><span class="z-mono" style="color:var(--accent-soft); font-weight:500;">02</span><span>Follow-up when a customer asks for your price and goes quiet</span></div>
+          <div class="z-diag-item"><span class="z-mono" style="color:var(--accent-soft); font-weight:500;">03</span><span>Knowing what they need before you quote or book</span></div>
+          <div class="z-diag-item"><span class="z-mono" style="color:var(--accent-soft); font-weight:500;">04</span><span>How fast your team knows someone is ready to buy</span></div>
+          <div class="z-diag-item"><span class="z-mono" style="color:var(--accent-soft); font-weight:500;">05</span><span>Knowing which ad or post brought in last month&rsquo;s customers</span></div>
         </div>
-        <a href="__LEAK_FINDER_URL__" style="box-sizing:border-box; display:inline-flex; width:100%; align-items:center; justify-content:center; gap:9px; padding:16px 24px; background:#0021F3; color:#fff; font-size:15px; font-weight:600; text-decoration:none;">Find your leak (2 minutes)
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
+        <a href="__LEAK_FINDER_URL__" class="z-btn-primary" style="width:100%;">
+          Find your leak (2 minutes)
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
         </a>
       </div>
     </div>
@@ -147,238 +156,398 @@ const markup = `
 </section>
 
 <!-- ===================== WHAT YOU GET ===================== -->
-<section id="what-you-get" style="position:relative; z-index:1; padding:clamp(80px,11vw,140px) clamp(18px,5vw,44px); border-top:1px solid rgba(193,191,227,0.12);">
-  <div style="max-width:1240px; margin:0 auto;">
-    <div class="reveal" style="display:flex; align-items:center; gap:10px; margin-bottom:26px;">
-      <span style="width:8px; height:8px; background:#0021F3;"></span>
-      <span class="z-mono" style="font-size:11px; letter-spacing:0.22em; text-transform:uppercase; color:#C1BFE3;">What you get</span>
+<section id="what-you-get" class="z-section">
+  <div class="z-wrap">
+    <div class="reveal z-eyebrow">
+      <span class="z-eyebrow-dot" aria-hidden="true"></span>
+      <span>What you get</span>
     </div>
-    <div class="reveal" style="display:flex; justify-content:space-between; align-items:end; flex-wrap:wrap; gap:20px; margin-bottom:clamp(40px,5vw,60px);">
-      <h2 class="z-disp" style="margin:0; font-weight:800; text-transform:uppercase; line-height:0.98; letter-spacing:-0.02em; font-size:clamp(30px,5vw,66px); max-width:18ch;">What you get in the <span class="z-hl">AI Sprint.</span></h2>
-      <p style="font-size:15px; line-height:1.6; color:#C1BFE3; max-width:400px; margin:0;">All done for you. After month 1 you choose: keep it running on every new enquiry with a Monday report, or stop. Nothing bills automatically.</p>
-    </div>
-    <div class="reveal" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:16px;">
-      <div class="z-card" style="background:linear-gradient(160deg,#0a0919,#0d0b1c); border:1px solid rgba(193,191,227,0.16); padding:26px 24px;">
-        <span class="z-mono z-disp" style="font-size:12px; font-weight:700; color:#9fb0ff; letter-spacing:0.08em;">01</span>
-        <div style="font-size:17px; font-weight:600; color:#fff; margin:8px 0 8px;">Old-lead clean-up</div>
-        <div style="font-size:14px; color:#8d8bc4; line-height:1.6;">Send us your WhatsApp export or lead list (Excel or CSV). We remove duplicates and anyone who already said stop.</div>
-      </div>
-      <div class="z-card" style="background:linear-gradient(160deg,#0a0919,#0d0b1c); border:1px solid rgba(193,191,227,0.16); padding:26px 24px;">
-        <span class="z-mono z-disp" style="font-size:12px; font-weight:700; color:#9fb0ff; letter-spacing:0.08em;">02</span>
-        <div style="font-size:17px; font-weight:600; color:#fff; margin:8px 0 8px;">A 3-message follow-up in your tone</div>
-        <div style="font-size:14px; color:#8d8bc4; line-height:1.6;">Written from your product, price list and FAQs. In English, BM or 中文, matching how each lead wrote to you. You approve it before anything goes out.</div>
-      </div>
-      <div class="z-card" style="background:linear-gradient(160deg,#0a0919,#0d0b1c); border:1px solid rgba(193,191,227,0.16); padding:26px 24px;">
-        <span class="z-mono z-disp" style="font-size:12px; font-weight:700; color:#9fb0ff; letter-spacing:0.08em;">03</span>
-        <div style="font-size:17px; font-weight:600; color:#fff; margin:8px 0 8px;">Small waves, not a blast</div>
-        <div style="font-size:14px; color:#8d8bc4; line-height:1.6;">We message your old enquiries a few at a time so it reads like a person, with an easy &ldquo;reply STOP&rdquo; on every first message.</div>
-      </div>
-      <div class="z-card" style="background:linear-gradient(160deg,#0a0919,#0d0b1c); border:1px solid rgba(193,191,227,0.16); padding:26px 24px;">
-        <span class="z-mono z-disp" style="font-size:12px; font-weight:700; color:#9fb0ff; letter-spacing:0.08em;">04</span>
-        <div style="font-size:17px; font-weight:600; color:#fff; margin:8px 0 8px;">Fast answers to replies</div>
-        <div style="font-size:14px; color:#8d8bc4; line-height:1.6;">When someone replies, a suggested answer is ready within minutes. You (or we) approve it with one tap.</div>
-      </div>
-      <div class="z-card" style="background:linear-gradient(160deg,#0a0919,#0d0b1c); border:1px solid rgba(193,191,227,0.16); padding:26px 24px;">
-        <span class="z-mono z-disp" style="font-size:12px; font-weight:700; color:#9fb0ff; letter-spacing:0.08em;">05</span>
-        <div style="font-size:17px; font-weight:600; color:#fff; margin:8px 0 8px;">Warm ones to your calendar, hot ones to sales</div>
-        <div style="font-size:14px; color:#8d8bc4; line-height:1.6;">Interested leads get your demo link. Anyone ready to buy triggers an instant alert to whoever closes.</div>
-      </div>
-      <div class="z-card" style="background:linear-gradient(160deg,#0a0919,#0d0b1c); border:1px solid rgba(193,191,227,0.16); padding:26px 24px;">
-        <span class="z-mono z-disp" style="font-size:12px; font-weight:700; color:#9fb0ff; letter-spacing:0.08em;">06</span>
-        <div style="font-size:17px; font-weight:600; color:#fff; margin:8px 0 8px;">A Day-7 review and a Day-14 scorecard</div>
-        <div style="font-size:14px; color:#8d8bc4; line-height:1.6;">20 minutes on Day 7 to see what&rsquo;s working. On Day 14, one page: how many we messaged, how many replied, demos booked, opt-outs, and the top objections we heard.</div>
-      </div>
-      <div class="z-card" style="background:linear-gradient(160deg,#0c1060,#0021F3); border:1px solid rgba(0,33,243,0.6); padding:26px 24px;">
-        <span class="z-mono z-disp" style="font-size:12px; font-weight:700; color:rgba(255,255,255,0.75); letter-spacing:0.08em;">07</span>
-        <div style="font-size:17px; font-weight:600; color:#fff; margin:8px 0 8px;">The rest of month 1 included</div>
-        <div style="font-size:14px; color:rgba(255,255,255,0.86); line-height:1.6;">After the 14 days, follow-up keeps running on your new enquiries until the end of your first month.</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===================== HOW IT WORKS (THE 14 DAYS) ===================== -->
-<section id="how" style="position:relative; z-index:1; padding:clamp(80px,11vw,140px) clamp(18px,5vw,44px); border-top:1px solid rgba(193,191,227,0.12);">
-  <div style="max-width:1240px; margin:0 auto;">
-    <div class="reveal" style="display:flex; align-items:center; gap:10px; margin-bottom:26px;">
-      <span style="width:8px; height:8px; background:#0021F3;"></span>
-      <span class="z-mono" style="font-size:11px; letter-spacing:0.22em; text-transform:uppercase; color:#C1BFE3;">How it works</span>
-    </div>
-    <div class="reveal" style="display:flex; justify-content:space-between; align-items:end; flex-wrap:wrap; gap:20px; margin-bottom:clamp(40px,5vw,60px);">
-      <h2 class="z-disp" style="margin:0; font-weight:800; text-transform:uppercase; line-height:0.98; letter-spacing:-0.02em; font-size:clamp(30px,5vw,66px); max-width:16ch;">The 14-day <span class="z-hl">AI Sprint.</span></h2>
-      <p style="font-size:15px; line-height:1.6; color:#C1BFE3; max-width:380px; margin:0;">One system, installed in 14 days, with human approval on every message before it leaves your WhatsApp.</p>
+    <div class="reveal z-section-head">
+      <h2 class="z-h2" style="margin:0;">Done for you in 14 days.</h2>
+      <p style="font-size:15px; line-height:1.62; color:var(--text-body); max-width:44ch; margin:0;">
+        We work with your existing WhatsApp Business number and customer list. Nothing is sent without your approval.
+      </p>
     </div>
 
-    <div class="reveal" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:16px;">
-      <div class="z-card" style="background:linear-gradient(160deg,#0a0919,#0d0b1c); border:1px solid rgba(193,191,227,0.16); padding:28px 24px; display:flex; flex-direction:column; gap:14px;">
-        <span class="z-mono z-disp" style="font-size:13px; font-weight:700; color:#9fb0ff; letter-spacing:0.08em;">DAY 0</span>
-        <div style="font-size:18px; font-weight:600; color:#fff;">15-minute kickoff</div>
-        <div style="font-size:14px; color:#8d8bc4; line-height:1.6;">We load your product, tone, never-say rules, demo calendar link, and your old WhatsApp enquiry list.</div>
+    <div class="reveal z-get-grid">
+      <div class="z-card">
+        <span class="z-card-num">01</span>
+        <h3 class="z-card-title">Your enquiry list, cleaned up</h3>
+        <p class="z-card-text">Send us your WhatsApp contacts, Excel or CSV. We remove duplicates and anyone who asked not to be contacted.</p>
       </div>
-
-      <div class="z-card" style="background:linear-gradient(160deg,#0a0919,#0d0b1c); border:1px solid rgba(193,191,227,0.16); padding:28px 24px; display:flex; flex-direction:column; gap:14px;">
-        <span class="z-mono z-disp" style="font-size:13px; font-weight:700; color:#9fb0ff; letter-spacing:0.08em;">DAY 1</span>
-        <div style="font-size:18px; font-weight:600; color:#fff;">Sequence approval</div>
-        <div style="font-size:14px; color:#8d8bc4; line-height:1.6;">We write a 3-message reactivation sequence in your tone. Nothing starts until you approve it.</div>
+      <div class="z-card">
+        <span class="z-card-num">02</span>
+        <h3 class="z-card-title">Three follow-up messages in your tone</h3>
+        <p class="z-card-text">Written from your price list and common customer questions, in English, BM or 中文. You approve them first.</p>
       </div>
-
-      <div class="z-card" style="background:linear-gradient(160deg,#0a0919,#0d0b1c); border:1px solid rgba(0,33,243,0.4); padding:28px 24px; display:flex; flex-direction:column; gap:14px;">
-        <span class="z-mono z-disp" style="font-size:13px; font-weight:700; color:#9fb0ff; letter-spacing:0.08em;">DAYS 2 TO 9</span>
-        <div style="font-size:18px; font-weight:600; color:#fff;">Small waves &amp; fast replies</div>
-        <div style="font-size:14px; color:#8d8bc4; line-height:1.6;">Messages go out in small waves; replies get answered within minutes; warm ones get your calendar link; hot ones go straight to your salesperson.</div>
+      <div class="z-card">
+        <span class="z-card-num">03</span>
+        <h3 class="z-card-title">Sent a few at a time</h3>
+        <p class="z-card-text">We never blast everyone at once, and anyone can reply STOP to opt out immediately.</p>
       </div>
-
-      <div class="z-card" style="background:linear-gradient(160deg,#0a0919,#0d0b1c); border:1px solid rgba(193,191,227,0.16); padding:28px 24px; display:flex; flex-direction:column; gap:14px;">
-        <span class="z-mono z-disp" style="font-size:13px; font-weight:700; color:#9fb0ff; letter-spacing:0.08em;">DAY 7</span>
-        <div style="font-size:18px; font-weight:600; color:#fff;">20-minute review</div>
-        <div style="font-size:14px; color:#8d8bc4; line-height:1.6;">We review replies, booked demos, and common objections together and tune the remaining waves.</div>
+      <div class="z-card">
+        <span class="z-card-num">04</span>
+        <h3 class="z-card-title">Replies drafted for you</h3>
+        <p class="z-card-text">When someone answers, a reply is drafted quickly and a person approves it before it goes out.</p>
       </div>
-
-      <div class="z-card" style="background:linear-gradient(160deg,#0a0919,#0d0b1c); border:1px solid rgba(193,191,227,0.16); padding:28px 24px; display:flex; flex-direction:column; gap:14px;">
-        <span class="z-mono z-disp" style="font-size:13px; font-weight:700; color:#9fb0ff; letter-spacing:0.08em;">DAYS 10 TO 13</span>
-        <div style="font-size:18px; font-weight:600; color:#fff;">Last wave &amp; follow-ups</div>
-        <div style="font-size:14px; color:#8d8bc4; line-height:1.6;">Final batch goes out alongside polite follow-ups to non-repliers, with one-word STOP opt-out respected immediately.</div>
+      <div class="z-card">
+        <span class="z-card-num">05</span>
+        <h3 class="z-card-title">Bookings straight to your calendar</h3>
+        <p class="z-card-text">Interested customers get your booking link. If someone is ready to buy, your team gets alerted right away.</p>
       </div>
-
-      <div class="z-card" style="background:linear-gradient(160deg,#0c1060,#0021F3); border:1px solid rgba(0,33,243,0.6); padding:28px 24px; display:flex; flex-direction:column; gap:14px; box-shadow:0 20px 50px -22px rgba(0,33,243,0.8);">
-        <span class="z-mono z-disp" style="font-size:13px; font-weight:700; color:rgba(255,255,255,0.75); letter-spacing:0.08em;">DAY 14</span>
-        <div style="font-size:18px; font-weight:600; color:#fff;">Scorecard &amp; your choice</div>
-        <div style="font-size:14px; color:rgba(255,255,255,0.86); line-height:1.6;">One-page scorecard (messaged, replies, demos booked, opt-outs) and you choose whether to keep it running on new leads or stop. Nothing bills automatically.</div>
+      <div class="z-card">
+        <span class="z-card-num">06</span>
+        <h3 class="z-card-title">Clear results report on Day 14</h3>
+        <p class="z-card-text">One simple page: how many we messaged, how many replied, how many booked, how many said stop, and the reasons people didn&rsquo;t buy.</p>
       </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===================== PRICE, FIT & HONESTY ===================== -->
-<section id="price" style="position:relative; z-index:1; padding:clamp(80px,11vw,140px) clamp(18px,5vw,44px); border-top:1px solid rgba(193,191,227,0.12);">
-  <div style="max-width:1160px; margin:0 auto;">
-    <div class="reveal" style="display:flex; align-items:center; gap:10px; margin-bottom:26px;">
-      <span style="width:8px; height:8px; background:#0021F3;"></span>
-      <span class="z-mono" style="font-size:11px; letter-spacing:0.22em; text-transform:uppercase; color:#C1BFE3;">Price &amp; fit</span>
-    </div>
-
-    <div class="reveal z-2col" style="display:grid; grid-template-columns:1.05fr 0.95fr; gap:18px; align-items:stretch;">
-      <div style="background:linear-gradient(160deg,#0c1060,#0021F3); border:1px solid rgba(0,33,243,0.6); padding:clamp(28px,3.6vw,46px); box-shadow:0 30px 70px -30px rgba(0,33,243,0.8); display:flex; flex-direction:column; justify-content:space-between; gap:24px;">
+      <div class="z-get-banner">
         <div>
-          <div class="z-mono" style="font-size:12px; letter-spacing:0.14em; text-transform:uppercase; color:rgba(255,255,255,0.75); margin-bottom:16px;">Upfront &amp; transparent</div>
-          <h2 class="z-disp" style="margin:0 0 18px; font-weight:800; text-transform:uppercase; line-height:1.02; letter-spacing:-0.02em; font-size:clamp(26px,3.8vw,44px); color:#fff;">Price and terms are shown upfront, before you book anything.</h2>
-          <p style="font-size:15.5px; line-height:1.65; color:rgba(255,255,255,0.86); margin:0;">Run the 2-minute Leak Finder first. Right after your result, the application page shows the exact sprint fee, monthly options, and requirements before you ever step on a call.</p>
+          <span class="z-mono" style="font-size:12px; color:rgba(255,255,255,0.82); letter-spacing:0.08em;">07 · INCLUDED IN YOUR RM997</span>
+          <h3 style="margin:6px 0 6px; font-size:19px; font-weight:700; color:#fff;">The rest of your first month included</h3>
+          <p style="margin:0; font-size:14.5px; line-height:1.6; color:rgba(255,255,255,0.9); max-width:62ch;">
+            After the 14 days, we keep following up new WhatsApp enquiries until your first month ends. Then you decide whether to continue or stop.
+          </p>
         </div>
+        <a href="#pricing" class="z-btn-white">See pricing</a>
+      </div>
+    </div>
+  </div>
+</section>
 
-        <div style="background:rgba(5,4,10,0.28); border:1px solid rgba(255,255,255,0.2); padding:20px 22px;">
-          <div class="z-mono" style="font-size:11px; letter-spacing:0.14em; text-transform:uppercase; color:rgba(255,255,255,0.7); margin-bottom:8px;">Who&rsquo;s behind it</div>
-          <p style="font-size:15px; line-height:1.65; color:#fff; margin:0;">&ldquo;I&rsquo;m Norbu. I run Zentra MY with my partner Rex, who builds the system. We&rsquo;re new, so we won&rsquo;t show you fake screenshots or made-up results. That&rsquo;s why the sprint is short: 14 days, done for you, and you see every message.&rdquo;</p>
+<!-- ===================== HOW THE 14 DAYS RUN ===================== -->
+<section id="how" class="z-section">
+  <div class="z-wrap">
+    <div class="reveal z-eyebrow">
+      <span class="z-eyebrow-dot" aria-hidden="true"></span>
+      <span>How it works</span>
+    </div>
+    <div class="reveal z-section-head">
+      <h2 class="z-h2" style="margin:0;">How the 14 days run.</h2>
+      <p style="font-size:15px; line-height:1.62; color:var(--text-body); max-width:44ch; margin:0;">
+        Setup starts within 3 working days after payment and receiving your list and prices.
+      </p>
+    </div>
+
+    <div class="reveal z-steps-grid">
+      <div class="z-card">
+        <span class="z-card-num">DAY 0</span>
+        <h3 class="z-card-title">15-minute start call</h3>
+        <p class="z-card-text">You share your contact list, price list, and the common questions customers ask.</p>
+      </div>
+      <div class="z-card">
+        <span class="z-card-num">DAY 1</span>
+        <h3 class="z-card-title">You approve the messages</h3>
+        <p class="z-card-text">We write three polite follow-up messages in your tone. Nothing sends until you say yes.</p>
+      </div>
+      <div class="z-card">
+        <span class="z-card-num">DAYS 2 TO 9</span>
+        <h3 class="z-card-title">Follow-ups go out steadily</h3>
+        <p class="z-card-text">Messages go out a few at a time. Replies are drafted quickly, approved by a person, and interested customers get booked.</p>
+      </div>
+      <div class="z-card">
+        <span class="z-card-num">DAY 7</span>
+        <h3 class="z-card-title">20-minute mid-point check-in</h3>
+        <p class="z-card-text">We review customer replies together and fine-tune the rest of the follow-ups.</p>
+      </div>
+      <div class="z-card">
+        <span class="z-card-num">DAYS 10 TO 13</span>
+        <h3 class="z-card-title">Final follow-ups</h3>
+        <p class="z-card-text">Remaining contacts receive polite follow-ups, with STOP respected immediately.</p>
+      </div>
+      <div class="z-card z-step-final">
+        <span class="z-card-num" style="color:rgba(255,255,255,0.85);">DAY 14</span>
+        <h3 class="z-card-title">Results report &amp; your choice</h3>
+        <p class="z-card-text" style="color:rgba(255,255,255,0.9);">You see the exact numbers and decide what happens next. Nothing bills automatically.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PRICING ===================== -->
+<section id="pricing" class="z-section">
+  <div id="price" class="z-wrap">
+    <div class="reveal z-eyebrow">
+      <span class="z-eyebrow-dot" aria-hidden="true"></span>
+      <span>Pricing</span>
+    </div>
+    <h2 class="reveal z-h2" style="margin-bottom:28px; max-width:28ch;">One price to start. Then you choose.</h2>
+
+    <!-- Main flagship card -->
+    <div class="reveal z-sprint-card">
+      <div>
+        <h3 class="z-mono" style="margin:0 0 10px; font-size:12px; font-weight:500; letter-spacing:0.14em; text-transform:uppercase; color:rgba(255,255,255,0.82);">14-Day WhatsApp Follow-Up + Rest of Month 1</h3>
+        <div style="display:flex; align-items:baseline; flex-wrap:wrap; gap:12px; margin-bottom:14px;">
+          <span class="z-price-big">RM997</span>
+          <span style="font-size:16px; font-weight:500; color:rgba(255,255,255,0.88);">one time</span>
         </div>
+        <p style="margin:0; font-size:15.5px; line-height:1.65; color:rgba(255,255,255,0.92); max-width:54ch;">
+          We set up your system, follow up everyone who went quiet over 14 days, and keep following up new WhatsApp enquiries for the rest of your first month. Paid once before we start.
+        </p>
+        <div class="z-sprint-facts">
+          <span>Starts within 3 working days</span>
+          <span>·</span>
+          <span>Human-approved messages</span>
+          <span>·</span>
+          <span>No auto-renewal</span>
+        </div>
+      </div>
 
-        <a href="__LEAK_FINDER_URL__" style="display:flex; align-items:center; justify-content:center; gap:9px; padding:16px 24px; background:#fff; color:#0021F3; font-size:15px; font-weight:700; text-decoration:none;">Find your leak (2 minutes)
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
+      <div style="display:flex; flex-direction:column; gap:12px;">
+        <a href="__LEAK_FINDER_URL__" class="z-btn-white" style="width:100%;">
+          Check if it fits (2 minutes)
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+        </a>
+        <a href="__APPLY_URL__" style="display:inline-flex; align-items:center; justify-content:center; gap:6px; padding:12px 14px; border-radius:10px; background:rgba(5,4,14,0.34); border:1px solid rgba(255,255,255,0.28); color:#fff; font-size:13.5px; font-weight:600; text-decoration:none; text-align:center;">
+          Already spoke with Norbu? Apply to start &rarr;
         </a>
       </div>
+    </div>
 
-      <div style="display:flex; flex-direction:column; gap:18px;">
-        <div class="z-card" style="background:linear-gradient(160deg,#0a0919,#0d0b1c); border:1px solid rgba(193,191,227,0.18); padding:clamp(24px,3vw,34px); flex:1;">
-          <div class="z-mono" style="font-size:11px; letter-spacing:0.16em; text-transform:uppercase; color:#C1BFE3; margin-bottom:10px;">What we need from you</div>
-          <p style="font-size:14px; color:#8d8bc4; line-height:1.6; margin:0 0 22px;">Your old chats or lead list · your price list and top 10 questions customers ask · 15 minutes on Day 0 · someone who can take demos within 48 hours.</p>
+    <div class="reveal z-pricing-divider">From month 2, pick a monthly plan or stop</div>
 
-          <div class="z-mono" style="font-size:11px; letter-spacing:0.16em; text-transform:uppercase; color:#C1BFE3; margin-bottom:14px;">Who this is for</div>
-          <div style="display:flex; flex-direction:column; gap:12px;">
-            <div style="display:flex; gap:11px; align-items:flex-start;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9fb0ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="margin-top:3px; flex-shrink:0;"><path d="M20 6L9 17l-5-5"/></svg><span style="font-size:14.5px; color:#C1BFE3; line-height:1.55;">Software and B2B service companies in Malaysia getting WhatsApp enquiries from ads</span></div>
-            <div style="display:flex; gap:11px; align-items:flex-start;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9fb0ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="margin-top:3px; flex-shrink:0;"><path d="M20 6L9 17l-5-5"/></svg><span style="font-size:14.5px; color:#C1BFE3; line-height:1.55;"><span style="color:#fff; font-weight:600;">50+ old enquiries</span> sitting in WhatsApp that never booked a demo</span></div>
-            <div style="display:flex; gap:11px; align-items:flex-start;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9fb0ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="margin-top:3px; flex-shrink:0;"><path d="M20 6L9 17l-5-5"/></svg><span style="font-size:14.5px; color:#C1BFE3; line-height:1.55;">Someone on the team who can take booked demos within 48 hours</span></div>
-          </div>
-
-          <div class="z-mono" style="font-size:11px; letter-spacing:0.16em; text-transform:uppercase; color:#8d8bc4; margin:28px 0 14px;">Who it isn't for</div>
-          <div style="display:flex; flex-direction:column; gap:12px;">
-            <div style="display:flex; gap:11px; align-items:flex-start; opacity:0.75;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8d8bc4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:3px; flex-shrink:0;"><path d="M18 6L6 18M6 6l12 12"/></svg><span style="font-size:14.5px; color:#8d8bc4; line-height:1.55;">Under about 50 old enquiries (you don't need us yet)</span></div>
-            <div style="display:flex; gap:11px; align-items:flex-start; opacity:0.75;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8d8bc4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:3px; flex-shrink:0;"><path d="M18 6L6 18M6 6l12 12"/></svg><span style="font-size:14.5px; color:#8d8bc4; line-height:1.55;">Anyone who wants an unmonitored bot that invents discounts</span></div>
-            <div style="display:flex; gap:11px; align-items:flex-start; opacity:0.75;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8d8bc4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:3px; flex-shrink:0;"><path d="M18 6L6 18M6 6l12 12"/></svg><span style="font-size:14.5px; color:#8d8bc4; line-height:1.55;">Low-ticket consumer e-commerce</span></div>
+    <div class="reveal z-pricing-tiers">
+      <!-- Starter -->
+      <div class="z-tier-card">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:12px; flex-wrap:wrap;">
+          <h3 style="margin:0; font-size:20px; font-weight:700; color:#fff;">Starter</h3>
+          <div>
+            <span class="z-tier-price">RM800</span><span style="font-size:14px; color:var(--text-muted);">/month</span>
           </div>
         </div>
+        <p style="margin:8px 0 0; font-size:14px; color:var(--text-muted); line-height:1.55;">For keeping every new WhatsApp enquiry followed up and booked.</p>
+        <ul class="z-check-list">
+          <li><svg class="z-check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>WhatsApp follow-up on every new enquiry (up to 15 a day)</span></li>
+          <li><svg class="z-check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Replies written in your tone, approved by a person before sending</span></li>
+          <li><svg class="z-check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Each customer tagged Hot, Warm, or Cold</span></li>
+          <li><svg class="z-check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Bookings in your calendar &amp; instant alerts when someone is ready to buy</span></li>
+          <li><svg class="z-check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Weekly Monday report (Dashboard &amp; Telegram)</span></li>
+        </ul>
+      </div>
+
+      <!-- Growth -->
+      <div class="z-tier-card z-tier-growth">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:12px; flex-wrap:wrap;">
+          <h3 style="margin:0; font-size:20px; font-weight:700; color:#fff;">Growth</h3>
+          <div>
+            <span class="z-tier-price">RM1,500</span><span style="font-size:14px; color:var(--text-muted);">/month</span>
+          </div>
+        </div>
+        <p style="margin:8px 0 0; font-size:14px; color:var(--text-muted); line-height:1.55;">For businesses running ads across WhatsApp, Instagram, Facebook, and TikTok.</p>
+        <ul class="z-check-list">
+          <li><svg class="z-check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><strong style="color:#fff; font-weight:600;">Everything in Starter</strong></span></li>
+          <li><svg class="z-check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Up to 50 follow-ups a day (vs 15 a day on Starter)</span></li>
+          <li><svg class="z-check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Instagram, Facebook, and TikTok enquiries</span></li>
+          <li><svg class="z-check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>See which Facebook or Instagram ad brought each customer</span></li>
+          <li><svg class="z-check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Sales &amp; booking results dashboard</span></li>
+          <li><svg class="z-check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Monthly 45-minute review call with our team</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="reveal z-meta-note">
+      Meta charges a small fee for each WhatsApp marketing message, about <strong style="color:#fff;">RM0.35 per message</strong>. We pass it on at cost and show you the estimate before anything is sent. Nothing bills automatically after month 1.
+    </div>
+  </div>
+</section>
+
+<!-- ===================== WHO'S BEHIND IT ===================== -->
+<section id="founders" class="z-section" style="padding-top:clamp(44px,6vw,72px); padding-bottom:clamp(44px,6vw,72px);">
+  <div class="z-wrap">
+    <div class="reveal z-founders-box">
+      <div class="z-eyebrow" style="margin-bottom:14px;">
+        <span class="z-eyebrow-dot" aria-hidden="true"></span>
+        <span>Who&rsquo;s behind it</span>
+      </div>
+      <h2 class="z-sr-only">Who is behind Zentra MY</h2>
+      <p style="margin:0; font-size:clamp(18px,2.1vw,23px); line-height:1.58; color:#fff; font-weight:500; max-width:58ch;">
+        &ldquo;I&rsquo;m Norbu. I run Zentra MY with my partner Rex, who builds the system. We&rsquo;re a new company, so we keep the first step short: 14 days, one price, and you see every message before it goes out.&rdquo;
+      </p>
+      <div class="z-trust-strip">
+        <span>ZENTRA MY ENTERPRISE</span>
+        <span>SSM 202603323035</span>
+        <span>Malaysia</span>
+        <span>You approve every message</span>
+      </div>
+    </div>
+  </div>
+</section>
+__CLIENT_FEEDBACK_SECTION__
+
+<!-- ===================== IS IT RIGHT FOR YOU? ===================== -->
+<section id="fit" class="z-section">
+  <div class="z-wrap">
+    <div class="reveal z-eyebrow">
+      <span class="z-eyebrow-dot" aria-hidden="true"></span>
+      <span>Is it right for you?</span>
+    </div>
+    <h2 class="reveal z-h2" style="margin-bottom:28px;">Good fit vs not yet.</h2>
+
+    <div class="reveal z-fit-grid">
+      <div class="z-card" style="border-color:rgba(0,33,243,0.45);">
+        <h3 class="z-mono" style="margin:0 0 16px; font-size:12px; font-weight:500; letter-spacing:0.12em; text-transform:uppercase; color:var(--accent-soft);">Good fit</h3>
+        <ul class="z-check-list" style="margin-top:0; padding-top:0; border-top:none;">
+          <li>
+            <svg class="z-check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+            <span><strong style="color:#fff; font-weight:600;">50 or more quiet WhatsApp enquiries</strong> that never booked</span>
+          </li>
+          <li>
+            <svg class="z-check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+            <span>Someone on your team who can take bookings within 48 hours</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="z-card">
+        <h3 class="z-mono" style="margin:0 0 16px; font-size:12px; font-weight:500; letter-spacing:0.12em; text-transform:uppercase; color:var(--text-muted);">Not yet</h3>
+        <ul class="z-check-list" style="margin-top:0; padding-top:0; border-top:none;">
+          <li style="color:var(--text-muted);">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:3px; flex-shrink:0;" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+            <span>Fewer than 50 quiet enquiries</span>
+          </li>
+          <li style="color:var(--text-muted);">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:3px; flex-shrink:0;" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+            <span>Sales under RM100 each</span>
+          </li>
+          <li style="color:var(--text-muted);">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:3px; flex-shrink:0;" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+            <span>You want a bot that runs with nobody checking it</span>
+          </li>
+        </ul>
       </div>
     </div>
   </div>
 </section>
 
 <!-- ===================== FAQ ===================== -->
-<section id="faq" style="position:relative; z-index:1; padding:clamp(80px,11vw,140px) clamp(18px,5vw,44px); border-top:1px solid rgba(193,191,227,0.12);">
-  <div style="max-width:900px; margin:0 auto;">
-    <div class="reveal" style="display:flex; align-items:center; gap:10px; margin-bottom:26px;">
-      <span style="width:8px; height:8px; background:#0021F3;"></span>
-      <span class="z-mono" style="font-size:11px; letter-spacing:0.22em; text-transform:uppercase; color:#C1BFE3;">FAQ</span>
+<section id="faq" class="z-section">
+  <div class="z-wrap-narrow">
+    <div class="reveal z-eyebrow">
+      <span class="z-eyebrow-dot" aria-hidden="true"></span>
+      <span>FAQ</span>
     </div>
-    <h2 class="z-disp reveal" style="margin:0 0 clamp(36px,4vw,48px); font-weight:800; text-transform:uppercase; line-height:0.98; letter-spacing:-0.02em; font-size:clamp(28px,4.6vw,58px);">Straight answers before you <span class="z-hl">check your pipeline.</span></h2>
-    <div class="reveal" style="display:flex; flex-direction:column; gap:12px;">
-      <div class="z-faq" data-faq style="background:linear-gradient(160deg,#0a0919,#0d0b1c); border:1px solid rgba(193,191,227,0.16);">
-        <button data-z-faq-btn="" style="width:100%; display:flex; align-items:center; justify-content:space-between; gap:16px; padding:22px 24px; background:none; border:none; cursor:pointer; text-align:left;"><span class="z-faq-q" style="font-size:16px; font-weight:600; color:#C1BFE3;">Will it spam my leads?</span><span class="z-faq-plus" style="flex-shrink:0; color:#9fb0ff; font-size:24px; line-height:1; font-weight:300;">+</span></button>
-        <div class="z-faq-a"><p style="margin:0; padding:0 24px 24px; font-size:14.5px; line-height:1.65; color:#8d8bc4;">No. Small waves, a soft first message, STOP respected immediately, and you approve the wording.</p></div>
+    <h2 class="reveal z-h2" style="margin-bottom:28px;">Common questions.</h2>
+
+    <div class="reveal" style="display:flex; flex-direction:column; gap:10px;">
+      <div class="z-faq" data-faq="">
+        <h3 style="margin:0; font-size:inherit; font-weight:inherit;"><button id="faq-q-1" type="button" data-z-faq-btn="" class="z-faq-btn" aria-expanded="false" aria-controls="faq-a-1">
+          <span class="z-faq-q">Will it annoy my customers?</span>
+          <span class="z-faq-plus" aria-hidden="true">+</span>
+        </button></h3>
+        <div id="faq-a-1" class="z-faq-a" role="region" aria-labelledby="faq-q-1"><div class="z-faq-a-inner"><p>No. We message a few people at a time, keep the first message polite, and anyone who replies STOP is never messaged again. You approve the wording first.</p></div></div>
       </div>
-      <div class="z-faq" data-faq style="background:linear-gradient(160deg,#0a0919,#0d0b1c); border:1px solid rgba(193,191,227,0.16);">
-        <button data-z-faq-btn="" style="width:100%; display:flex; align-items:center; justify-content:space-between; gap:16px; padding:22px 24px; background:none; border:none; cursor:pointer; text-align:left;"><span class="z-faq-q" style="font-size:16px; font-weight:600; color:#C1BFE3;">Do I need new software?</span><span class="z-faq-plus" style="flex-shrink:0; color:#9fb0ff; font-size:24px; line-height:1; font-weight:300;">+</span></button>
-        <div class="z-faq-a"><p style="margin:0; padding:0 24px 24px; font-size:14.5px; line-height:1.65; color:#8d8bc4;">No. We work from your existing WhatsApp Business number and your old list.</p></div>
+
+      <div class="z-faq" data-faq="">
+        <h3 style="margin:0; font-size:inherit; font-weight:inherit;"><button id="faq-q-2" type="button" data-z-faq-btn="" class="z-faq-btn" aria-expanded="false" aria-controls="faq-a-2">
+          <span class="z-faq-q">Is it a bot?</span>
+          <span class="z-faq-plus" aria-hidden="true">+</span>
+        </button></h3>
+        <div id="faq-a-2" class="z-faq-a" role="region" aria-labelledby="faq-q-2"><div class="z-faq-a-inner"><p>AI drafts the replies, and a person checks and approves them before anything is sent.</p></div></div>
       </div>
-      <div class="z-faq" data-faq style="background:linear-gradient(160deg,#0a0919,#0d0b1c); border:1px solid rgba(193,191,227,0.16);">
-        <button data-z-faq-btn="" style="width:100%; display:flex; align-items:center; justify-content:space-between; gap:16px; padding:22px 24px; background:none; border:none; cursor:pointer; text-align:left;"><span class="z-faq-q" style="font-size:16px; font-weight:600; color:#C1BFE3;">Is it a bot?</span><span class="z-faq-plus" style="flex-shrink:0; color:#9fb0ff; font-size:24px; line-height:1; font-weight:300;">+</span></button>
-        <div class="z-faq-a"><p style="margin:0; padding:0 24px 24px; font-size:14.5px; line-height:1.65; color:#8d8bc4;">AI drafts the messages and replies. A person approves them. Nothing goes out unchecked.</p></div>
+
+      <div class="z-faq" data-faq="">
+        <h3 style="margin:0; font-size:inherit; font-weight:inherit;"><button id="faq-q-3" type="button" data-z-faq-btn="" class="z-faq-btn" aria-expanded="false" aria-controls="faq-a-3">
+          <span class="z-faq-q">Do I need new software?</span>
+          <span class="z-faq-plus" aria-hidden="true">+</span>
+        </button></h3>
+        <div id="faq-a-3" class="z-faq-a" role="region" aria-labelledby="faq-q-3"><div class="z-faq-a-inner"><p>No. We work with your existing WhatsApp Business number and your customer list.</p></div></div>
       </div>
-      <div class="z-faq" data-faq style="background:linear-gradient(160deg,#0a0919,#0d0b1c); border:1px solid rgba(193,191,227,0.16);">
-        <button data-z-faq-btn="" style="width:100%; display:flex; align-items:center; justify-content:space-between; gap:16px; padding:22px 24px; background:none; border:none; cursor:pointer; text-align:left;"><span class="z-faq-q" style="font-size:16px; font-weight:600; color:#C1BFE3;">What does WhatsApp charge?</span><span class="z-faq-plus" style="flex-shrink:0; color:#9fb0ff; font-size:24px; line-height:1; font-weight:300;">+</span></button>
-        <div class="z-faq-a"><p style="margin:0; padding:0 24px 24px; font-size:14.5px; line-height:1.65; color:#8d8bc4;">Meta charges a small fee for each marketing message. We pass it on at cost, with no markup. The exact figure is on the price page.</p></div>
+
+      <div class="z-faq" data-faq="">
+        <h3 style="margin:0; font-size:inherit; font-weight:inherit;"><button id="faq-q-4" type="button" data-z-faq-btn="" class="z-faq-btn" aria-expanded="false" aria-controls="faq-a-4">
+          <span class="z-faq-q">What do I pay in total?</span>
+          <span class="z-faq-plus" aria-hidden="true">+</span>
+        </button></h3>
+        <div id="faq-a-4" class="z-faq-a" role="region" aria-labelledby="faq-q-4"><div class="z-faq-a-inner"><p>RM997 once for the 14-day follow-up and the rest of your first month, plus Meta&rsquo;s WhatsApp message fees at cost. From month 2, it is RM800 or RM1,500 a month only if you choose to continue.</p></div></div>
       </div>
-      <div class="z-faq" data-faq style="background:linear-gradient(160deg,#0a0919,#0d0b1c); border:1px solid rgba(193,191,227,0.16);">
-        <button data-z-faq-btn="" style="width:100%; display:flex; align-items:center; justify-content:space-between; gap:16px; padding:22px 24px; background:none; border:none; cursor:pointer; text-align:left;"><span class="z-faq-q" style="font-size:16px; font-weight:600; color:#C1BFE3;">What happens after 14 days?</span><span class="z-faq-plus" style="flex-shrink:0; color:#9fb0ff; font-size:24px; line-height:1; font-weight:300;">+</span></button>
-        <div class="z-faq-a"><p style="margin:0; padding:0 24px 24px; font-size:14.5px; line-height:1.65; color:#8d8bc4;">You get the scorecard, then choose a monthly plan to keep it running on new enquiries, or stop.</p></div>
+
+      <div class="z-faq" data-faq="">
+        <h3 style="margin:0; font-size:inherit; font-weight:inherit;"><button id="faq-q-5" type="button" data-z-faq-btn="" class="z-faq-btn" aria-expanded="false" aria-controls="faq-a-5">
+          <span class="z-faq-q">Do you guarantee bookings?</span>
+          <span class="z-faq-plus" aria-hidden="true">+</span>
+        </button></h3>
+        <div id="faq-a-5" class="z-faq-a" role="region" aria-labelledby="faq-q-5"><div class="z-faq-a-inner"><p>No. After 14 days you get a full report showing how many people we messaged, how many replied, and how many booked &mdash; then you decide.</p></div></div>
       </div>
-      <div class="z-faq" data-faq style="background:linear-gradient(160deg,#0a0919,#0d0b1c); border:1px solid rgba(193,191,227,0.16);">
-        <button data-z-faq-btn="" style="width:100%; display:flex; align-items:center; justify-content:space-between; gap:16px; padding:22px 24px; background:none; border:none; cursor:pointer; text-align:left;"><span class="z-faq-q" style="font-size:16px; font-weight:600; color:#C1BFE3;">What about my customers&rsquo; data?</span><span class="z-faq-plus" style="flex-shrink:0; color:#9fb0ff; font-size:24px; line-height:1; font-weight:300;">+</span></button>
-        <div class="z-faq-a"><p style="margin:0; padding:0 24px 24px; font-size:14.5px; line-height:1.65; color:#8d8bc4;">We only use your list to follow up on your behalf, never for anyone else, and we delete it if you stop. <a href="/privacy" style="color:#9fb0ff; text-decoration:underline;">Privacy notice</a>.</p></div>
+
+      <div class="z-faq" data-faq="">
+        <h3 style="margin:0; font-size:inherit; font-weight:inherit;"><button id="faq-q-6" type="button" data-z-faq-btn="" class="z-faq-btn" aria-expanded="false" aria-controls="faq-a-6">
+          <span class="z-faq-q">What happens to my customer list?</span>
+          <span class="z-faq-plus" aria-hidden="true">+</span>
+        </button></h3>
+        <div id="faq-a-6" class="z-faq-a" role="region" aria-labelledby="faq-q-6"><div class="z-faq-a-inner"><p>We use it only to follow up for your business. Ask us to delete it at any time and we will. Read our <a href="/privacy" class="z-link-inline">privacy notice</a>.</p></div></div>
       </div>
     </div>
   </div>
 </section>
 
 <!-- ===================== FINAL CTA ===================== -->
-<section id="book" style="position:relative; z-index:1; padding:clamp(90px,12vw,150px) clamp(18px,5vw,44px); border-top:1px solid rgba(193,191,227,0.12); overflow:hidden;">
-  <div style="position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:760px; height:460px; max-width:90vw; background:radial-gradient(ellipse,rgba(0,33,243,0.28),transparent 70%); pointer-events:none;"></div>
-  <div class="reveal" style="position:relative; z-index:1; max-width:820px; margin:0 auto; text-align:center;">
-    <div class="z-mono" style="font-size:11px; letter-spacing:0.24em; text-transform:uppercase; color:#C1BFE3; margin-bottom:20px;">WhatsApp Demo Pipeline Check</div>
-    <h2 class="z-disp" style="margin:0 0 18px; font-weight:900; text-transform:uppercase; line-height:0.94; letter-spacing:-0.03em; font-size:clamp(36px,7vw,84px); color:#fff;">See where your demos stall</h2>
-    <p style="font-size:17px; line-height:1.6; color:#C1BFE3; margin:0 auto 32px; max-width:560px;">5 questions, takes 2 minutes, no charge. See your 5-stage score first — price and requirements are shown upfront right after.</p>
-    <a href="__LEAK_FINDER_URL__" style="display:inline-flex; align-items:center; justify-content:center; gap:10px; padding:18px 34px; background:#0021F3; color:#fff; font-size:16px; font-weight:700; text-decoration:none; box-shadow:0 16px 44px -14px rgba(0,33,243,0.95);">Find your leak (2 minutes)
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
-    </a>
+<section id="book" class="z-final-cta">
+  <div style="position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:680px; height:360px; max-width:92vw; background:radial-gradient(ellipse,rgba(0,33,243,0.22),transparent 70%); pointer-events:none;" aria-hidden="true"></div>
+  <div class="reveal" style="position:relative; z-index:1; max-width:700px; margin:0 auto;">
+    <div class="z-eyebrow" style="margin-bottom:16px;">
+      <span class="z-eyebrow-dot" aria-hidden="true"></span>
+      <span>2-minute check · no charge</span>
+    </div>
+    <h2 class="z-h2" style="margin:0 auto 14px; max-width:18ch; text-align:center;">See where your enquiries get stuck.</h2>
+    <p style="font-size:16px; line-height:1.65; color:var(--text-body); margin:0 auto 28px; max-width:46ch;">
+      6 quick questions, takes 2 minutes, no charge.
+    </p>
+    <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:16px 24px;">
+      <a href="__LEAK_FINDER_URL__" class="z-btn-primary">
+        Find your leak (2 minutes)
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+      </a>
+      <a href="__APPLY_URL__" class="z-link-inline" style="font-size:14.5px;">
+        Got a call from Norbu already? Apply to start &rarr;
+      </a>
+    </div>
   </div>
 </section>
+</main>
 
 <!-- ===================== FOOTER ===================== -->
-<footer style="position:relative; z-index:1; border-top:1px solid rgba(193,191,227,0.12); overflow:hidden;">
-  <div style="max-width:1240px; margin:0 auto; padding:clamp(48px,6vw,72px) clamp(18px,5vw,44px) 0; display:flex; flex-wrap:wrap; gap:40px; justify-content:space-between; align-items:flex-start;">
-    <div style="max-width:400px;">
-      <div style="display:flex; align-items:center; gap:12px; margin-bottom:16px;">
-        <img src="/assets/design/06660a1d-9154-4c8e-b479-bf8f9428e4aa.png" alt="Zentra MY" style="height:40px; width:40px; display:block; border-radius:9px;">
-        <span class="z-disp" style="font-size:22px; font-weight:800; letter-spacing:-0.5px; text-transform:uppercase;">Zentra MY</span>
+<footer class="z-footer">
+  <div class="z-wrap" style="padding:clamp(42px,5vw,60px) clamp(18px,5vw,40px) 32px; display:flex; flex-wrap:wrap; gap:36px; justify-content:space-between; align-items:flex-start;">
+    <div style="max-width:380px;">
+      <div class="z-brand" style="margin-bottom:12px;">
+        <img src="/assets/design/06660a1d-9154-4c8e-b479-bf8f9428e4aa.png" alt="Zentra MY logo" width="34" height="34" loading="lazy">
+        <span>Zentra MY</span>
       </div>
-      <p style="font-size:15px; color:#8d8bc4; line-height:1.6; margin:0 0 18px;">14-day AI Sprint Install for Malaysian software companies selling through WhatsApp demo ads.</p>
-      <div class="z-mono" style="font-size:12px; color:#56557e;">Kuala Lumpur, Malaysia</div>
+      <p style="font-size:14px; color:var(--text-muted); line-height:1.6; margin:0 0 10px;">
+        Done-for-you WhatsApp follow-up for Malaysian businesses.
+      </p>
+      <div class="z-mono" style="font-size:12px; color:var(--text-meta);">Malaysia</div>
     </div>
-    <div style="display:flex; gap:64px; flex-wrap:wrap;">
-      <div style="display:flex; flex-direction:column; gap:13px;">
-        <div class="z-mono" style="font-size:11px; letter-spacing:0.16em; text-transform:uppercase; color:#C1BFE3; margin-bottom:4px;">Explore</div>
-        <a href="#problem" style="font-size:14px; color:#8d8bc4; text-decoration:none;">Problem</a>
-        <a href="#how" style="font-size:14px; color:#8d8bc4; text-decoration:none;">How it works</a>
-        <a href="#price" style="font-size:14px; color:#8d8bc4; text-decoration:none;">Price</a>
-        <a href="#faq" style="font-size:14px; color:#8d8bc4; text-decoration:none;">FAQ</a>
+
+    <div style="display:flex; gap:52px; flex-wrap:wrap;">
+      <div style="display:flex; flex-direction:column; gap:11px;">
+        <div class="z-mono" style="font-size:11px; letter-spacing:0.14em; text-transform:uppercase; color:var(--text-body); margin-bottom:2px;">Sections</div>
+        <a href="#what-you-get" class="z-footer-link">What you get</a>
+        <a href="#how" class="z-footer-link">How it works</a>
+        <a href="#pricing" class="z-footer-link">Pricing</a>
+        __FOOTER_FEEDBACK_ITEM__
+        <a href="#faq" class="z-footer-link">FAQ</a>
+        <a href="/whatsapp-follow-up-malaysia" class="z-footer-link">Malaysia service guide</a>
       </div>
-      <div style="display:flex; flex-direction:column; gap:13px;">
-        <div class="z-mono" style="font-size:11px; letter-spacing:0.16em; text-transform:uppercase; color:#C1BFE3; margin-bottom:4px;">Start here</div>
+      <div style="display:flex; flex-direction:column; gap:11px;">
+        <div class="z-mono" style="font-size:11px; letter-spacing:0.14em; text-transform:uppercase; color:var(--text-body); margin-bottom:2px;">Start here</div>
         <a href="__LEAK_FINDER_URL__" style="font-size:14px; color:#fff; text-decoration:none; font-weight:600;">Find your leak (2 minutes)</a>
+        <a href="__APPLY_URL__" class="z-footer-link">Apply to start</a>
       </div>
     </div>
   </div>
-  <div class="z-disp" style="font-weight:900; text-transform:uppercase; letter-spacing:-0.04em; line-height:0.8; font-size:clamp(80px,20vw,300px); color:#0c0b1c; padding:clamp(30px,5vw,60px) 0 0; text-align:center; user-select:none; margin-bottom:-0.14em;">Zentra</div>
-  <div style="border-top:1px solid rgba(193,191,227,0.1);">
-    <div style="max-width:1240px; margin:0 auto; padding:22px clamp(18px,5vw,44px); display:flex; flex-wrap:wrap; gap:12px; justify-content:space-between;">
-      <span class="z-mono" style="font-size:12px; color:#56557e;">ZENTRA MY ENTERPRISE (SSM 202603323035) · <a href="/privacy" style="color:#8d8bc4; text-decoration:underline;">Privacy notice</a></span>
-      <span class="z-mono" style="font-size:12px; color:#56557e;">You approve everything before it goes out.</span>
+
+  <div style="border-top:1px solid var(--border);">
+    <div class="z-wrap" style="padding:20px clamp(18px,5vw,40px) calc(24px + env(safe-area-inset-bottom, 0px)); display:flex; flex-wrap:wrap; gap:12px 24px; justify-content:space-between; align-items:center;">
+      <div class="z-mono" style="font-size:12px; color:var(--text-meta); display:flex; flex-wrap:wrap; gap:8px 14px; align-items:center;">
+        <span>ZENTRA MY ENTERPRISE (SSM 202603323035)</span>
+        <span aria-hidden="true">·</span>
+        <a href="/privacy" class="z-link-inline" style="font-size:12px;">Privacy</a>
+        <span aria-hidden="true">·</span>
+        <a href="/terms" class="z-link-inline" style="font-size:12px;">Terms</a>
+        <span aria-hidden="true">·</span>
+        <a href="mailto:norbulew@gmail.com" class="z-link-inline" style="font-size:12px;">norbulew@gmail.com</a>
+      </div>
+      <span class="z-mono" style="font-size:12px; color:var(--text-meta);">You approve every message before it goes out.</span>
     </div>
   </div>
 </footer>

@@ -1,32 +1,26 @@
 # Zentra MY Product Context
 
-## Register
-
-brand
+Updated 2026-12-27.
 
 ## Product Purpose
 
-Zentra MY gives any business the power to run intelligent systems that think, adapt, and grow on their own without the complexity. It helps business owners automate lead response, customer follow-up, booking, internal workflows, and daily operations with AI systems built around how their business already works.
+Zentra MY helps Malaysian businesses stop losing WhatsApp customers who went quiet. Over 14 days (plus the rest of month 1), we clean the client's contact list, draft polite follow-ups in their business tone (English, BM, or 中文), send them steadily a few at a time with STOP respected, draft replies quickly for human approval, book interested customers into their calendar, and alert their team when someone is ready to buy.
 
-## Users
+## Audience
 
-General business owners, operators, and small teams in Malaysia who want modern AI systems but do not want to manage tools, prompts, integrations, or technical setup. They care about time saved, faster response, fewer missed opportunities, simpler operations, and clear commercial upside.
+Malaysian business owners and small teams who get customer enquiries on WhatsApp (50+ quiet enquiries that never booked, average sale above RM100, and someone able to take bookings within 48 hours). They want a done-for-you system where a person still approves every message.
 
-## Brand Voice
+## Commercial Offer
 
-Direct, confident, specific. Use Ringgit, concrete response times, and practical business language. Avoid hype, vague superlatives, and generic AI claims.
+- **Start:** RM997 one time — 14-day WhatsApp follow-up + rest of month 1. Paid before setup starts (starts within 3 working days).
+- **Month 2 (optional, no auto-billing):**
+  - **Starter — RM800/month:** WhatsApp follow-up on new enquiries (up to 15/day), replies written in client tone with human approval, Hot/Warm/Cold customer tags, calendar bookings & team alerts, weekly Monday report (Dashboard & Telegram).
+  - **Growth — RM1,500/month:** Everything in Starter, plus up to 50 follow-ups/day, Instagram/Facebook/TikTok enquiries, Facebook & Instagram ad tracking, sales & booking results dashboard, and a monthly 45-minute review call.
+- **Meta fees:** Passed on at exact cost (~RM0.35 per marketing message in Malaysia), estimate shown before sending.
+- **Guarantees:** None. We deliver an honest Day 14 report showing messaged, replied, booked, opt-outs, and drop-off reasons so the business owner decides next steps.
 
-## Strategic Principles
+## Brand Voice & Visual System
 
-- Show the operating system, not just the AI promise.
-- Sell business outcomes, not tools.
-- Make complexity feel handled without making the owner feel behind.
-- Keep the interface premium, precise, and operational.
-- Use brand pairings: white or pearl on navy, white on blue, navy on white.
-
-## Anti-References
-
-- Generic SaaS glass cards.
-- Purple AI gradients everywhere.
-- Hero metric templates that look like every AI landing page.
-- Copy that says "revolutionary", "seamless", or "unlock".
+- **Voice:** Plain, calm, specific business English that a shop owner understands. Short sentences, Ringgit pricing, honest claims. Avoid "free", "guaranteed", "software companies", "demo", "sprint", "funnel", and hype words ("revolutionary", "seamless", "unlock").
+- **Visual identity:** Near-black `#050406`, deep navy surfaces `#0b0a18`, electric blue `#0021F3`, high-contrast white & soft lavender text (`#d2d0ec` / `#a9a7cf`), Archivo / Sora / DM Mono typography.
+- **Unified funnel:** Homepage (`zentramy.com`) and the Leak Finder quiz (`/leads` + `/leads/apply`) share the same dark/blue visual system, typography, pricing, and legal footer (`ZENTRA MY ENTERPRISE · SSM 202603323035`).

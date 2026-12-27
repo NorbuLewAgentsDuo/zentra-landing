@@ -36,7 +36,7 @@ const nextConfig = {
       },
       {
         source: '/web',
-        destination: '/leads?niche=software&utm_source=website&utm_medium=referral&utm_campaign=leakfinder',
+        destination: '/leads?utm_source=website&utm_medium=referral&utm_campaign=leakfinder',
         permanent: false,
       },
     ];
