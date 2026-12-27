@@ -1033,6 +1033,54 @@ a, button, [role="button"] { touch-action: manipulation; }
   }
 }
 
+/* --- inside the Zentra MY app (#features) --- */
+.z-feat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.z-feat-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 24px 22px;
+  display: flex;
+  flex-direction: column;
+  transition: border-color 180ms ease;
+}
+
+.z-feat-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: rgba(0, 33, 243, 0.16);
+  border: 1px solid rgba(164, 180, 255, 0.3);
+  color: var(--accent-soft);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .z-feat-card:hover {
+    border-color: rgba(164, 180, 255, 0.4);
+  }
+}
+
+@media (max-width: 960px) {
+  .z-feat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 620px) {
+  .z-feat-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* --- pricing --- */
 .z-sprint-card {
   background: linear-gradient(155deg, #0c1266 0%, #0021F3 100%);

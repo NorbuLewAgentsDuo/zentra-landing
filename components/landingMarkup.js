@@ -16,6 +16,7 @@ const markup = `
   <ul class="z-nav-links">
     <li><a href="#what-you-get">What you get</a></li>
     <li><a href="#how">How it works</a></li>
+    <li><a href="#features">App features</a></li>
     <li><a href="#pricing">Pricing</a></li>
     __NAV_FEEDBACK_ITEM__
     <li><a href="#faq">FAQ</a></li>
@@ -33,6 +34,7 @@ const markup = `
 <div id="z-mobile-menu" class="z-mobilemenu" data-z-menu="" role="navigation" aria-label="Mobile navigation" aria-hidden="true">
   <a href="#what-you-get" data-z-close="">What you get</a>
   <a href="#how" data-z-close="">How it works</a>
+  <a href="#features" data-z-close="">App features</a>
   <a href="#pricing" data-z-close="">Pricing</a>
   __MOBILE_NAV_FEEDBACK_ITEM__
   <a href="#faq" data-z-close="">FAQ</a>
@@ -299,6 +301,72 @@ const markup = `
   </div>
 </section>
 
+<!-- ===================== INSIDE THE ZENTRA MY APP ===================== -->
+<section id="features" class="z-section">
+  <div class="z-wrap">
+    <div class="reveal z-eyebrow">
+      <span class="z-eyebrow-dot" aria-hidden="true"></span>
+      <span>Inside the Zentra MY app</span>
+    </div>
+    <div class="reveal z-section-head">
+      <h2 class="z-h2" style="margin:0; max-width:22ch;">Built to save your team time and money.</h2>
+      <p style="font-size:15px; line-height:1.62; color:var(--text-body); max-width:46ch; margin:0;">
+        No complicated software to learn. We connect your existing WhatsApp Business number to your private Zentra MY workspace and set everything up for you.
+      </p>
+    </div>
+
+    <div class="reveal z-feat-grid">
+      <div class="z-feat-card">
+        <div class="z-feat-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 7h7l-5.5 4.2L18.5 21 12 16.8 5.5 21l2-7.8L2 9h7z"/></svg>
+        </div>
+        <h3 class="z-card-title">Train first, then turn on Autopilot</h3>
+        <p class="z-card-text">Start in Approval Mode while we train the AI on your real prices and tone. Once you trust it, switch on 24/7 Autopilot &mdash; it still asks before quoting off-list prices.</p>
+      </div>
+
+      <div class="z-feat-card">
+        <div class="z-feat-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+        </div>
+        <h3 class="z-card-title">Never interrupts your team</h3>
+        <p class="z-card-text">The moment you or your staff reply in WhatsApp, the AI steps back automatically for 24 hours so AI and humans never talk over each other.</p>
+      </div>
+
+      <div class="z-feat-card">
+        <div class="z-feat-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        </div>
+        <h3 class="z-card-title">One &ldquo;Needs You Today&rdquo; list</h3>
+        <p class="z-card-text">Stop scrolling through 200 chats. See only ready buyers, pending approvals, and today&rsquo;s bookings in one place &mdash; plus instant Telegram &amp; WhatsApp handover alerts.</p>
+      </div>
+
+      <div class="z-feat-card">
+        <div class="z-feat-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        </div>
+        <h3 class="z-card-title">Answer once, AI remembers forever</h3>
+        <p class="z-card-text">Upload your price list once. New questions land in a simple &ldquo;Didn&rsquo;t Know&rdquo; list &mdash; answer once and it replies in English, BM, or 中文, and reads voice notes too.</p>
+      </div>
+
+      <div class="z-feat-card">
+        <div class="z-feat-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <h3 class="z-card-title">Safe follow-ups &amp; Meta fee guard</h3>
+        <p class="z-card-text">Daily follow-up caps (15/day Starter, 50/day Growth), instant STOP opt-out, and smart 24-hour reply windows keep your Meta costs low and your number healthy.</p>
+      </div>
+
+      <div class="z-feat-card">
+        <div class="z-feat-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <h3 class="z-card-title">Your number + shared team inbox</h3>
+        <p class="z-card-text">Keep your current WhatsApp number. Staff can log in to reply to hot leads while only the owner controls pricing and broadcasts &mdash; plus a weekly Monday report.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ===================== PRICING ===================== -->
 <section id="pricing" class="z-section">
   <div id="price" class="z-wrap">
@@ -320,11 +388,11 @@ const markup = `
           We set up your system, follow up quiet WhatsApp chats for 14 days, and keep following up new enquiries for the rest of month 1. Paid once before we start.
         </p>
         <div class="z-sprint-facts">
-          <span>Starts within 3 working days</span>
+          <span>No setup fee</span>
           <span>·</span>
-          <span>Human-approved messages</span>
+          <span>Rest of Month 1 included</span>
           <span>·</span>
-          <span>No auto-renewal</span>
+          <span>Approval first, then Autopilot</span>
         </div>
       </div>
 
@@ -353,7 +421,7 @@ const markup = `
         <p style="margin:8px 0 0; font-size:14px; color:var(--text-muted); line-height:1.55;">Keep every new WhatsApp enquiry followed up and booked.</p>
         <ul class="z-check-list">
           <li><svg class="z-check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>WhatsApp follow-up on every new enquiry (up to 15 a day)</span></li>
-          <li><svg class="z-check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Replies written in your tone, approved by a person before sending</span></li>
+          <li><svg class="z-check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Replies in your tone (Approval Mode first, then 24/7 Autopilot)</span></li>
           <li><svg class="z-check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Each customer tagged Hot, Warm, or Cold</span></li>
           <li><svg class="z-check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Bookings in your calendar &amp; instant alerts when someone is ready to buy</span></li>
           <li><svg class="z-check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Weekly Monday report (Dashboard &amp; Telegram)</span></li>
@@ -446,7 +514,7 @@ __CLIENT_FEEDBACK_SECTION__
           </li>
           <li style="color:var(--text-muted);">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:3px; flex-shrink:0;" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
-            <span>You want an auto-bot with nobody checking messages</span>
+            <span>You want a blind bot with zero setup or training</span>
           </li>
         </ul>
       </div>
@@ -469,7 +537,7 @@ __CLIENT_FEEDBACK_SECTION__
           <span class="z-faq-q">Will it annoy my customers?</span>
           <span class="z-faq-plus" aria-hidden="true">+</span>
         </button></h3>
-        <div id="faq-a-1" class="z-faq-a" role="region" aria-labelledby="faq-q-1"><div class="z-faq-a-inner"><p>No. We message a few people at a time, keep the first message polite, and anyone who replies STOP is never messaged again. You approve the wording first.</p></div></div>
+        <div id="faq-a-1" class="z-faq-a" role="region" aria-labelledby="faq-q-1"><div class="z-faq-a-inner"><p>No. We write polite messages in your tone (English, BM, or 中文), send them a few at a time, and stop immediately if anyone replies STOP. You approve the wording first.</p></div></div>
       </div>
 
       <div class="z-faq" data-faq="">
@@ -477,39 +545,47 @@ __CLIENT_FEEDBACK_SECTION__
           <span class="z-faq-q">Is it a bot?</span>
           <span class="z-faq-plus" aria-hidden="true">+</span>
         </button></h3>
-        <div id="faq-a-2" class="z-faq-a" role="region" aria-labelledby="faq-q-2"><div class="z-faq-a-inner"><p>AI drafts the replies, and a person checks and approves them before anything is sent.</p></div></div>
+        <div id="faq-a-2" class="z-faq-a" role="region" aria-labelledby="faq-q-2"><div class="z-faq-a-inner"><p>No &mdash; a basic bot only follows fixed buttons. Zentra MY is an AI assistant trained on your real price list and tone. At the start, it runs in Approval Mode so you check replies while we train it. Once you trust how it talks, you can switch on Autopilot to reply 24/7 &mdash; and it still asks before quoting off-list prices.</p></div></div>
       </div>
 
       <div class="z-faq" data-faq="">
         <h3 style="margin:0; font-size:inherit; font-weight:inherit;"><button id="faq-q-3" type="button" data-z-faq-btn="" class="z-faq-btn" aria-expanded="false" aria-controls="faq-a-3">
-          <span class="z-faq-q">Do I need new software?</span>
+          <span class="z-faq-q">What if I reply to a customer myself on WhatsApp?</span>
           <span class="z-faq-plus" aria-hidden="true">+</span>
         </button></h3>
-        <div id="faq-a-3" class="z-faq-a" role="region" aria-labelledby="faq-q-3"><div class="z-faq-a-inner"><p>No. We work with your existing WhatsApp Business number and your customer list.</p></div></div>
+        <div id="faq-a-3" class="z-faq-a" role="region" aria-labelledby="faq-q-3"><div class="z-faq-a-inner"><p>The AI steps back automatically for 24 hours on that chat, so you and the AI never talk over each other.</p></div></div>
       </div>
 
       <div class="z-faq" data-faq="">
         <h3 style="margin:0; font-size:inherit; font-weight:inherit;"><button id="faq-q-4" type="button" data-z-faq-btn="" class="z-faq-btn" aria-expanded="false" aria-controls="faq-a-4">
-          <span class="z-faq-q">What do I pay in total?</span>
+          <span class="z-faq-q">Do I need new software?</span>
           <span class="z-faq-plus" aria-hidden="true">+</span>
         </button></h3>
-        <div id="faq-a-4" class="z-faq-a" role="region" aria-labelledby="faq-q-4"><div class="z-faq-a-inner"><p>RM997 once for the 14-day follow-up and the rest of your first month, plus Meta&rsquo;s WhatsApp message fees at cost. From month 2, it is RM800 or RM1,500 a month only if you choose to continue.</p></div></div>
+        <div id="faq-a-4" class="z-faq-a" role="region" aria-labelledby="faq-q-4"><div class="z-faq-a-inner"><p>You keep your existing WhatsApp Business number and phone &mdash; nothing to switch. We connect it to your private Zentra MY workspace (works on phone or browser) and handle the whole setup for you.</p></div></div>
       </div>
 
       <div class="z-faq" data-faq="">
         <h3 style="margin:0; font-size:inherit; font-weight:inherit;"><button id="faq-q-5" type="button" data-z-faq-btn="" class="z-faq-btn" aria-expanded="false" aria-controls="faq-a-5">
-          <span class="z-faq-q">Do you guarantee bookings?</span>
+          <span class="z-faq-q">What do I pay in total?</span>
           <span class="z-faq-plus" aria-hidden="true">+</span>
         </button></h3>
-        <div id="faq-a-5" class="z-faq-a" role="region" aria-labelledby="faq-q-5"><div class="z-faq-a-inner"><p>No. After 14 days you get a full report showing how many people we messaged, how many replied, and how many booked &mdash; then you decide.</p></div></div>
+        <div id="faq-a-5" class="z-faq-a" role="region" aria-labelledby="faq-q-5"><div class="z-faq-a-inner"><p>Just RM997 once to start &mdash; no setup fee and no hidden charges. That single payment includes full WhatsApp setup, contact list cleanup, 3 messages written in your tone (English, BM, or 中文), AI training in your private Zentra MY workspace, the 14-day follow-up, your Day 14 report, plus the rest of Month 1 on new enquiries included at no extra cost (you do not pay the RM800/month Starter plan until Month 2, and only if you choose to continue). The only separate cost is Meta&rsquo;s WhatsApp fee at exact cost &mdash; about RM0.35 per marketing message, zero markup, estimate shown first. Nothing bills automatically.</p></div></div>
       </div>
 
       <div class="z-faq" data-faq="">
         <h3 style="margin:0; font-size:inherit; font-weight:inherit;"><button id="faq-q-6" type="button" data-z-faq-btn="" class="z-faq-btn" aria-expanded="false" aria-controls="faq-a-6">
+          <span class="z-faq-q">Do you guarantee bookings?</span>
+          <span class="z-faq-plus" aria-hidden="true">+</span>
+        </button></h3>
+        <div id="faq-a-6" class="z-faq-a" role="region" aria-labelledby="faq-q-6"><div class="z-faq-a-inner"><p>No. Bookings depend on your offer, pricing, and customer list. After 14 days you get a clear report showing how many we messaged, how many replied, and how many booked &mdash; then you decide.</p></div></div>
+      </div>
+
+      <div class="z-faq" data-faq="">
+        <h3 style="margin:0; font-size:inherit; font-weight:inherit;"><button id="faq-q-7" type="button" data-z-faq-btn="" class="z-faq-btn" aria-expanded="false" aria-controls="faq-a-7">
           <span class="z-faq-q">What happens to my customer list?</span>
           <span class="z-faq-plus" aria-hidden="true">+</span>
         </button></h3>
-        <div id="faq-a-6" class="z-faq-a" role="region" aria-labelledby="faq-q-6"><div class="z-faq-a-inner"><p>We use it only to follow up for your business. Ask us to delete it at any time and we will. Read our <a href="/privacy" class="z-link-inline">privacy notice</a>.</p></div></div>
+        <div id="faq-a-7" class="z-faq-a" role="region" aria-labelledby="faq-q-7"><div class="z-faq-a-inner"><p>You keep 100% ownership of your customer list. It stays inside your private workspace and is never shared with other clients. Email us anytime and we permanently delete it within 30 days. Read our <a href="/privacy" class="z-link-inline">privacy notice</a>.</p></div></div>
       </div>
     </div>
   </div>
@@ -559,6 +635,7 @@ __CLIENT_FEEDBACK_SECTION__
         <div class="z-mono" style="font-size:11px; letter-spacing:0.14em; text-transform:uppercase; color:var(--text-body); margin-bottom:2px;">Sections</div>
         <a href="#what-you-get" class="z-footer-link">What you get</a>
         <a href="#how" class="z-footer-link">How it works</a>
+        <a href="#features" class="z-footer-link">App features</a>
         <a href="#pricing" class="z-footer-link">Pricing</a>
         __FOOTER_FEEDBACK_ITEM__
         <a href="#faq" class="z-footer-link">FAQ</a>

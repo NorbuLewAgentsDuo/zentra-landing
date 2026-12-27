@@ -1,30 +1,34 @@
 import { siteUrl, whatsappBase } from '@/lib/config';
 
-// Matches the exact 6 visible FAQs in components/landingMarkup.js (#faq).
+// Matches the exact 7 visible FAQs in components/landingMarkup.js (#faq).
 const FAQS = [
   {
     q: 'Will it annoy my customers?',
-    a: 'No. We message a few people at a time, keep the first message polite, and anyone who replies STOP is never messaged again. You approve the wording first.',
+    a: 'No. We write polite messages in your tone (English, BM, or 中文), send them a few at a time, and stop immediately if anyone replies STOP. You approve the wording first.',
   },
   {
     q: 'Is it a bot?',
-    a: 'AI drafts the replies, and a person checks and approves them before anything is sent.',
+    a: 'No — a basic bot only follows fixed buttons. Zentra MY is an AI assistant trained on your real price list and tone. At the start, it runs in Approval Mode so you check replies while we train it. Once you trust how it talks, you can switch on Autopilot to reply 24/7 — and it still asks before quoting off-list prices.',
+  },
+  {
+    q: 'What if I reply to a customer myself on WhatsApp?',
+    a: 'The AI steps back automatically for 24 hours on that chat, so you and the AI never talk over each other.',
   },
   {
     q: 'Do I need new software?',
-    a: 'No. We work with your existing WhatsApp Business number and your customer list.',
+    a: 'You keep your existing WhatsApp Business number and phone — nothing to switch. We connect it to your private Zentra MY workspace (works on phone or browser) and handle the whole setup for you.',
   },
   {
     q: 'What do I pay in total?',
-    a: "RM997 once for the 14-day follow-up and the rest of your first month, plus Meta's WhatsApp message fees at cost. From month 2, it is RM800 or RM1,500 a month only if you choose to continue.",
+    a: "Just RM997 once to start — no setup fee and no hidden charges. That single payment includes full WhatsApp setup, contact list cleanup, 3 messages written in your tone (English, BM, or 中文), AI training in your private Zentra MY workspace, the 14-day follow-up, your Day 14 report, plus the rest of Month 1 on new enquiries included at no extra cost (you do not pay the RM800/month Starter plan until Month 2, and only if you choose to continue). The only separate cost is Meta's WhatsApp fee at exact cost — about RM0.35 per marketing message, zero markup, estimate shown first. Nothing bills automatically.",
   },
   {
     q: 'Do you guarantee bookings?',
-    a: 'No. After 14 days you get a full report showing how many people we messaged, how many replied, and how many booked — then you decide.',
+    a: 'No. Bookings depend on your offer, pricing, and customer list. After 14 days you get a clear report showing how many we messaged, how many replied, and how many booked — then you decide.',
   },
   {
     q: 'What happens to my customer list?',
-    a: 'We use it only to follow up for your business. Ask us to delete it at any time and we will.',
+    a: 'You keep 100% ownership of your customer list. It stays inside your private workspace and is never shared with other clients. Email us anytime and we permanently delete it within 30 days.',
   },
 ];
 
