@@ -446,7 +446,7 @@ const markup = `
             <p><strong style="color:#fff; font-weight:600;">AI never talks over your team or invents discounts.</strong> Reply on WhatsApp and AI steps back for 24 hours &mdash; and always asks before quoting off-list prices.</p>
           </div>
           <div class="z-app-shot-wrap">
-            <img src="/assets/app/feature-04-inbox.png" alt="Zentra MY Inbox showing an off-list discount handed over to the team with Auto-reply silenced, Hot label, and customer tags" width="601" height="579" class="z-app-shot" loading="lazy">
+            <img src="/assets/app/feature-04-inbox.png" alt="Zentra MY Inbox showing the chat list, Kevin Tan conversation with Needs you off-list discount handover, live reply textbox with Send button, and Auto-reply silenced" width="1024" height="640" class="z-app-shot" loading="lazy">
           </div>
           <div class="z-app-caption">
             <span class="z-app-caption-label">SHOWN HERE</span>
