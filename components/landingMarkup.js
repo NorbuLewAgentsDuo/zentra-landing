@@ -74,8 +74,8 @@ const markup = `
         <div class="z-phone-head">
           <div class="z-phone-avatar" aria-hidden="true">AS</div>
           <div style="flex:1; min-width:0;">
-            <div style="font-size:14px; font-weight:600; color:#fff;">Aircon servicing enquiry</div>
-            <div class="z-mono" style="font-size:11px; color:var(--text-muted);">Example conversation</div>
+            <div style="font-size:14.5px; font-weight:700; color:#fff;">Aircon servicing enquiry</div>
+            <div class="z-mono" style="font-size:11.5px; color:#c8cef5;">Example conversation</div>
           </div>
           <svg width="19" height="19" viewBox="0 0 24 24" fill="#25D366" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.3L2 22l4.8-1.4A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8.9-.1.2-.3.2-.5.1-1.3-.6-2.1-1.1-3-2.6-.2-.4.2-.4.6-1.2.1-.1 0-.3 0-.4 0-.1-.5-1.3-.7-1.7-.2-.5-.4-.4-.5-.4h-.5c-.1 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2.9 2.4c.1.2 1.6 2.5 4 3.4 1.4.6 2 .7 2.6.6.4-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1z"/></svg>
         </div>

@@ -621,18 +621,18 @@ a, button, [role="button"] { touch-action: manipulation; }
 }
 
 .z-phone {
-  background: var(--surface);
-  border: 1px solid var(--border-strong);
+  background: linear-gradient(165deg, #171930 0%, #0e1020 100%);
+  border: 1px solid rgba(164, 180, 255, 0.44);
   border-radius: 22px;
-  padding: 14px;
-  box-shadow: 0 32px 72px -28px rgba(0, 0, 0, 0.88), 0 0 0 1px rgba(255, 255, 255, 0.03) inset;
+  padding: 15px;
+  box-shadow: 0 34px 82px -26px rgba(0, 33, 243, 0.58), 0 18px 42px -18px rgba(0, 0, 0, 0.92), 0 1px 0 rgba(255, 255, 255, 0.1) inset;
 }
 
 .z-phone-head {
   display: flex;
   align-items: center;
   gap: 11px;
-  padding: 4px 6px 12px;
+  padding: 4px 6px 13px;
 }
 
 .z-phone-avatar {
@@ -647,25 +647,28 @@ a, button, [role="button"] { touch-action: manipulation; }
   color: #fff;
   font-size: 13px;
   flex-shrink: 0;
+  box-shadow: 0 0 0 2px rgba(164, 180, 255, 0.35);
 }
 
 .z-phone-body {
-  background: #070611;
-  border: 1px solid rgba(193, 191, 227, 0.1);
+  background: #060713;
+  border: 1px solid rgba(164, 180, 255, 0.22);
   border-radius: 15px;
-  padding: 14px 12px;
+  padding: 15px 13px;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 11px;
 }
 
 .z-phone-pill {
   align-self: center;
   font-family: 'DM Mono', monospace;
   font-size: 10.5px;
-  letter-spacing: 0.04em;
-  color: var(--text-muted);
-  background: rgba(255, 255, 255, 0.06);
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  color: #e0e6ff;
+  background: rgba(164, 180, 255, 0.14);
+  border: 1px solid rgba(164, 180, 255, 0.26);
   padding: 4px 11px;
   border-radius: 999px;
 }
@@ -673,37 +676,45 @@ a, button, [role="button"] { touch-action: manipulation; }
 .z-msg-in {
   align-self: flex-start;
   max-width: 86%;
-  background: #181744;
-  color: #f4f3ff;
-  padding: 10px 13px;
+  background: #23264c;
+  border: 1px solid rgba(196, 206, 255, 0.26);
+  color: #ffffff;
+  padding: 11px 14px;
   border-radius: 14px 14px 14px 4px;
-  font-size: 13px;
-  line-height: 1.48;
+  font-size: 13.2px;
+  line-height: 1.5;
 }
 
 .z-msg-out {
   align-self: flex-end;
   max-width: 88%;
   background: #0021F3;
-  color: #fff;
-  padding: 10px 13px;
+  border: 1px solid rgba(164, 180, 255, 0.38);
+  box-shadow: 0 10px 26px -10px rgba(0, 33, 243, 0.85);
+  color: #ffffff;
+  padding: 11px 14px;
   border-radius: 14px 14px 4px 14px;
-  font-size: 13px;
-  line-height: 1.48;
+  font-size: 13.2px;
+  line-height: 1.5;
 }
 
 .z-phone-status {
   align-self: flex-end;
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  padding: 6px 11px;
-  border-radius: 8px;
-  background: rgba(0, 33, 243, 0.18);
-  border: 1px solid rgba(164, 180, 255, 0.34);
+  gap: 7px;
+  padding: 7px 12px;
+  border-radius: 9px;
+  background: rgba(34, 197, 94, 0.16);
+  border: 1px solid rgba(74, 222, 128, 0.5);
   font-family: 'DM Mono', monospace;
-  font-size: 11px;
-  color: #d6deff;
+  font-size: 11.2px;
+  font-weight: 600;
+  color: #dcfce7;
+}
+
+.z-phone-status svg {
+  color: #4ade80;
 }
 
 /* --- cards & grids --- */
