@@ -28,9 +28,9 @@ Setup starts within 3 working days after payment clears and Zentra MY receives t
 
 - **Day 0:** 15-minute start call. Client shares contact list, price list, and common customer questions.
 - **Day 1:** Zentra MY writes three polite follow-up messages in the client's tone (English, BM, or 中文). Nothing sends until the client approves.
-- **Days 2 to 9:** Follow-ups send steadily a few contacts at a time. Replies are drafted quickly, checked and approved by a person, and interested customers receive the booking link.
+- **Days 2 to 6:** First follow-ups send steadily a few contacts at a time. Replies are drafted quickly, checked and approved by a person, and interested customers receive the booking link.
 - **Day 7:** 20-minute mid-point check-in to review replies and refine remaining follow-ups.
-- **Days 10 to 13:** Final polite follow-ups go out to remaining contacts, with STOP respected immediately.
+- **Days 8 to 13:** Final polite follow-ups go out to remaining contacts, with STOP respected immediately.
 - **Day 14:** Client receives the one-page results report and chooses whether to continue or stop. Nothing bills automatically.
 
 ## Human-Approved Messaging, PDPA 2010 & Opt-Out Policy

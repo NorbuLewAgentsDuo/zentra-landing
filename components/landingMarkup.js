@@ -293,8 +293,8 @@ const markup = `
       </li>
       <li class="z-rm-step">
         <div class="z-rm-rail" aria-hidden="true"><span class="z-rm-dot"></span></div>
-        <div class="z-rm-day">DAYS 2 TO 9</div>
-        <h3 class="z-rm-title">Steady follow-ups &amp; bookings</h3>
+        <div class="z-rm-day">DAYS 2 TO 6</div>
+        <h3 class="z-rm-title">First follow-ups &amp; bookings</h3>
         <p class="z-rm-text">Messages go out a few at a time. Replies are drafted, approved by a person, and interested customers get booked.</p>
       </li>
       <li class="z-rm-step">
@@ -305,8 +305,8 @@ const markup = `
       </li>
       <li class="z-rm-step">
         <div class="z-rm-rail" aria-hidden="true"><span class="z-rm-dot"></span></div>
-        <div class="z-rm-day">DAYS 10 TO 13</div>
-        <h3 class="z-rm-title">Final follow-ups</h3>
+        <div class="z-rm-day">DAYS 8 TO 13</div>
+        <h3 class="z-rm-title">Final follow-ups &amp; bookings</h3>
         <p class="z-rm-text">Remaining contacts receive polite follow-ups, with STOP respected immediately.</p>
       </li>
       <li class="z-rm-step z-rm-step-final">

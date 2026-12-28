@@ -36,9 +36,9 @@ Blasting everyone with a mass promotion damages trust and triggers blocks or opt
 - **Setup start:** Within 3 working days after payment clears and Zentra MY receives the client's contact list, price list, and WhatsApp Business access.
 - **Day 0:** 15-minute start call (client shares contact list, price list, and common questions).
 - **Day 1:** Client reviews and approves the three polite follow-up messages.
-- **Days 2 to 9:** Follow-ups send steadily a few contacts at a time; replies are drafted, human-approved, and interested customers get booked.
+- **Days 2 to 6:** First follow-ups send steadily a few contacts at a time; replies are drafted, human-approved, and interested customers get booked.
 - **Day 7:** 20-minute mid-point check-in to review replies and fine-tune remaining messages.
-- **Days 10 to 13:** Final follow-ups sent to remaining contacts, with STOP respected immediately.
+- **Days 8 to 13:** Final follow-ups sent to remaining contacts, with STOP respected immediately.
 - **Day 14:** Results report delivered. Client decides whether to stop or choose a Month 2 plan. Nothing bills automatically.
 
 ## 4. Commercial Pricing (Malaysian Ringgit — MYR)

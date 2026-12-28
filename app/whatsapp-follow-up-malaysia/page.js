@@ -301,7 +301,7 @@ export default function WhatsAppFollowUpMalaysiaPage() {
                 Nothing sends until you review and approve the wording.
               </li>
               <li>
-                <strong style={{ color: '#fff' }}>Days 2 to 9 (Steady follow-up):</strong>{' '}
+                <strong style={{ color: '#fff' }}>Days 2 to 6 (First follow-ups):</strong>{' '}
                 Messages go out a few contacts at a time so customers never feel spammed. Anyone who
                 replies <strong>STOP</strong> is opted out immediately. When customers reply, AI
                 drafts a response quickly and a person approves it before sending. Interested
@@ -313,7 +313,7 @@ export default function WhatsAppFollowUpMalaysiaPage() {
                 real customer replies with you and refine the wording for the remaining contacts.
               </li>
               <li>
-                <strong style={{ color: '#fff' }}>Days 10 to 13 (Final follow-ups):</strong>{' '}
+                <strong style={{ color: '#fff' }}>Days 8 to 13 (Final follow-ups):</strong>{' '}
                 Remaining contacts receive polite follow-ups with STOP respected immediately.
               </li>
               <li>
