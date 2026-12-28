@@ -151,6 +151,48 @@ export default function DesignInteractions() {
       });
     });
 
+    // --- Client feedback reel controls + single-video playback guard ---
+    document.querySelectorAll('[data-reel-wrap]').forEach((wrap) => {
+      const track = wrap.querySelector('[data-reel-track]');
+      const prev = wrap.querySelector('[data-reel-prev]');
+      const next = wrap.querySelector('[data-reel-next]');
+      if (!track) return;
+
+      const step = () => Math.max(280, Math.round(track.clientWidth * 0.78));
+      const behavior = reduceMotion ? 'auto' : 'smooth';
+      const syncButtons = () => {
+        if (prev) prev.disabled = track.scrollLeft <= 4;
+        if (next) next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 4;
+      };
+      const onPrev = () => track.scrollBy({ left: -step(), behavior });
+      const onNext = () => track.scrollBy({ left: step(), behavior });
+
+      if (prev) {
+        prev.addEventListener('click', onPrev);
+        cleanups.push(() => prev.removeEventListener('click', onPrev));
+      }
+      if (next) {
+        next.addEventListener('click', onNext);
+        cleanups.push(() => next.removeEventListener('click', onNext));
+      }
+      track.addEventListener('scroll', syncButtons, { passive: true });
+      window.addEventListener('resize', syncButtons);
+      syncButtons();
+      cleanups.push(() => track.removeEventListener('scroll', syncButtons));
+      cleanups.push(() => window.removeEventListener('resize', syncButtons));
+    });
+
+    const fbVideos = Array.from(document.querySelectorAll('[data-fb-video]'));
+    fbVideos.forEach((vid) => {
+      const onPlay = () => {
+        fbVideos.forEach((other) => {
+          if (other !== vid && !other.paused) other.pause();
+        });
+      };
+      vid.addEventListener('play', onPlay);
+      cleanups.push(() => vid.removeEventListener('play', onPlay));
+    });
+
     // --- scroll-spy: highlight active section in the nav ---
     const navLinks = Array.from(document.querySelectorAll('.z-nav-links a[href^="#"]'));
     if ('IntersectionObserver' in window && navLinks.length) {
