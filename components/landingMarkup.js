@@ -417,146 +417,146 @@ const markup = `
         <button type="button" class="z-ftab is-active" role="tab" id="ftab-1" aria-selected="true" aria-controls="fpanel-1" data-feat-tab="1">
           <span class="z-ftab-top">
             <span class="z-ftab-num">01</span>
-            <span class="z-ftab-pill">Save hours every day</span>
+            <span class="z-ftab-pill">Close hot buyers first</span>
           </span>
-          <span class="z-ftab-title">24/7 AI Replies (Approval &rarr; Autopilot)</span>
-          <span class="z-ftab-desc"><strong style="color:#fff; font-weight:600;">Stop replying to the same questions at 11 pm.</strong> Approve replies while training the AI on your prices, then switch on 24/7 Autopilot once you trust it.</span>
+          <span class="z-ftab-title">Live RM Pipeline &amp; &ldquo;Needs You Today&rdquo;</span>
+          <span class="z-ftab-desc"><strong style="color:#fff; font-weight:600;">See open sales value and ready buyers in 5 seconds.</strong> Stop scrolling through 200 chats &mdash; hot leads ready to pay stay pinned at the top with instant Telegram alerts.</span>
         </button>
 
         <button type="button" class="z-ftab" role="tab" id="ftab-2" aria-selected="false" aria-controls="fpanel-2" tabindex="-1" data-feat-tab="2">
           <span class="z-ftab-top">
             <span class="z-ftab-num">02</span>
-            <span class="z-ftab-pill">Close hot buyers faster</span>
+            <span class="z-ftab-pill">Built for Malaysian chats</span>
           </span>
-          <span class="z-ftab-title">&ldquo;Needs You Today&rdquo; &amp; Instant Alerts</span>
-          <span class="z-ftab-desc"><strong style="color:#fff; font-weight:600;">Stop scrolling through 200 WhatsApp chats.</strong> See only ready buyers and urgent replies in one short daily list &mdash; plus instant Telegram &amp; WhatsApp alerts.</span>
+          <span class="z-ftab-title">Smart Inbox + Voice-Note Transcripts</span>
+          <span class="z-ftab-desc"><strong style="color:#fff; font-weight:600;">Turns BM &amp; English voice notes into text automatically.</strong> Auto-tags Hot/Warm/Cold, lets your team take over in 1 tap, and pauses AI for 24 hours whenever you reply.</span>
         </button>
 
         <button type="button" class="z-ftab" role="tab" id="ftab-3" aria-selected="false" aria-controls="fpanel-3" tabindex="-1" data-feat-tab="3">
           <span class="z-ftab-top">
             <span class="z-ftab-num">03</span>
-            <span class="z-ftab-pill">Win back quiet chats</span>
+            <span class="z-ftab-pill">Never makes up prices</span>
           </span>
-          <span class="z-ftab-title">Paced Follow-Ups &amp; Fee Guard</span>
-          <span class="z-ftab-desc"><strong style="color:#fff; font-weight:600;">Turn quiet chats into bookings without spam or surprise bills.</strong> Sends polite follow-ups a few at a time (15/day Starter, 50/day Growth) with upfront fee estimates and instant STOP.</span>
+          <span class="z-ftab-title">Self-Learning AI Brain (EN / BM / 中文)</span>
+          <span class="z-ftab-desc"><strong style="color:#fff; font-weight:600;">Teach once, never repeat yourself 50 times.</strong> Unanswered customer questions land in &ldquo;Didn&rsquo;t Know&rdquo; for 1-click training, or upload your price list directly.</span>
         </button>
 
         <button type="button" class="z-ftab" role="tab" id="ftab-4" aria-selected="false" aria-controls="fpanel-4" tabindex="-1" data-feat-tab="4">
           <span class="z-ftab-top">
             <span class="z-ftab-num">04</span>
-            <span class="z-ftab-pill">Stay in full control</span>
+            <span class="z-ftab-pill">Win back quiet leads</span>
           </span>
-          <span class="z-ftab-title">Auto-Pause &amp; Price Protection</span>
-          <span class="z-ftab-desc"><strong style="color:#fff; font-weight:600;">AI never talks over your team or invents discounts.</strong> Reply on WhatsApp and AI steps back for 24 hours &mdash; and always asks before quoting off-list prices.</span>
+          <span class="z-ftab-title">Hands-Free Follow-Up Sequences</span>
+          <span class="z-ftab-desc"><strong style="color:#fff; font-weight:600;">Chases quiet leads automatically on Day 3 &amp; Day 7.</strong> Sends polite approved templates after 9am, stops the second they reply, and respects STOP immediately.</span>
         </button>
 
         <button type="button" class="z-ftab" role="tab" id="ftab-5" aria-selected="false" aria-controls="fpanel-5" tabindex="-1" data-feat-tab="5">
           <span class="z-ftab-top">
             <span class="z-ftab-num">05</span>
-            <span class="z-ftab-pill">No repeating yourself</span>
+            <span class="z-ftab-pill">You stay in control</span>
           </span>
-          <span class="z-ftab-title">Price-List Brain, EN/BM/中文 &amp; Voice</span>
-          <span class="z-ftab-desc"><strong style="color:#fff; font-weight:600;">Answer new questions once, never 50 times.</strong> New questions land in &ldquo;Didn&rsquo;t Know&rdquo; for one quick answer &mdash; replies in EN, BM, or 中文 and reads voice notes into text.</span>
+          <span class="z-ftab-title">3-Speed AI Control (Approve &rarr; Full Auto)</span>
+          <span class="z-ftab-desc"><strong style="color:#fff; font-weight:600;">Never hand over control on Day 1.</strong> Start on Approve First, move to Auto + Review, then turn on 24/7 Full Auto once the AI sounds just like your best staff.</span>
         </button>
 
         <button type="button" class="z-ftab" role="tab" id="ftab-6" aria-selected="false" aria-controls="fpanel-6" tabindex="-1" data-feat-tab="6">
           <span class="z-ftab-top">
             <span class="z-ftab-num">06</span>
-            <span class="z-ftab-pill">Know what brings sales</span>
+            <span class="z-ftab-pill">Clear weekly proof</span>
           </span>
-          <span class="z-ftab-title">Team Inbox, Monday Report &amp; Ads</span>
-          <span class="z-ftab-desc"><strong style="color:#fff; font-weight:600;">Your whole team on one number, plus clear weekly proof.</strong> Auto Hot/Warm/Cold sorting, Monday Telegram report, and Growth tracks which ad brought each booking.</span>
+          <span class="z-ftab-title">Monday 9 AM Report &amp; Ad Tracking</span>
+          <span class="z-ftab-desc"><strong style="color:#fff; font-weight:600;">Know your exact reply speed and bookings every Monday.</strong> Delivered to Telegram automatically, with ad-to-sale conversion tracking on Growth.</span>
         </button>
       </div>
 
       <div class="z-showcase-stage">
-        <!-- PANEL 1: Approval -> Autopilot -->
+        <!-- PANEL 1: Live RM Pipeline & Needs You Today -->
         <div class="z-app-window is-active" role="tabpanel" id="fpanel-1" aria-labelledby="ftab-1" data-feat-panel="1">
           <div class="z-app-mobile-summary">
-            <span class="z-ftab-pill">01 · Save hours every day</span>
-            <p><strong style="color:#fff; font-weight:600;">Stop replying to the same questions at 11 pm.</strong> Approve replies while training the AI on your prices, then switch on 24/7 Autopilot once you trust it.</p>
+            <span class="z-ftab-pill">01 · Close hot buyers first</span>
+            <p><strong style="color:#fff; font-weight:600;">See open sales value and ready buyers in 5 seconds.</strong> Hot leads ready to pay stay pinned at the top with instant Telegram alerts.</p>
           </div>
           <div class="z-app-shot-wrap">
-            <img src="/assets/app/feature-01-approvals.png" alt="Zentra MY Zen AI screen showing Approve first, Auto plus review, and Full auto modes beside the Approval Queue with a drafted WhatsApp reply" width="809" height="560" class="z-app-shot" loading="eager">
+            <img src="/assets/app/feature-02-needs-you.png" alt="Zentra MY Dashboard showing MYR 13,800 open pipeline value, 7 Hot leads, and the Needs you today priority list" width="826" height="534" class="z-app-shot" loading="eager">
           </div>
           <div class="z-app-caption">
             <span class="z-app-caption-label">SHOWN HERE</span>
-            <span>Start on &ldquo;Approve first&rdquo; to check drafted replies in Approval Queue, then switch on &ldquo;Auto + review&rdquo; or &ldquo;Full auto&rdquo; whenever you&rsquo;re ready.</span>
+            <span>Open RM pipeline, Hot leads count, and &ldquo;Needs you today&rdquo; pinned at the top so your team replies to ready buyers first.</span>
           </div>
         </div>
 
-        <!-- PANEL 2: Needs You Today & Alerts -->
+        <!-- PANEL 2: Smart Inbox + Voice-Note Transcripts -->
         <div class="z-app-window" role="tabpanel" id="fpanel-2" aria-labelledby="ftab-2" hidden data-feat-panel="2">
           <div class="z-app-mobile-summary">
-            <span class="z-ftab-pill">02 · Close hot buyers faster</span>
-            <p><strong style="color:#fff; font-weight:600;">Stop scrolling through 200 WhatsApp chats.</strong> See only ready buyers and urgent replies in one short daily list &mdash; plus instant Telegram &amp; WhatsApp alerts.</p>
+            <span class="z-ftab-pill">02 · Built for Malaysian chats</span>
+            <p><strong style="color:#fff; font-weight:600;">Turns BM &amp; English voice notes into text automatically.</strong> Auto-tags Hot/Warm/Cold and pauses AI whenever your team replies.</p>
           </div>
           <div class="z-app-shot-wrap">
-            <img src="/assets/app/feature-02-needs-you.png" alt="Zentra MY Needs you today priority list showing Reply Now buyers, today's bookings, and follow-ups" width="819" height="448" class="z-app-shot" loading="lazy">
+            <img src="/assets/app/feature-04-inbox.png" alt="Zentra MY WhatsApp Inbox showing automatic BM voice-note transcription, Hot Warm Cold tags, and Auto-reply toggle" width="836" height="515" class="z-app-shot" loading="lazy">
           </div>
           <div class="z-app-caption">
             <span class="z-app-caption-label">SHOWN HERE</span>
-            <span>Ready buyers stay pinned at the top under &ldquo;Needs you today&rdquo; with instant Telegram &amp; WhatsApp alerts to your team.</span>
+            <span>Customer voice notes are transcribed automatically right inside the chat alongside Hot/Warm/Cold controls and 1-tap Auto-reply toggle.</span>
           </div>
         </div>
 
-        <!-- PANEL 3: Paced Follow-Ups & Fee Guard -->
+        <!-- PANEL 3: Self-Learning AI Brain -->
         <div class="z-app-window" role="tabpanel" id="fpanel-3" aria-labelledby="ftab-3" hidden data-feat-panel="3">
           <div class="z-app-mobile-summary">
-            <span class="z-ftab-pill">03 · Win back quiet chats</span>
-            <p><strong style="color:#fff; font-weight:600;">Turn quiet chats into bookings without spam or surprise bills.</strong> Sends polite follow-ups a few at a time (15/day Starter, 50/day Growth) with upfront fee estimates and instant STOP.</p>
+            <span class="z-ftab-pill">03 · Never makes up prices</span>
+            <p><strong style="color:#fff; font-weight:600;">Teach once, never repeat yourself 50 times.</strong> Unanswered EN/BM/中文 questions land in &ldquo;Didn&rsquo;t Know&rdquo; for 1-click answers.</p>
           </div>
           <div class="z-app-shot-wrap">
-            <img src="/assets/app/feature-03-followups.png" alt="Zentra MY Outreach screen showing recipient filters, approved WhatsApp follow-up template preview with STOP opt-out, and upfront Meta fee estimate" width="783" height="490" class="z-app-shot" loading="lazy">
+            <img src="/assets/app/feature-05-brain.png" alt="Zentra MY Zen AI Brain screen showing Scan chats, Teach from doc, and unanswered BM customer questions with Add answer button" width="826" height="470" class="z-app-shot" loading="lazy">
           </div>
           <div class="z-app-caption">
             <span class="z-app-caption-label">SHOWN HERE</span>
-            <span>Pick quiet customers, preview the approved WhatsApp message with STOP opt-out, and see exact Meta fee estimates before sending.</span>
+            <span>When a customer asks something new, Zen flags it under &ldquo;Didn&rsquo;t know&rdquo; instead of guessing &mdash; click Add answer once or upload your price list.</span>
           </div>
         </div>
 
-        <!-- PANEL 4: Auto-Pause & Price Protection -->
+        <!-- PANEL 4: Hands-Free Follow-Up Sequences -->
         <div class="z-app-window" role="tabpanel" id="fpanel-4" aria-labelledby="ftab-4" hidden data-feat-panel="4">
           <div class="z-app-mobile-summary">
-            <span class="z-ftab-pill">04 · Stay in full control</span>
-            <p><strong style="color:#fff; font-weight:600;">AI never talks over your team or invents discounts.</strong> Reply on WhatsApp and AI steps back for 24 hours &mdash; and always asks before quoting off-list prices.</p>
+            <span class="z-ftab-pill">04 · Win back quiet leads</span>
+            <p><strong style="color:#fff; font-weight:600;">Chases quiet leads automatically on Day 3 &amp; Day 7.</strong> Uses approved WhatsApp templates and stops the second they reply.</p>
           </div>
           <div class="z-app-shot-wrap">
-            <img src="/assets/app/feature-04-inbox.png" alt="Zentra MY Inbox showing the chat list, Kevin Tan conversation with Needs you off-list discount handover, live reply textbox with Send button, and Auto-reply silenced" width="1024" height="640" class="z-app-shot" loading="lazy">
+            <img src="/assets/app/feature-03-followups.png" alt="Zentra MY Auto follow-up sequence showing Day 3 First Nudge, Day 7 Final Nudge, and Day 10 Close as Lost" width="826" height="490" class="z-app-shot" loading="lazy">
           </div>
           <div class="z-app-caption">
             <span class="z-app-caption-label">SHOWN HERE</span>
-            <span>Off-list discounts trigger a &ldquo;Needs you&rdquo; handover, and Auto-reply pauses automatically whenever your team steps in.</span>
+            <span>Quiet leads receive a polite Day 3 nudge and Day 7 check-in automatically after 9am &mdash; any reply resets the timer immediately.</span>
           </div>
         </div>
 
-        <!-- PANEL 5: Price-List Brain, EN/BM/中文 & Voice -->
+        <!-- PANEL 5: 3-Speed AI Control -->
         <div class="z-app-window" role="tabpanel" id="fpanel-5" aria-labelledby="ftab-5" hidden data-feat-panel="5">
           <div class="z-app-mobile-summary">
-            <span class="z-ftab-pill">05 · No repeating yourself</span>
-            <p><strong style="color:#fff; font-weight:600;">Answer new questions once, never 50 times.</strong> New questions land in &ldquo;Didn&rsquo;t Know&rdquo; for one quick answer &mdash; replies in EN, BM, or 中文 and reads voice notes into text.</p>
+            <span class="z-ftab-pill">05 · You stay in control</span>
+            <p><strong style="color:#fff; font-weight:600;">Never hand over control on Day 1.</strong> Start on Approve First, then move to Auto + Review or Full Auto whenever you&rsquo;re ready.</p>
           </div>
           <div class="z-app-shot-wrap">
-            <img src="/assets/app/feature-05-brain.png" alt="Zentra MY Zen AI Brain screen showing Customers asked Zen didn't know questions in English and BM, document upload, and saved objection rules" width="819" height="570" class="z-app-shot" loading="lazy">
+            <img src="/assets/app/feature-01-approvals.png" alt="Zentra MY Zen AI 3-speed mode switch showing Approve first, Auto plus review, and Full auto with Approval Queue" width="826" height="355" class="z-app-shot" loading="lazy">
           </div>
           <div class="z-app-caption">
             <span class="z-app-caption-label">SHOWN HERE</span>
-            <span>Unanswered EN/BM/中文 questions appear under &ldquo;Customers asked, Zen didn&rsquo;t know&rdquo; &mdash; add the answer once or upload your price list PDF/Excel.</span>
+            <span>Switch between Approve First, Auto + Review, and Full Auto in one click &mdash; every draft stays in your Approval Queue until you trust it.</span>
           </div>
         </div>
 
-        <!-- PANEL 6: Team Inbox, Monday Report & Ad Tracking -->
+        <!-- PANEL 6: Monday 9 AM Report & Ad Tracking -->
         <div class="z-app-window" role="tabpanel" id="fpanel-6" aria-labelledby="ftab-6" hidden data-feat-panel="6">
           <div class="z-app-mobile-summary">
-            <span class="z-ftab-pill">06 · Know what brings sales</span>
-            <p><strong style="color:#fff; font-weight:600;">Your whole team on one number, plus clear weekly proof.</strong> Auto Hot/Warm/Cold sorting, Monday Telegram report, and Growth tracks which ad brought each booking.</p>
+            <span class="z-ftab-pill">06 · Clear weekly proof</span>
+            <p><strong style="color:#fff; font-weight:600;">Know your exact reply speed and bookings every Monday.</strong> Delivered to Telegram automatically, plus ad tracking on Growth.</p>
           </div>
           <div class="z-app-shot-wrap">
-            <img src="/assets/app/feature-06-report.png" alt="Zentra MY Dashboard showing the weekly Monday report with appointments booked and time saved alongside the Conversion funnel and By Source ad tracking table" width="819" height="570" class="z-app-shot" loading="lazy">
+            <img src="/assets/app/feature-06-report.png" alt="Zentra MY Weekly report showing 46 sec median first reply, replies sent, Send to Telegram, and Conversion and revenue tracking" width="826" height="534" class="z-app-shot" loading="lazy">
           </div>
           <div class="z-app-caption">
             <span class="z-app-caption-label">SHOWN HERE</span>
-            <span>Weekly Monday report (Dashboard + Telegram) next to your Conversion funnel and By-Source ad tracking (Growth).</span>
+            <span>Monday 9 AM weekly report (median first reply speed, bookings, time saved) sent straight to Telegram, plus Conversion &amp; Revenue on Growth.</span>
           </div>
         </div>
       </div>
