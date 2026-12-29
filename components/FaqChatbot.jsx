@@ -28,7 +28,11 @@ export default function FaqChatbot() {
 
   useEffect(() => {
     if (messages.length > 1) {
-      endRef.current?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      const reduced =
+        typeof window !== 'undefined' &&
+        window.matchMedia &&
+        window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      endRef.current?.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'nearest' });
     }
   }, [messages, loading]);
 
@@ -51,6 +55,7 @@ export default function FaqChatbot() {
           role: 'bot',
           text:
             data?.answer ||
+            data?.error ||
             'Sorry, I could not load an answer right now. Please try again in a moment.',
         },
       ]);
@@ -123,7 +128,7 @@ export default function FaqChatbot() {
           placeholder="Ask a question not listed above..."
           value={input}
           onChange={(e) => setInput(e.target.value)}
-          maxLength={400}
+          maxLength={300}
           aria-label="Your question"
         />
         <button type="submit" className="z-faq-chat-send" disabled={loading || !input.trim()}>

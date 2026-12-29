@@ -111,7 +111,7 @@ const markup = `
         <div class="z-relay-meta">Team off-duty &middot; easy to miss by morning</div>
       </div>
 
-      <div class="z-wa-phone" role="region" aria-label="Example WhatsApp conversation">
+      <div class="z-wa-phone" aria-label="Example WhatsApp conversation">
         <div class="z-wa-header">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
           <div class="z-wa-avatar" aria-hidden="true">AS</div>
@@ -409,9 +409,6 @@ const markup = `
       </p>
     </div>
 
-    <!-- WATI-style interactive tabbed feature showcase.
-         To swap any panel with a real scrubbed PNG later, place images in public/assets/app/
-         and replace the inner .z-app-screen markup inside the matching [data-feat-panel]. -->
     <div class="reveal z-showcase" data-feat-showcase>
       <div class="z-showcase-tabs" role="tablist" aria-label="Zentra MY main features">
         <button type="button" class="z-ftab is-active" role="tab" id="ftab-1" aria-selected="true" aria-controls="fpanel-1" data-feat-tab="1">
@@ -576,9 +573,9 @@ const markup = `
       No setup fee and no auto-renewal. After Month 1, continue only if you want.
     </p>
 
-    <div class="reveal z-plan-rows" role="list" aria-label="Zentra MY pricing plans">
+    <div class="reveal z-plan-rows" aria-label="Zentra MY pricing plans">
       <!-- Row 1: Month 1 Start -->
-      <article class="z-plan-row z-plan-row-hero" role="listitem">
+      <article class="z-plan-row z-plan-row-hero">
         <div class="z-plan-who">
           <span class="z-plan-tag z-plan-tag-light">Step 1 · First Month</span>
           <h3 class="z-plan-name">14-Day Follow-Up + Month 1</h3>

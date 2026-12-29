@@ -569,7 +569,7 @@ main > .z-section:nth-of-type(even) {
     border-color: rgba(193, 191, 227, 0.48);
   }
   .z-btn-white:hover { background: #eef1ff; }
-  .z-nav-cta:hover { background: var(--accent-hover); }
+  .z-nav-cta:hover { background: #e2e8f0; color: #050b18; }
   .z-nav-links a:hover { color: #fff; }
   .z-link-inline:hover { color: #fff; text-decoration-color: #fff; }
   .z-card:hover { border-color: rgba(164, 180, 255, 0.36); }
@@ -3070,7 +3070,7 @@ input:focus-visible,
 .z-card,
 .z-diag-banner,
 .z-founders-box,
-.z-showcase-stage,
+.z-app-window,
 .z-cmp-wrap,
 .z-faq,
 .z-faq-chat {
@@ -3206,15 +3206,26 @@ main > .z-section:nth-of-type(even) {
 .z-card,
 .z-diag-banner,
 .z-founders-box,
-.z-showcase-stage,
+.z-app-window,
 .z-cmp-wrap,
 .z-faq,
 .z-faq-chat,
-.z-stack-card,
+.z-stack-card:not(.z-stack-card-final),
 .z-relay-stage {
   background: linear-gradient(180deg, #101522 0%, #0a0e18 100%);
   border-color: rgba(226, 232, 240, 0.18);
   box-shadow: 0 22px 52px -28px rgba(0, 0, 0, 0.9), inset 0 1px 0 rgba(248, 250, 252, 0.2);
+}
+
+.z-stack-head {
+  top: calc(82px + env(safe-area-inset-top, 0px));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .z-card:hover,
+  .z-faq:hover {
+    transform: none;
+  }
 }
 
 .z-ftab.is-active {
