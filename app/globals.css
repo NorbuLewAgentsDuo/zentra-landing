@@ -3129,14 +3129,15 @@ input:focus-visible,
   box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.24), 0 0 18px rgba(59, 130, 246, 0.55);
 }
 
-/* Pricing Month 1 spotlight card with subtle futuristic horizon glow */
+/* Pricing Month 1 spotlight card with balanced royal-sapphire gradient */
+.z-plan-row-hero,
 .z-m1-banner,
 .z-price-m1 {
-  background: linear-gradient(135deg, #0d214f 0%, #1d4ed8 60%, #1e40af 100%);
-  border: 1px solid rgba(147, 197, 253, 0.45);
+  background: linear-gradient(135deg, #0d1d47 0%, #173680 54%, #1e46a8 100%) !important;
+  border: 1px solid rgba(147, 197, 253, 0.44) !important;
   box-shadow:
-    0 28px 72px -28px rgba(37, 99, 235, 0.85),
-    inset 0 1px 0 rgba(255, 255, 255, 0.35);
+    0 24px 64px -26px rgba(23, 54, 128, 0.9),
+    inset 0 1px 0 rgba(191, 219, 254, 0.38) !important;
 }
 
 /* Alternating subtle atmospheric section depth */
@@ -3158,4 +3159,66 @@ main > .z-section:nth-of-type(even) {
     border-color: rgba(147, 197, 253, 0.34);
     background: rgba(14, 26, 54, 0.86);
   }
+}
+
+/* =====================================================================
+   TITANIUM LUXURY — PERMANENT THEME (Locked by Rex, 2026-12-29)
+   Quiet executive gunmetal-navy + brushed platinum + crisp cobalt signals
+   ===================================================================== */
+:root {
+  --bg: #070a12;
+  --surface: #0c101b;
+  --surface-2: #141a2b;
+  --border: rgba(203, 213, 225, 0.14);
+  --border-strong: rgba(226, 232, 240, 0.3);
+  --accent: #3b82f6;
+  --accent-hover: #60a5fa;
+  --accent-soft: #cbd5e1;
+}
+
+.z-hero-aurora {
+  background:
+    radial-gradient(ellipse 75% 44% at 50% -14%, rgba(203, 213, 225, 0.2), rgba(59, 130, 246, 0.1) 45%, transparent 72%);
+}
+
+.z-h1,
+.z-h2 {
+  background: linear-gradient(180deg, #f8fafc 40%, #94a3b8 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.z-btn-primary {
+  background: linear-gradient(180deg, #f8fafc 0%, #cbd5e1 100%);
+  color: #070a12;
+  border-color: #ffffff;
+  box-shadow: 0 14px 32px -12px rgba(226, 232, 240, 0.45);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .z-btn-primary:hover {
+    background: linear-gradient(180deg, #ffffff 0%, #e2e8f0 100%);
+    box-shadow: 0 18px 36px -12px rgba(248, 250, 252, 0.55);
+  }
+}
+
+.z-card,
+.z-diag-banner,
+.z-founders-box,
+.z-showcase-stage,
+.z-cmp-wrap,
+.z-faq,
+.z-faq-chat,
+.z-stack-card,
+.z-relay-stage {
+  background: linear-gradient(180deg, #101522 0%, #0a0e18 100%);
+  border-color: rgba(226, 232, 240, 0.18);
+  box-shadow: 0 22px 52px -28px rgba(0, 0, 0, 0.9), inset 0 1px 0 rgba(248, 250, 252, 0.2);
+}
+
+.z-ftab.is-active {
+  background: linear-gradient(135deg, #151c2e 0%, #0d1220 100%);
+  border-color: rgba(226, 232, 240, 0.42);
+  box-shadow: 0 18px 40px -24px rgba(0, 0, 0, 0.85), inset 0 1px 0 rgba(248, 250, 252, 0.28);
 }
