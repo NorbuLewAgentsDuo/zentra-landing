@@ -1,19 +1,32 @@
-# Zentra landing — working instructions
+# Zentra MY website — working instructions
 
-Updated 2026-09-15 after the user-approved rebuild. This supersedes the former design-export-only workflow.
+Updated 2026-12-27 for website v3 (`zentramy.com`).
 
 ## Active architecture
 
-Next.js 15 App Router, React 19, JavaScript and plain CSS. The active server page supplies schema and renders `components/LandingPage.jsx`. Shared workflow, testimonial and FAQ data live in `lib/siteContent.js`. Styles and self-hosted Sora/DM Mono fonts are in `app/globals.css`. The generated-export page is archived in `legacy/generated-export/`; the remaining old components are inactive and must not be reintroduced as proof.
+- **Stack:** Next.js 15 App Router, React 19, JavaScript, plain CSS (`app/globals.css`). No Tailwind, no extra runtime dependencies unless explicitly approved.
+- **Hosting:** Railway (auto-deploys from `main` to `https://zentramy.com`).
+- **Active homepage files:**
+  - `app/page.js` — injects conversion URLs (`lib/config.js`) and the optional Client Feedback section (`lib/testimonials.js`) into `components/landingMarkup.js`, alongside `StructuredData`, `DesignInteractions`, and `SiteChrome`.
+  - `components/landingMarkup.js` — hand-edited homepage HTML. **Do NOT run `scripts/build-markup.mjs`**; it overwrites `landingMarkup.js` from an outdated design export.
+  - `app/globals.css` — dark `#050406` + electric blue `#0021F3` theme, Archivo/Sora/DM Mono typography, WCAG AA contrast tokens, reduced-motion support.
+  - `app/privacy/page.js` & `app/terms/page.js` — live legal pages for `ZENTRA MY ENTERPRISE` (`SSM 202603323035 (MA0355511-P)`).
+  - `app/layout.js`, `components/StructuredData.jsx`, `app/sitemap.js`, `app/robots.js` — canonical `https://zentramy.com`, 1200×630 share image (`public/assets/og-share.png`), FAQ JSON-LD, sitemap.
+- **Inactive files:** `components/LandingPage.jsx`, `lib/siteContent.js`, and everything in `legacy/` are not used by the live homepage. Never reintroduce fake quotes from `legacy/react-app/components/Testimonials.jsx`.
+- **Lead magnet rewrite:** `/leads` and `/leads/:path*` rewrite in `next.config.mjs` to the separate Leak Finder deployment (`LEAK_FINDER_ORIGIN`). Keep `/leads`, `/audit`, short links (`/li /th /x /ig /bio /web`), and all `utm_` tags working.
 
-## Product and content
+## Offer and copy rules
 
-The user broadened the page on 2026-09-16 to businesses with inbound enquiries that lead to appointments or consultations; retain Klang Valley as the service area. Sell the enquiry-to-consultation service, using a clearly fictional workflow demo and a free pilot whose scope is agreed individually. Human exceptions and client participation remain visible. No guaranteed sales, fixed pilot limits, arbitrary prices, scarcity, fake live metrics or unverified testimonials. Akira and ezekutee videos are previous client experiences, not proof of this pilot’s outcomes. Countdown banners require an explicit genuine deadline and label; no rolling or invented scarcity.
+- **Audience:** Malaysian businesses that get customer enquiries on WhatsApp (not limited to software companies).
+- **Core offer:** Follow up everyone who messaged you on WhatsApp and went quiet, and book the ones still interested. 14 days + rest of month 1, done for you, human approves every message before it goes out. **RM997 one time.**
+- **Month 2 (optional, no auto-billing):** Starter **RM800/month** or Growth **RM1,500/month**, plus Meta's WhatsApp message fees at cost (~RM0.35 per marketing message).
+- **Plain business English:** Use "customers", "enquiries", and "bookings". Avoid jargon ("sprint", "scorecard", "batch", "funnel", "reactivation", "demo") and never write "free" or "guaranteed". Do not claim we pull old >180-day chat history automatically.
+- **Truth rules:** Only list live features. Label example chats `"Example conversation"`. No invented stats, logos, ratings, or countdown timers.
+- **Client feedback (`lib/testimonials.js`):** Kept behind `showTestimonials = false` until Norbu confirms permission, project context, and captions for the videos in `public/testimonials/`.
 
-## Forms and environment
+## Security and release
 
-`/api/lead` delegates to `lib/lead-handler.mjs`. Explicit server `N8N_WEBHOOK_URL` is required; optional `DASHBOARD_LEADS_URL` and `DASHBOARD_LEADS_KEY` mirror confirmed submissions. No hardcoded live destinations. Validate consent and required fields; stamp source/time server-side. Required delivery failure is an error, not a success. Test with mocked integrations, never real lead workflows. See README for configuration. Clarity requires an explicit production ID; leave it unset locally.
-
-## Checks and release
-
-Run `npm run build`, `node --test tests/lead-handler.test.mjs`, and mobile/desktop browser checks. Verify native video playback, keyboard tabs, form errors/success and no horizontal overflow. Keep navy/blue/pearl contrast readable and support reduced motion. Release/push to an auto-deploy branch requires user authorization; local preview alone does not authorise release.
+- **Public repository:** Never commit API keys, `.env*` files, client data, or phone lists.
+- **Forms & API:** `/api/lead` delegates to `lib/lead-handler.mjs` (tested via `node --test tests/lead-handler.test.mjs`). No hardcoded live webhooks.
+- **Checks before release:** Stop `next dev` before running `npm run build`. Run `npm run build`, `node --test tests/lead-handler.test.mjs`, and verify desktop (`1440px`) + phone (`390px`) with zero console errors and zero horizontal overflow.
+- **Branching:** Work on feature branches. Never merge to `main` or deploy live without Rex's explicit approval after Norbu has reviewed the preview.

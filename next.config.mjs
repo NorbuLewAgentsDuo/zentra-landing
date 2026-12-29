@@ -7,6 +7,19 @@ const LEAK_FINDER_ORIGIN = (
 const nextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
+  async headers() {
+    return [
+      {
+        source: '/(.*)',
+        headers: [
+          { key: 'X-Content-Type-Options', value: 'nosniff' },
+          { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
+          { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
+          { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=()' },
+        ],
+      },
+    ];
+  },
   async redirects() {
     return [
       {
@@ -36,7 +49,7 @@ const nextConfig = {
       },
       {
         source: '/web',
-        destination: '/leads?niche=software&utm_source=website&utm_medium=referral&utm_campaign=leakfinder',
+        destination: '/leads?utm_source=website&utm_medium=referral&utm_campaign=leakfinder',
         permanent: false,
       },
     ];

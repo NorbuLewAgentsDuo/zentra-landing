@@ -1,59 +1,41 @@
 # CLAUDE.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+Guidance for AI coding agents working in `NorbuLewAgentsDuo/zentra-landing` (updated 2026-12-27).
 
 ## Project Overview
 
-Zentra MY is a Next.js (App Router) landing page for Zentra — an AI lead conversion system targeting Malaysian B2C service businesses. Deployed on Vercel. Lead submissions are posted to an n8n webhook.
+Zentra MY (`https://zentramy.com`) is a Next.js 15 App Router website for **ZENTRA MY ENTERPRISE** (`SSM 202603323035`), hosted on **Railway** (auto-deploys `main`). It sells Zentra's done-for-you 14-day WhatsApp follow-up (`RM997` one time, optional month 2 at `RM800/month` or `RM1,500/month`, plus Meta fees at cost) to Malaysian businesses that receive enquiries on WhatsApp.
 
 ## Tech Stack
 
-- Next.js 15 (App Router, JS)
-- React 19
-- `next/font` for Sora + DM Mono (no external Google Fonts link)
-- Plain CSS in [app/globals.css](app/globals.css) — no Tailwind, no CSS-in-JS
-- Vercel for hosting
+- Next.js 15 (App Router, JS) + React 19
+- Plain CSS in `app/globals.css` (self-hosted Sora + DM Mono in `public/assets/design/`, Archivo via Google Fonts)
+- Railway for production hosting (`zentramy.com`)
+- `/leads` and `/leads/:path*` rewritten via `next.config.mjs` to `LEAK_FINDER_ORIGIN` (separate Vercel Leak Finder project)
 
-## Development Commands
+## Commands
 
 ```bash
-npm run dev      # next dev on :3000
-npm run build    # production build
-npm run start    # serve production build locally
-npm run lint     # next lint
+npm run dev                             # local dev server
+npm run build                           # production build (stop next dev first!)
+npm run start                           # serve production build locally
+npm run lint                            # next lint
+node --test tests/lead-handler.test.mjs # lead API unit tests
 ```
 
-## Architecture
+## Architecture & Editing Rules
 
-### Directory Layout
+- **`components/landingMarkup.js`** — hand-edited homepage HTML string. **Do NOT run `scripts/build-markup.mjs`** (it overwrites this file from an outdated design export).
+- **`app/page.js`** — injects conversion URLs (`lib/config.js`) and optional client feedback (`lib/testimonials.js`) into `landingMarkup.js`, and renders `StructuredData`, `DesignInteractions`, and `SiteChrome`.
+- **`components/DesignInteractions.jsx` & `components/SiteChrome.jsx`** — client interactivity (scroll reveals, mobile menu with `aria-expanded`, FAQ accordion, scroll progress bar, smart mobile sticky CTA).
+- **`lib/testimonials.js`** — single `showTestimonials = false` flag controlling the `"People we've worked with"` video/quote section and its nav/footer links. Keep `false` until Norbu confirms client permission, project labels, and captions. Never use fake quotes from `legacy/react-app/components/Testimonials.jsx`.
+- **`app/privacy/page.js` & `app/terms/page.js`** — Malaysia PDPA 2010 Privacy Notice (including Microsoft Clarity, Meta Pixel, Cal.com) and commercial Terms of Service.
+- **`app/layout.js`, `components/StructuredData.jsx`, `app/sitemap.js`, `app/robots.js`** — SEO metadata, `1200×630` share image (`public/assets/og-share.png`), JSON-LD, and sitemap for `/`, `/privacy`, `/terms`.
+- **`next.config.mjs`** — keeps `/leads` rewrite and short links (`/li /th /x /ig /bio /web`) working with all `utm_` tags intact.
+- **`components/LandingPage.jsx`, `lib/siteContent.js`, `legacy/`** — inactive historical files; do not serve them on the live homepage.
 
-The current homepage is a faithful port of Norbu's design export (`Zentra MY.html`). The static markup is rendered verbatim; only the interactivity is React.
+## Guardrails
 
-- [app/layout.js](app/layout.js) — root layout + metadata. Fonts (Sora + DM Mono) are self-hosted via `@font-face` in globals.css — **no `next/font`**.
-- [app/page.js](app/page.js) — renders the design markup via `dangerouslySetInnerHTML` and mounts `DesignInteractions`.
-- [app/globals.css](app/globals.css) — the design's CSS verbatim (self-hosted `@font-face`, brand tokens, keyframes, responsive rules). Generated from the export; edit the design or re-run the unpack, don't hand-tune.
-- [components/landingMarkup.js](components/landingMarkup.js) — **generated** static HTML string (the whole page body). Template bindings (`{{ }}`) were resolved to `data-z-*` hooks. Don't hand-edit; regenerate from the design export.
-- [components/DesignInteractions.jsx](components/DesignInteractions.jsx) — the single `'use client'` island. Ports the export's `DCLogic` 1:1: scroll reveal (`.reveal`), count-up stats (`.z-count`), mobile menu (`[data-z-toggle]/[data-z-close]` → `[data-z-menu].open`), exclusive-open FAQ (`[data-z-faq-btn]` → `[data-faq].open`), and the lead-loss calculator (3 `[data-z-input]` sliders → `[data-z-out]` labels).
-- [public/assets/design/](public/assets/design/) — the export's self-hosted fonts (6× woff2) + image, referenced by globals.css and the markup.
-- [lib/submitLead.js](lib/submitLead.js) — n8n webhook submitter. **Currently unused** — the new design has no lead form (CTAs are anchors to `#book` / WhatsApp). Kept for when a form is reintroduced.
-- [legacy/](legacy/) — superseded versions, not shipped. `legacy/react-app/` holds the previous React-component site (Nav/Hero/Stats/… + globals.css); `legacy/index.html` etc. are the pre-migration static HTML.
-
-### Updating the design
-
-The page is a port of a design-tool export, not hand-authored React. To change content/layout, edit the design and re-export, then re-unpack: decode the bundle's manifest+template, resolve the `{{ }}` bindings to `data-z-*` hooks, and regenerate `components/landingMarkup.js` + `app/globals.css` + `public/assets/design/`. If you add interactivity, wire it in `DesignInteractions.jsx` by `data-*` selector (don't put logic in the markup).
-
-### n8n Integration
-
-`lib/submitLead.js` posts to `NEXT_PUBLIC_N8N_WEBHOOK_URL` (fallback hard-coded to the original webhook), sending `{ ...fields, timestamp, source: 'zentra-landing-page', formLocation }`. Override in Vercel via the `NEXT_PUBLIC_N8N_WEBHOOK_URL` env var. Not wired into the current design — reconnect it when a lead form is added back.
-
-## Brand (per [zentra_brand_guidelines.pdf](zentra_brand_guidelines.pdf))
-
-- **Colors** — Deep Navy `#040043`, Electric Blue `#0021F3`, Lavender Pearl `#C1BFE3`, Pure White, Soft Lavender `#F5F4FF`
-- **Approved text pairings** — White-on-Navy, White-on-Blue, Pearl-on-Navy, Navy-on-White (never Blue-on-Navy for text)
-- **Typography** — Sora 700 Display, Sora 600 H2/H3, Sora 400 body (1.7 leading), DM Mono 500 for stats/data
-- **Brand gradient** — `#0021F3 → #C1BFE3` — reserved for logo icon fill, hero `<em>`, waveform, scroll progress, avatars
-- **Voice** — direct, confident, specific numbers not superlatives, Ringgit not dollars
-
-## Deployment
-
-Vercel auto-detects Next.js. Push to the connected git branch, done. No `vercel.json` required.
+- Public repository: never commit secrets, `.env*`, client data, or phone lists.
+- Never claim features that are not live, never use "free" / "guaranteed" / "software companies" / "demo" / "sprint", and keep prices synced across `/`, `/terms`, and `/leads/apply`.
+- Work on feature branches (`feat/*`); never merge to `main` or deploy live without Rex's explicit go-ahead after Norbu previews the site.

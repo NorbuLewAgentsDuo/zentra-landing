@@ -2,14 +2,13 @@
 
 import { useEffect } from 'react';
 
-const MOBILE_BREAKPOINT = 880; // matches the .z-nav media query in globals.css
+const MOBILE_BREAKPOINT = 900; // matches the .z-nav media query in globals.css
 
 /**
- * Client island that wires up the static design markup (see landingMarkup.js):
+ * Client island that wires up the static markup (components/landingMarkup.js):
  *   - scroll reveal (.reveal -> .is-visible)
- *   - mobile menu ([data-z-toggle]/[data-z-close] -> [data-z-menu].open)
- *   - exclusive-open FAQ ([data-z-faq-btn] -> [data-faq].open)
- *   - hero particle wave (canvas #zwave)
+ *   - mobile menu ([data-z-toggle]/[data-z-close] -> [data-z-menu].open + aria-expanded)
+ *   - exclusive-open FAQ ([data-z-faq-btn] -> [data-faq].open + aria-expanded)
  *   - scroll-spy: highlight the nav link for the section in view
  */
 export default function DesignInteractions() {
@@ -19,7 +18,7 @@ export default function DesignInteractions() {
       typeof window.matchMedia === 'function' &&
       window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-    // --- scroll reveal ---
+    // --- scroll reveal (gentle and quick so fast scrollers never catch blank sections) ---
     const revealEls = Array.from(document.querySelectorAll('.reveal'));
     if (reduceMotion || !('IntersectionObserver' in window)) {
       revealEls.forEach((e) => e.classList.add('is-visible'));
@@ -33,7 +32,7 @@ export default function DesignInteractions() {
             }
           });
         },
-        { threshold: 0.1, rootMargin: '0px 0px -8% 0px' }
+        { threshold: 0.04, rootMargin: '0px 0px -4% 0px' }
       );
       revealEls.forEach((e) => io.observe(e));
       cleanups.push(() => io.disconnect());
@@ -41,10 +40,13 @@ export default function DesignInteractions() {
 
     // --- mobile menu ---
     const menu = document.querySelector('[data-z-menu]');
-    const isOpen = () => menu && menu.classList.contains('open');
+    const toggles = Array.from(document.querySelectorAll('[data-z-toggle]'));
+    const isOpen = () => Boolean(menu && menu.classList.contains('open'));
     const setMenu = (open) => {
       if (!menu) return;
       menu.classList.toggle('open', open);
+      menu.setAttribute('aria-hidden', open ? 'false' : 'true');
+      toggles.forEach((b) => b.setAttribute('aria-expanded', open ? 'true' : 'false'));
       document.body.style.overflow = open ? 'hidden' : '';
     };
     const onToggle = (e) => {
@@ -52,7 +54,7 @@ export default function DesignInteractions() {
       setMenu(!isOpen());
     };
     const onClose = () => setMenu(false);
-    document.querySelectorAll('[data-z-toggle]').forEach((b) => {
+    toggles.forEach((b) => {
       b.addEventListener('click', onToggle);
       cleanups.push(() => b.removeEventListener('click', onToggle));
     });
@@ -61,11 +63,15 @@ export default function DesignInteractions() {
       cleanups.push(() => b.removeEventListener('click', onClose));
     });
     const onKeydown = (e) => {
-      if (e.key === 'Escape' && isOpen()) setMenu(false);
+      if (e.key === 'Escape' && isOpen()) {
+        setMenu(false);
+        if (toggles[0]) toggles[0].focus();
+      }
     };
     const onDocClick = (e) => {
-      if (isOpen() && menu && !menu.contains(e.target) && !e.target.closest('[data-z-toggle]'))
+      if (isOpen() && menu && !menu.contains(e.target) && !e.target.closest('[data-z-toggle]')) {
         setMenu(false);
+      }
     };
     const onResize = () => {
       if (window.innerWidth > MOBILE_BREAKPOINT && isOpen()) setMenu(false);
@@ -80,69 +86,112 @@ export default function DesignInteractions() {
       document.body.style.overflow = '';
     });
 
-    // --- FAQ accordion (exclusive open) ---
+    // --- FAQ accordion (exclusive open + aria-expanded sync) ---
     const onFaq = (e) => {
-      const item = e.currentTarget.closest('[data-faq]');
+      const btn = e.currentTarget;
+      const item = btn.closest('[data-faq]');
       if (!item) return;
       const wasOpen = item.classList.contains('open');
-      document.querySelectorAll('[data-faq].open').forEach((el) => el.classList.remove('open'));
-      if (!wasOpen) item.classList.add('open');
+      document.querySelectorAll('[data-faq].open').forEach((el) => {
+        el.classList.remove('open');
+        const b = el.querySelector('[data-z-faq-btn]');
+        if (b) b.setAttribute('aria-expanded', 'false');
+      });
+      if (!wasOpen) {
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
+      }
     };
     document.querySelectorAll('[data-z-faq-btn]').forEach((b) => {
       b.addEventListener('click', onFaq);
       cleanups.push(() => b.removeEventListener('click', onFaq));
     });
 
-    // --- hero particle wave (canvas #zwave) ---
-    const canvas = document.getElementById('zwave');
-    if (canvas && canvas.getContext && !reduceMotion) {
-      const ctx = canvas.getContext('2d');
-      const DPR = Math.min(2, window.devicePixelRatio || 1);
-      const resize = () => {
-        canvas.width = canvas.clientWidth * DPR;
-        canvas.height = canvas.clientHeight * DPR;
+    // --- Feature showcase tabs (click + keyboard Arrow/Home/End navigation) ---
+    document.querySelectorAll('[data-feat-showcase]').forEach((root) => {
+      const tabs = Array.from(root.querySelectorAll('[data-feat-tab]'));
+      const panels = Array.from(root.querySelectorAll('[data-feat-panel]'));
+      if (!tabs.length || !panels.length) return;
+
+      const activate = (id, moveFocus = false) => {
+        tabs.forEach((tab) => {
+          const on = tab.getAttribute('data-feat-tab') === id;
+          tab.classList.toggle('is-active', on);
+          tab.setAttribute('aria-selected', on ? 'true' : 'false');
+          tab.setAttribute('tabindex', on ? '0' : '-1');
+          if (on && moveFocus) tab.focus();
+        });
+        panels.forEach((panel) => {
+          const on = panel.getAttribute('data-feat-panel') === id;
+          panel.classList.toggle('is-active', on);
+          if (on) panel.removeAttribute('hidden');
+          else panel.setAttribute('hidden', '');
+        });
       };
-      resize();
-      window.addEventListener('resize', resize);
-      const cols = 76;
-      const rows = 30;
-      let t = 0;
-      let raf;
-      const loop = () => {
-        const W = canvas.width;
-        const H = canvas.height;
-        ctx.clearRect(0, 0, W, H);
-        for (let j = 0; j < rows; j++) {
-          for (let i = 0; i < cols; i++) {
-            const u = i / (cols - 1);
-            const v = j / (rows - 1);
-            const wave =
-              Math.sin(u * 9 + t) * Math.cos(v * 5 - t * 0.6) +
-              Math.sin(u * 4 - v * 6 + t * 0.4) * 0.5;
-            const depth = v;
-            const x = (u - 0.5) * W * (0.78 + depth * 0.46) + W * 0.5;
-            const baseY = H * 0.16 + v * H * 0.72;
-            const y = baseY - wave * 20 * DPR * (0.4 + depth);
-            const r = Math.max(0.4, (0.5 + depth * 1.7) * DPR);
-            let a = 0.1 + depth * 0.5 + wave * 0.14;
-            a = Math.max(0, Math.min(0.85, a));
-            const g = Math.round(150 + wave * 42);
-            ctx.beginPath();
-            ctx.fillStyle =
-              'rgba(' + g + ',' + (g + 6) + ',' + Math.min(255, g + 34) + ',' + a + ')';
-            ctx.arc(x, y, r, 0, 6.283);
-            ctx.fill();
+
+      tabs.forEach((tab, idx) => {
+        const onClick = () => activate(tab.getAttribute('data-feat-tab'));
+        const onKey = (e) => {
+          let next = null;
+          if (e.key === 'ArrowDown' || e.key === 'ArrowRight') next = (idx + 1) % tabs.length;
+          else if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') next = (idx - 1 + tabs.length) % tabs.length;
+          else if (e.key === 'Home') next = 0;
+          else if (e.key === 'End') next = tabs.length - 1;
+          if (next !== null) {
+            e.preventDefault();
+            activate(tabs[next].getAttribute('data-feat-tab'), true);
           }
-        }
-        t += 0.015;
-        raf = requestAnimationFrame(loop);
-      };
-      loop();
-      cleanups.push(() => {
-        if (raf) cancelAnimationFrame(raf);
-        window.removeEventListener('resize', resize);
+        };
+        tab.addEventListener('click', onClick);
+        tab.addEventListener('keydown', onKey);
+        cleanups.push(() => {
+          tab.removeEventListener('click', onClick);
+          tab.removeEventListener('keydown', onKey);
+        });
       });
-    }
+    });
+
+    // --- Client feedback reel controls + single-video playback guard ---
+    document.querySelectorAll('[data-reel-wrap]').forEach((wrap) => {
+      const track = wrap.querySelector('[data-reel-track]');
+      const prev = wrap.querySelector('[data-reel-prev]');
+      const next = wrap.querySelector('[data-reel-next]');
+      if (!track) return;
+
+      const step = () => Math.max(280, Math.round(track.clientWidth * 0.78));
+      const behavior = reduceMotion ? 'auto' : 'smooth';
+      const syncButtons = () => {
+        if (prev) prev.disabled = track.scrollLeft <= 4;
+        if (next) next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 4;
+      };
+      const onPrev = () => track.scrollBy({ left: -step(), behavior });
+      const onNext = () => track.scrollBy({ left: step(), behavior });
+
+      if (prev) {
+        prev.addEventListener('click', onPrev);
+        cleanups.push(() => prev.removeEventListener('click', onPrev));
+      }
+      if (next) {
+        next.addEventListener('click', onNext);
+        cleanups.push(() => next.removeEventListener('click', onNext));
+      }
+      track.addEventListener('scroll', syncButtons, { passive: true });
+      window.addEventListener('resize', syncButtons);
+      syncButtons();
+      cleanups.push(() => track.removeEventListener('scroll', syncButtons));
+      cleanups.push(() => window.removeEventListener('resize', syncButtons));
+    });
+
+    const fbVideos = Array.from(document.querySelectorAll('[data-fb-video]'));
+    fbVideos.forEach((vid) => {
+      const onPlay = () => {
+        fbVideos.forEach((other) => {
+          if (other !== vid && !other.paused) other.pause();
+        });
+      };
+      vid.addEventListener('play', onPlay);
+      cleanups.push(() => vid.removeEventListener('play', onPlay));
+    });
 
     // --- scroll-spy: highlight active section in the nav ---
     const navLinks = Array.from(document.querySelectorAll('.z-nav-links a[href^="#"]'));
@@ -165,7 +214,7 @@ export default function DesignInteractions() {
             .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
           if (visible) setActive(visible.target.id);
         },
-        { rootMargin: '-45% 0px -50% 0px', threshold: 0 }
+        { rootMargin: '-38% 0px -52% 0px', threshold: 0 }
       );
       sections.forEach((s) => spy.observe(s));
       cleanups.push(() => spy.disconnect());
