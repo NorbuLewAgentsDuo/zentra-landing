@@ -1,6 +1,6 @@
 # Zentra MY
 
-> Done-for-you WhatsApp follow-up service for Malaysian businesses that get customer enquiries on WhatsApp. Operated by ZENTRA MY ENTERPRISE (SSM 202603323035 / MA0355511-P, registered in Malaysia). We follow up customers who messaged a business on WhatsApp and went quiet, draft replies in the business's tone (English, Bahasa Malaysia, or 中文) with human approval on every message, and book interested customers into the client's calendar. Starts at RM997 one time for 14 days plus the rest of month 1, with no auto-renewal.
+> Done-for-you WhatsApp AI follow-up service and workspace for Malaysian SMEs. Operated by ZENTRA MY ENTERPRISE (SSM 202603323035 / MA0355511-P, registered in Malaysia). Keep your existing WhatsApp Business phone via QR Coexistence. Starts in Approval Mode while training on your price list and tone (English, Bahasa Malaysia, or 中文), auto-transcribes voice notes, switches to 24/7 Autopilot when you trust it, and pauses 24 hours automatically whenever your team replies. Starts at RM997 one time for Month 1, with no setup fee and no auto-renewal.
 
 ## Company Overview
 
@@ -18,7 +18,9 @@
 
 - **14-Day WhatsApp Follow-Up + Rest of Month 1 — RM997 (one time):** Paid once before setup starts. Includes contact list cleanup (WhatsApp contacts, Excel, or CSV), three polite follow-up messages written in the client's tone and approved before sending, steady pacing a few contacts at a time with immediate STOP opt-out, reply drafting with human approval before anything is sent, booking links and ready-to-buy team alerts, a Day 7 20-minute review call, a one-page Day 14 results report (messaged, replied, booked, opt-outs, and drop-off reasons), and continued follow-up on new WhatsApp enquiries for the rest of month 1. No auto-renewal.
 - **Starter Plan (Optional from Month 2) — RM800/month:** WhatsApp follow-up on new enquiries (up to 15/day), replies written in the client's tone and approved by a person before sending, Hot/Warm/Cold customer tags, calendar bookings and ready-to-buy team alerts, and a weekly Monday report (Dashboard and Telegram). Cancel anytime before the next billing date.
-- **Growth Plan (Optional from Month 2) — RM1,500/month:** Everything in Starter, plus up to 50 follow-ups/day, Instagram, Facebook, and TikTok enquiries, Facebook and Instagram ad tracking, sales and booking results dashboard, and a monthly 45-minute review call.
+- **Growth Plan (Optional from Month 2) — RM1,500/month:** Everything in Starter, plus up to 50 follow-ups/day, Instagram comments & DMs, Facebook and TikTok enquiries, Facebook and Instagram ad tracking, sales and booking results dashboard, and a monthly 45-minute review call.
+- **Custom Plan:** For businesses needing 4+ WhatsApp numbers, multi-company setups, custom daily limits, weekly ad advice, and custom reports.
+- **Extra WhatsApp number (same company only):** RM139 one-time setup per number (max 3 numbers on Starter & Growth; 4+ numbers = Custom plan; a different company requires its own plan).
 - **Meta WhatsApp message fees:** Passed on at exact cost with zero markup (~RM0.35 per marketing message in Malaysia); estimate shown before sending.
 - **Booking expectations:** Zentra MY does not promise a fixed number of bookings or sales. Clients judge based on the Day 14 report and decide whether to continue or stop.
 

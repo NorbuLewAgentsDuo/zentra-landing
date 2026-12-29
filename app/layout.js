@@ -5,9 +5,9 @@ import { siteUrl } from '@/lib/config';
 const rawClarityId = (process.env.NEXT_PUBLIC_CLARITY_ID || 'xfoiggn8mm').trim();
 const clarityId = /^[a-z0-9]+$/i.test(rawClarityId) ? rawClarityId : '';
 
-const defaultTitle = 'WhatsApp Follow-Up Service Malaysia · Zentra MY (RM997)';
+const defaultTitle = 'WhatsApp AI Follow-Up & Auto-Reply Malaysia · Zentra MY (RM997)';
 const description =
-  'Done-for-you WhatsApp follow-up for Malaysian businesses. We message quiet WhatsApp enquiries, draft replies with your approval, and book customers. RM997.';
+  'Done-for-you WhatsApp AI follow-up for Malaysian SMEs. Keep your WhatsApp Business app, auto-transcribe EN/BM/中文 voice notes, start in Approval Mode then 24/7 Autopilot. RM997 Month 1.';
 
 export const metadata = {
   metadataBase: new URL(siteUrl),
@@ -23,9 +23,12 @@ export const metadata = {
   category: 'Business Services',
   keywords: [
     'WhatsApp follow-up service Malaysia',
+    'WhatsApp AI auto reply Malaysia',
+    'WhatsApp automation Malaysia SME',
+    'WhatsApp Business CRM Malaysia',
     'WhatsApp enquiry follow-up Malaysia',
-    'follow up quiet WhatsApp customers',
-    'WhatsApp Business booking service Malaysia',
+    'WhatsApp Coexistence Malaysia',
+    'WhatsApp voice note AI Malaysia',
     'done-for-you WhatsApp follow-up',
     'Zentra MY',
   ],
@@ -73,7 +76,7 @@ export const metadata = {
 };
 
 export const viewport = {
-  themeColor: '#050406',
+  themeColor: '#070a12',
   width: 'device-width',
   initialScale: 1,
   viewportFit: 'cover',

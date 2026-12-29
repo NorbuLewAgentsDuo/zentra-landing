@@ -43,7 +43,7 @@ const HOW_IT_WORKS_STEPS = [
     text: 'Review the messages we wrote in your tone. Nothing sends until you say yes.',
   },
   {
-    name: 'Days 2 to 9: Steady follow-ups and bookings',
+    name: 'Days 2 to 6: First follow-ups and bookings',
     text: 'Messages go out a few at a time. Replies are drafted, approved by a person, and interested customers get booked.',
   },
   {
@@ -51,7 +51,7 @@ const HOW_IT_WORKS_STEPS = [
     text: 'We review real replies together and fine-tune the rest of the messages.',
   },
   {
-    name: 'Days 10 to 13: Final follow-ups',
+    name: 'Days 8 to 13: Final follow-ups and bookings',
     text: 'Remaining contacts receive polite follow-ups, with STOP respected immediately.',
   },
   {
@@ -112,8 +112,9 @@ export default function StructuredData() {
         knowsLanguage: ['en', 'ms', 'zh'],
         knowsAbout: [
           'Malaysian WhatsApp Business follow-up',
-          'Human-approved customer messaging',
-          'WhatsApp enquiry follow-up',
+          'WhatsApp AI auto-reply with Approval Mode and 24/7 Autopilot',
+          'WhatsApp Business QR Coexistence',
+          'EN, BM, and Chinese WhatsApp voice-note transcription',
           'Appointment booking via WhatsApp',
           'Malaysia PDPA 2010 compliant customer follow-up',
         ],
@@ -149,6 +150,30 @@ export default function StructuredData() {
         isPartOf: { '@id': websiteId },
         about: { '@id': serviceId },
         mainEntity: { '@id': serviceId },
+      },
+      {
+        '@type': 'SoftwareApplication',
+        '@id': `${siteUrl}/#app`,
+        name: 'Zentra MY WhatsApp AI Workspace',
+        applicationCategory: 'BusinessApplication',
+        operatingSystem: 'Web, iOS, Android',
+        offers: {
+          '@type': 'Offer',
+          price: '997',
+          priceCurrency: 'MYR',
+          url: `${siteUrl}/#pricing`,
+        },
+        featureList: [
+          'QR Coexistence (keep your existing WhatsApp Business phone and app)',
+          'Approval Mode first, then 24/7 AI Autopilot',
+          'Automatic 24-hour AI pause when a human team member replies',
+          'Automatic English, Bahasa Malaysia, and Chinese voice-note transcription',
+          'Self-learning AI Brain trained on your real price list',
+          'Live RM pipeline dashboard and Needs You Today priority list',
+          'Automated Day 3 and Day 7 follow-up sequences with instant STOP opt-out',
+          'Monday 9 AM Telegram weekly report and Meta ad tracking (Growth)',
+        ],
+        publisher: { '@id': orgId },
       },
       {
         '@type': 'Service',
