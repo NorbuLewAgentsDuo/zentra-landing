@@ -44,53 +44,105 @@ const markup = `
 <main>
 <!-- ===================== HERO ===================== -->
 <section id="top" class="z-hero">
-  <div class="z-wrap z-hero-grid">
-    <div>
-      <div class="z-hero-badge">
-        <span class="z-hero-dot" aria-hidden="true"></span>
-        <span>For Malaysian businesses that get enquiries on WhatsApp</span>
-      </div>
+  <div class="z-hero-aurora" aria-hidden="true"></div>
+  <div class="z-hero-grid-mask" aria-hidden="true"></div>
+  <svg class="z-hero-arc" viewBox="0 0 1200 760" fill="none" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="zArcGrad" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#3B82F6" stop-opacity="0" />
+        <stop offset="50%" stop-color="#93C5FD" stop-opacity="0.58" />
+        <stop offset="100%" stop-color="#3B82F6" stop-opacity="0" />
+      </linearGradient>
+      <radialGradient id="zArcFill" cx="50%" cy="0%" r="72%">
+        <stop offset="0%" stop-color="#2563EB" stop-opacity="0.22" />
+        <stop offset="100%" stop-color="#050B18" stop-opacity="0" />
+      </radialGradient>
+    </defs>
+    <path d="M -120 440 Q 600 225 1320 440 L 1320 760 L -120 760 Z" fill="url(#zArcFill)" />
+    <path d="M -120 440 Q 600 225 1320 440" stroke="url(#zArcGrad)" stroke-width="1.5" />
+    <path d="M -80 476 Q 600 272 1280 476" stroke="url(#zArcGrad)" stroke-width="0.75" opacity="0.4" />
+  </svg>
+  <div class="z-hero-grain" aria-hidden="true"></div>
 
-      <h1 class="z-h1">Stop losing WhatsApp customers who went quiet.</h1>
-
-      <p class="z-hero-copy">
-        We follow up everyone who messaged you on WhatsApp and went quiet, and book the ones still interested. 14 days, done for you, you approve every message. <span class="z-hero-price">RM997.</span>
-      </p>
-
-      <div class="z-hero-actions" data-z-hero-cta="">
-        <a href="__LEAK_FINDER_URL__" class="z-btn-primary">
-          Find your leak (2 minutes)
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
-        </a>
-        <a href="#pricing" class="z-btn-secondary">See pricing</a>
-      </div>
-
-      <p class="z-hero-note">6 quick questions · see where customers drop off · takes 2 minutes, no charge.</p>
+  <div class="z-hero-center">
+    <div class="z-hero-badge">
+      <span class="z-hero-dot" aria-hidden="true"></span>
+      <span>For Malaysian businesses that get enquiries on WhatsApp</span>
     </div>
 
-    <!-- Example conversation -->
-    <div class="z-phone-wrap">
-      <div class="z-phone" role="region" aria-label="Example conversation">
-        <div class="z-phone-head">
-          <div class="z-phone-avatar" aria-hidden="true">AS</div>
-          <div style="flex:1; min-width:0;">
-            <div class="z-phone-title">Aircon servicing enquiry</div>
-            <div class="z-mono z-phone-sub">Example conversation</div>
-          </div>
-          <svg width="19" height="19" viewBox="0 0 24 24" fill="#25D366" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.3L2 22l4.8-1.4A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8.9-.1.2-.3.2-.5.1-1.3-.6-2.1-1.1-3-2.6-.2-.4.2-.4.6-1.2.1-.1 0-.3 0-.4 0-.1-.5-1.3-.7-1.7-.2-.5-.4-.4-.5-.4h-.5c-.1 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2.9 2.4c.1.2 1.6 2.5 4 3.4 1.4.6 2 .7 2.6.6.4-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1z"/></svg>
-        </div>
+    <h1 class="z-h1">Stop losing WhatsApp customers who <span class="z-cobalt-underline">went quiet.</span></h1>
 
-        <div class="z-phone-body">
-          <div class="z-phone-pill">3 WEEKS AGO · 21:14</div>
-          <div class="z-msg-in">Hi, how much to service 3 aircon units in Subang?</div>
-          <div class="z-phone-pill">FOLLOW-UP 1 · APPROVED BY YOU</div>
-          <div class="z-msg-out">Hi — checking back on your aircon servicing enquiry with us. Still looking to get it done this week? (Reply STOP anytime.)</div>
-          <div class="z-msg-in">Hi! Sorry got busy. Yes, 3 units in Subang — do you have Saturday morning?</div>
-          <div class="z-phone-status">
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
-            <span>Booked Saturday morning · team alerted</span>
+    <p class="z-hero-copy">
+      We follow up everyone who messaged you on WhatsApp and went quiet, and book the ones still interested. 14 days, done for you, you approve every message. <span class="z-hero-price">RM997.</span>
+    </p>
+
+    <div class="z-hero-actions" data-z-hero-cta="">
+      <a href="__LEAK_FINDER_URL__" class="z-btn-primary">
+        Find your leak (2 minutes)
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+      </a>
+      <a href="#pricing" class="z-btn-secondary">See pricing</a>
+    </div>
+
+    <p class="z-hero-note">6 quick questions · see where customers drop off · takes 2 minutes, no charge.</p>
+  </div>
+
+  <!-- Original 3-node Live Relay Stage centerpiece -->
+  <div class="z-relay-stage" role="region" aria-label="Example conversation flow">
+    <div class="z-relay-head">
+      <span>How one quiet WhatsApp enquiry turns into a booking</span>
+      <div class="z-relay-steps" aria-hidden="true">
+        <span class="z-relay-pill">1. Enquiry</span>
+        <span>&rarr;</span>
+        <span class="z-relay-pill z-relay-pill-blue">2. Follow-Up</span>
+        <span>&rarr;</span>
+        <span class="z-relay-pill z-relay-pill-green">3. Booked</span>
+      </div>
+    </div>
+
+    <div class="z-relay-grid">
+      <div class="z-relay-node">
+        <div class="z-relay-node-top">
+          <span>01 &middot; Incoming</span>
+          <span class="z-relay-tag-amber">21:14</span>
+        </div>
+        <div class="z-relay-node-title">Aircon enquiry arrives</div>
+        <div class="z-relay-quote">&ldquo;Hi, how much to service 3 aircon units in Subang?&rdquo;</div>
+        <div class="z-relay-meta">Team off-duty &middot; easy to miss by morning</div>
+      </div>
+
+      <div class="z-phone-wrap" style="margin:0; max-width:none; width:100%;">
+        <div class="z-phone" role="region" aria-label="Example conversation" style="max-width:none; width:100%;">
+          <div class="z-phone-head">
+            <div class="z-phone-avatar" aria-hidden="true">AS</div>
+            <div style="flex:1; min-width:0;">
+              <div class="z-phone-title">Aircon servicing enquiry</div>
+              <div class="z-mono z-phone-sub">Example conversation</div>
+            </div>
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="#25D366" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.3L2 22l4.8-1.4A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8.9-.1.2-.3.2-.5.1-1.3-.6-2.1-1.1-3-2.6-.2-.4.2-.4.6-1.2.1-.1 0-.3 0-.4 0-.1-.5-1.3-.7-1.7-.2-.5-.4-.4-.5-.4h-.5c-.1 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2.9 2.4c.1.2 1.6 2.5 4 3.4 1.4.6 2 .7 2.6.6.4-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1z"/></svg>
+          </div>
+
+          <div class="z-phone-body">
+            <div class="z-phone-pill">3 WEEKS AGO &middot; 21:14</div>
+            <div class="z-msg-in">Hi, how much to service 3 aircon units in Subang?</div>
+            <div class="z-phone-pill">FOLLOW-UP 1 &middot; APPROVED BY YOU</div>
+            <div class="z-msg-out">Hi &mdash; checking back on your aircon servicing enquiry with us. Still looking to get it done this week? (Reply STOP anytime.)</div>
+            <div class="z-msg-in">Hi! Sorry got busy. Yes, 3 units in Subang &mdash; do you have Saturday morning?</div>
           </div>
         </div>
+      </div>
+
+      <div class="z-relay-node z-relay-node-out">
+        <div class="z-relay-node-top">
+          <span style="color:#6ee7b7;">03 &middot; Outcome</span>
+          <span class="z-relay-tag-green">Booked</span>
+        </div>
+        <div class="z-relay-node-title">Saturday morning</div>
+        <ul class="z-relay-checks">
+          <li>&#10003; Customer replied &amp; confirmed</li>
+          <li>&#10003; Team alerted right away</li>
+          <li>&#10003; Logged in Monday report</li>
+        </ul>
       </div>
     </div>
   </div>
