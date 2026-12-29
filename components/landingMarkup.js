@@ -495,82 +495,120 @@ const markup = `
       <span class="z-eyebrow-dot" aria-hidden="true"></span>
       <span>Pricing</span>
     </div>
-    <h2 class="reveal z-h2" style="margin-bottom:28px; max-width:28ch;">One price to start. Then you choose.</h2>
+    <h2 class="reveal z-h2" style="margin-bottom:10px; max-width:26ch;">Simple pricing. Start with one month.</h2>
+    <p class="reveal z-lead" style="margin-bottom:36px; max-width:56ch;">
+      No setup fee and no auto-renewal. After Month 1, continue only if you want.
+    </p>
 
-    <!-- Main flagship card -->
-    <div class="reveal z-sprint-card">
-      <div>
-        <h3 class="z-mono" style="margin:0 0 10px; font-size:12px; font-weight:500; letter-spacing:0.14em; text-transform:uppercase; color:rgba(255,255,255,0.82);">14-Day WhatsApp Follow-Up + Rest of Month 1</h3>
-        <div style="display:flex; align-items:baseline; flex-wrap:wrap; gap:12px; margin-bottom:14px;">
-          <span class="z-price-big">RM997</span>
-          <span style="font-size:16px; font-weight:500; color:rgba(255,255,255,0.88);">one time</span>
+    <div class="reveal z-plan-rows" role="list" aria-label="Zentra MY pricing plans">
+      <!-- Row 1: Month 1 Start -->
+      <article class="z-plan-row z-plan-row-hero" role="listitem">
+        <div class="z-plan-who">
+          <span class="z-plan-tag z-plan-tag-light">Step 1 · First Month</span>
+          <h3 class="z-plan-name">14-Day Follow-Up + Month 1</h3>
+          <p class="z-plan-desc">For businesses ready to win back quiet WhatsApp enquiries and test Zentra MY.</p>
         </div>
-        <p style="margin:0; font-size:15.5px; line-height:1.65; color:rgba(255,255,255,0.92); max-width:54ch;">
-          We set up your system, follow up quiet WhatsApp chats for 14 days, and keep following up new enquiries for the rest of month 1. Paid once before we start.
-        </p>
-        <div class="z-sprint-facts">
-          <span>No setup fee</span>
-          <span>·</span>
-          <span>Rest of Month 1 included</span>
-          <span>·</span>
-          <span>Approval first, then Autopilot</span>
-        </div>
-      </div>
 
-      <div style="display:flex; flex-direction:column; gap:12px;">
-        <a href="__LEAK_FINDER_URL__" class="z-btn-white" style="width:100%;">
-          Check if it fits (2 minutes)
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
-        </a>
-        <a href="__APPLY_URL__" style="display:inline-flex; align-items:center; justify-content:center; gap:6px; padding:12px 14px; border-radius:10px; background:rgba(5,4,14,0.34); border:1px solid rgba(255,255,255,0.28); color:#fff; font-size:13.5px; font-weight:600; text-decoration:none; text-align:center;">
-          Already spoke with Norbu? Apply to start &rarr;
-        </a>
-      </div>
-    </div>
-
-    <div class="reveal z-pricing-divider">From month 2, pick a monthly plan or stop</div>
-
-    <div class="reveal z-pricing-tiers">
-      <!-- Starter -->
-      <div class="z-tier-card">
-        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:12px; flex-wrap:wrap;">
-          <h3 style="margin:0; font-size:20px; font-weight:700; color:#fff;">Starter</h3>
-          <div>
-            <span class="z-tier-price">RM800</span><span style="font-size:14px; color:var(--text-muted);">/month</span>
-          </div>
-        </div>
-        <p style="margin:8px 0 0; font-size:14px; color:var(--text-muted); line-height:1.55;">Keep every new WhatsApp enquiry followed up and booked.</p>
-        <ul class="z-check-list">
-          <li><svg class="z-check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>WhatsApp follow-up on every new enquiry (up to 15 a day)</span></li>
-          <li><svg class="z-check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Replies in your tone (Approval Mode first, then 24/7 Autopilot)</span></li>
-          <li><svg class="z-check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Each customer tagged Hot, Warm, or Cold</span></li>
-          <li><svg class="z-check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Bookings in your calendar &amp; instant alerts when someone is ready to buy</span></li>
-          <li><svg class="z-check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Weekly Monday report (Dashboard &amp; Telegram)</span></li>
+        <ul class="z-plan-feats">
+          <li><strong>1 WhatsApp number</strong> included</li>
+          <li>Full setup, list cleanup &amp; 3 approved messages</li>
+          <li>14-day follow-up + rest of Month 1 included</li>
+          <li>Approval Mode first, then 24/7 Autopilot + Day 14 report</li>
         </ul>
+
+        <div class="z-plan-action">
+          <div class="z-plan-price-wrap">
+            <span class="z-plan-price">RM997</span>
+            <span class="z-plan-unit">one time</span>
+          </div>
+          <a href="__LEAK_FINDER_URL__" class="z-btn-white z-plan-btn">
+            Check if it fits (2 min)
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+          </a>
+          <a href="__APPLY_URL__" class="z-plan-sublink">Already spoke with Norbu? Apply &rarr;</a>
+        </div>
+      </article>
+
+      <!-- Divider -->
+      <div class="z-plan-break" aria-hidden="true">
+        <span>After Month 1, continue only if you want (no lock-in)</span>
       </div>
 
-      <!-- Growth -->
-      <div class="z-tier-card z-tier-growth">
-        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:12px; flex-wrap:wrap;">
-          <h3 style="margin:0; font-size:20px; font-weight:700; color:#fff;">Growth</h3>
-          <div>
-            <span class="z-tier-price">RM1,500</span><span style="font-size:14px; color:var(--text-muted);">/month</span>
-          </div>
+      <!-- Row 2: Starter -->
+      <article class="z-plan-row" role="listitem">
+        <div class="z-plan-who">
+          <span class="z-plan-tag">Optional · Month 2+</span>
+          <h3 class="z-plan-name">Starter</h3>
+          <p class="z-plan-desc">Best for 1 business getting steady WhatsApp enquiries.</p>
         </div>
-        <p style="margin:8px 0 0; font-size:14px; color:var(--text-muted); line-height:1.55;">For businesses running ads across WhatsApp, Instagram, Facebook, and TikTok.</p>
-        <ul class="z-check-list">
-          <li><svg class="z-check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><strong style="color:#fff; font-weight:600;">Everything in Starter</strong></span></li>
-          <li><svg class="z-check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Up to 50 follow-ups a day (vs 15 a day on Starter)</span></li>
-          <li><svg class="z-check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Instagram, Facebook, and TikTok enquiries</span></li>
-          <li><svg class="z-check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>See which Facebook or Instagram ad brought each customer</span></li>
-          <li><svg class="z-check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Sales &amp; booking results dashboard</span></li>
-          <li><svg class="z-check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Monthly 45-minute review call with our team</span></li>
+
+        <ul class="z-plan-feats">
+          <li><strong>1 WhatsApp number</strong> included (add up to 3 total)</li>
+          <li>Up to <strong>15 follow-ups / day</strong></li>
+          <li>AI replies (Approval first &rarr; Autopilot) &amp; Hot/Warm/Cold tags</li>
+          <li>Calendar bookings, team alerts &amp; Monday report</li>
         </ul>
-      </div>
+
+        <div class="z-plan-action">
+          <div class="z-plan-price-wrap">
+            <span class="z-plan-price">RM800</span>
+            <span class="z-plan-unit">/month</span>
+          </div>
+          <span class="z-plan-note">Cancel anytime</span>
+        </div>
+      </article>
+
+      <!-- Row 3: Growth -->
+      <article class="z-plan-row z-plan-row-growth" role="listitem">
+        <div class="z-plan-who">
+          <span class="z-plan-tag z-plan-tag-blue">Optional · Month 2+</span>
+          <h3 class="z-plan-name">Growth</h3>
+          <p class="z-plan-desc">Best for businesses running ads across channels.</p>
+        </div>
+
+        <ul class="z-plan-feats">
+          <li><strong>Everything in Starter</strong> + <strong>1 WhatsApp number</strong> (up to 3 total)</li>
+          <li>Up to <strong>50 follow-ups / day</strong></li>
+          <li><strong>Instagram, Facebook &amp; TikTok</strong> enquiries</li>
+          <li><strong>Ad tracking</strong>, sales dashboard &amp; monthly 45-min review call</li>
+        </ul>
+
+        <div class="z-plan-action">
+          <div class="z-plan-price-wrap">
+            <span class="z-plan-price">RM1,500</span>
+            <span class="z-plan-unit">/month</span>
+          </div>
+          <span class="z-plan-note">Cancel anytime</span>
+        </div>
+      </article>
+
+      <!-- Row 4: Custom -->
+      <article class="z-plan-row" role="listitem">
+        <div class="z-plan-who">
+          <span class="z-plan-tag">Custom</span>
+          <h3 class="z-plan-name">Custom</h3>
+          <p class="z-plan-desc">Best for larger teams, branches, or multiple companies.</p>
+        </div>
+
+        <ul class="z-plan-feats">
+          <li><strong>4+ WhatsApp numbers</strong> or multiple companies</li>
+          <li>Higher daily follow-up limits tailored to your volume</li>
+          <li>Custom workflow setup &amp; team onboarding</li>
+          <li>Dedicated support with Rex &amp; Norbu</li>
+        </ul>
+
+        <div class="z-plan-action">
+          <div class="z-plan-price-wrap">
+            <span class="z-plan-price z-plan-price-custom">Custom</span>
+          </div>
+          <a href="__APPLY_URL__" class="z-btn-secondary z-plan-btn">Talk to us &rarr;</a>
+        </div>
+      </article>
     </div>
 
     <div class="reveal z-meta-note">
-      Meta charges about <strong style="color:#fff;">RM0.35 per WhatsApp marketing message</strong>. You pay Meta&rsquo;s exact cost (we show the estimate first). Nothing bills automatically after month 1.
+      <div><strong style="color:#fff;">Extra WhatsApp number (same company only):</strong> <strong style="color:#fff;">RM139 one-time setup</strong> per number (max 3 numbers on Starter &amp; Growth; 4+ numbers = Custom plan; a different company requires its own plan).</div>
+      <div style="margin-top:6px;">Meta charges about <strong style="color:#fff;">RM0.35 per WhatsApp marketing message</strong>. You pay Meta&rsquo;s exact cost (estimate shown before sending). Nothing bills automatically after Month 1.</div>
     </div>
   </div>
 </section>
