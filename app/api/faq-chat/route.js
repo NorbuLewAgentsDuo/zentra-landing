@@ -74,28 +74,32 @@ export async function POST(req) {
     return NextResponse.json({ error: 'Please type a question.' }, { status: 400 });
   }
 
-  const apiKey = process.env.GEMINI_API_KEY;
+  const apiKey = process.env.DEEPSEEK_API_KEY;
   if (apiKey) {
     try {
-      const res = await fetch(
-        `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${encodeURIComponent(apiKey)}`,
-        {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            systemInstruction: { parts: [{ text: SYSTEM_PROMPT }] },
-            contents: [{ role: 'user', parts: [{ text: question }] }],
-            generationConfig: { maxOutputTokens: 220, temperature: 0.25 }
-          }),
-          signal: AbortSignal.timeout(8000)
-        }
-      );
+      const res = await fetch('https://api.deepseek.com/chat/completions', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Authorization: `Bearer ${apiKey}`,
+        },
+        body: JSON.stringify({
+          model: process.env.DEEPSEEK_MODEL || 'deepseek-chat',
+          messages: [
+            { role: 'system', content: SYSTEM_PROMPT },
+            { role: 'user', content: question },
+          ],
+          max_tokens: 220,
+          temperature: 0.25,
+        }),
+        signal: AbortSignal.timeout(8000),
+      });
 
       if (res.ok) {
         const data = await res.json();
-        const text = data?.candidates?.[0]?.content?.parts?.[0]?.text?.trim();
+        const text = data?.choices?.[0]?.message?.content?.trim();
         if (text) {
-          return NextResponse.json({ answer: text, mode: 'ai' });
+          return NextResponse.json({ answer: text, mode: 'deepseek' });
         }
       }
     } catch {
