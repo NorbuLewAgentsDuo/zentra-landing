@@ -962,6 +962,11 @@ __CLIENT_FEEDBACK_SECTION__
       <span class="z-mono" style="font-size:12px; color:var(--text-meta);">You approve every message before it goes out.</span>
     </div>
   </div>
+
+  <div class="z-footer-wordmark" aria-hidden="true">
+    <div class="z-footer-wordmark-grid"></div>
+    <span class="z-footer-wordmark-text">ZENTRA MY</span>
+  </div>
 </footer>
 
 </div>
