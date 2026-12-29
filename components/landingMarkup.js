@@ -657,14 +657,6 @@ const markup = `
               <td><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
             </tr>
 
-            <tr class="z-cmp-cat"><td colspan="4">Support</td></tr>
-            <tr>
-              <th scope="row">WhatsApp support response time</th>
-              <td>1 work day</td>
-              <td class="z-cmp-cell-growth"><strong>Same day</strong></td>
-              <td><strong>Dedicated</strong></td>
-            </tr>
-
             <tr class="z-cmp-cta-row">
               <th scope="row" class="z-cmp-foot-note">Cancel anytime &middot; no lock-in</th>
               <td><span class="z-plan-note">Pick after Month 1</span></td>
