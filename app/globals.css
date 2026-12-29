@@ -952,6 +952,165 @@ main > .z-section:nth-of-type(even) {
   color: #d1fae5;
 }
 
+/* --- realistic WhatsApp card inside hero relay stage --- */
+.z-wa-phone {
+  width: 100%;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: #efeae2;
+  box-shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.8);
+  text-align: left;
+}
+
+.z-wa-header {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 13px;
+  background: #075e54;
+  color: #ffffff;
+}
+
+.z-wa-avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  background: #128c7e;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.z-wa-contact {
+  flex: 1;
+  min-width: 0;
+}
+
+.z-wa-name {
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 1.25;
+  color: #ffffff;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.z-wa-online {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.82);
+  line-height: 1.2;
+}
+
+.z-wa-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  opacity: 0.92;
+  flex-shrink: 0;
+}
+
+.z-wa-body {
+  padding: 14px 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  background-color: #efeae2;
+  background-image:
+    radial-gradient(rgba(11, 20, 26, 0.035) 1px, transparent 1px),
+    radial-gradient(rgba(11, 20, 26, 0.025) 1px, transparent 1px);
+  background-size: 22px 22px;
+  background-position: 0 0, 11px 11px;
+}
+
+.z-wa-date {
+  align-self: center;
+  padding: 4px 10px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.88);
+  color: #54656f;
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  box-shadow: 0 1px 0.5px rgba(11, 20, 26, 0.08);
+}
+
+.z-wa-msg {
+  position: relative;
+  max-width: 86%;
+  padding: 8px 10px 7px;
+  border-radius: 9px;
+  font-size: 13px;
+  line-height: 1.45;
+  color: #111b21;
+  box-shadow: 0 1px 0.5px rgba(11, 20, 26, 0.13);
+}
+
+.z-wa-in {
+  align-self: flex-start;
+  background: #ffffff;
+  border-top-left-radius: 2px;
+}
+
+.z-wa-out {
+  align-self: flex-end;
+  background: #d9fdd3;
+  border-top-right-radius: 2px;
+}
+
+.z-wa-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  float: right;
+  margin: 5px 0 -2px 8px;
+  font-size: 10px;
+  color: #667781;
+  font-variant-numeric: tabular-nums;
+}
+
+.z-wa-composer {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 9px;
+  background: #f0f2f5;
+}
+
+.z-wa-input-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: #ffffff;
+  box-shadow: 0 1px 0.5px rgba(11, 20, 26, 0.08);
+}
+
+.z-wa-placeholder {
+  flex: 1;
+  font-size: 13px;
+  color: #8696a0;
+}
+
+.z-wa-mic {
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  background: #00a884;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
 @media (max-width: 960px) {
   .z-relay-grid {
     grid-template-columns: 1fr;

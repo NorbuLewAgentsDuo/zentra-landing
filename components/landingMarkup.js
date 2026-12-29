@@ -111,23 +111,47 @@ const markup = `
         <div class="z-relay-meta">Team off-duty &middot; easy to miss by morning</div>
       </div>
 
-      <div class="z-phone-wrap" style="margin:0; max-width:none; width:100%;">
-        <div class="z-phone" role="region" aria-label="Example conversation" style="max-width:none; width:100%;">
-          <div class="z-phone-head">
-            <div class="z-phone-avatar" aria-hidden="true">AS</div>
-            <div style="flex:1; min-width:0;">
-              <div class="z-phone-title">Aircon servicing enquiry</div>
-              <div class="z-mono z-phone-sub">Example conversation</div>
-            </div>
-            <svg width="19" height="19" viewBox="0 0 24 24" fill="#25D366" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.3L2 22l4.8-1.4A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8.9-.1.2-.3.2-.5.1-1.3-.6-2.1-1.1-3-2.6-.2-.4.2-.4.6-1.2.1-.1 0-.3 0-.4 0-.1-.5-1.3-.7-1.7-.2-.5-.4-.4-.5-.4h-.5c-.1 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2.9 2.4c.1.2 1.6 2.5 4 3.4 1.4.6 2 .7 2.6.6.4-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1z"/></svg>
+      <div class="z-wa-phone" role="region" aria-label="Example WhatsApp conversation">
+        <div class="z-wa-header">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+          <div class="z-wa-avatar" aria-hidden="true">AS</div>
+          <div class="z-wa-contact">
+            <div class="z-wa-name">Aircon servicing enquiry</div>
+            <div class="z-wa-online">online</div>
           </div>
+          <div class="z-wa-actions" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="12" cy="19" r="1.8"/></svg>
+          </div>
+        </div>
 
-          <div class="z-phone-body">
-            <div class="z-phone-pill">3 WEEKS AGO &middot; 21:14</div>
-            <div class="z-msg-in">Hi, how much to service 3 aircon units in Subang?</div>
-            <div class="z-phone-pill">FOLLOW-UP 1 &middot; APPROVED BY YOU</div>
-            <div class="z-msg-out">Hi &mdash; checking back on your aircon servicing enquiry with us. Still looking to get it done this week? (Reply STOP anytime.)</div>
-            <div class="z-msg-in">Hi! Sorry got busy. Yes, 3 units in Subang &mdash; do you have Saturday morning?</div>
+        <div class="z-wa-body">
+          <div class="z-wa-date">3 WEEKS AGO</div>
+          <div class="z-wa-msg z-wa-in">
+            <span>Hi, how much to service 3 aircon units in Subang?</span>
+            <span class="z-wa-meta">21:14</span>
+          </div>
+          <div class="z-wa-date">FOLLOW-UP 1 &middot; APPROVED BY YOU</div>
+          <div class="z-wa-msg z-wa-out">
+            <span>Hi &mdash; checking back on your aircon servicing enquiry with us. Still looking to get it done this week? (Reply STOP anytime.)</span>
+            <span class="z-wa-meta">10:02 <svg width="15" height="11" viewBox="0 0 16 11" fill="none" aria-hidden="true"><path d="M11.071.653a.457.457 0 0 0-.304-.102.493.493 0 0 0-.381.178l-6.19 7.636-2.405-2.272a.463.463 0 0 0-.336-.146.47.47 0 0 0-.343.146l-.311.31a.445.445 0 0 0-.14.337c0 .136.047.25.14.343l2.996 2.996a.724.724 0 0 0 .501.203.697.697 0 0 0 .546-.266l6.646-8.417a.497.497 0 0 0 .108-.299.441.441 0 0 0-.19-.374l-.362-.273zm3.625 0a.457.457 0 0 0-.304-.102.493.493 0 0 0-.381.178l-6.19 7.636-1.2-1.134-.635.787 1.389 1.389a.724.724 0 0 0 .501.203.697.697 0 0 0 .546-.266l6.646-8.417a.497.497 0 0 0 .108-.299.441.441 0 0 0-.19-.374l-.362-.273z" fill="#53BDEB"/></svg></span>
+          </div>
+          <div class="z-wa-msg z-wa-in">
+            <span>Hi! Sorry got busy. Yes, 3 units in Subang &mdash; do you have Saturday morning?</span>
+            <span class="z-wa-meta">10:09</span>
+          </div>
+        </div>
+
+        <div class="z-wa-composer" aria-hidden="true">
+          <div class="z-wa-input-box">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#667781" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+            <span class="z-wa-placeholder">Message</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#667781" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#667781" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+          </div>
+          <div class="z-wa-mic">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/></svg>
           </div>
         </div>
       </div>
