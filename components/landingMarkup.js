@@ -555,44 +555,91 @@ const markup = `
             </tr>
           </thead>
           <tbody>
+            <tr class="z-cmp-cat"><td colspan="4">WhatsApp &amp; AI</td></tr>
             <tr>
-              <th scope="row">WhatsApp numbers included</th>
+              <th scope="row">WhatsApp numbers (same company)</th>
               <td>1 <span class="z-cmp-sub">(up to 3)</span></td>
               <td class="z-cmp-cell-growth">1 <span class="z-cmp-sub">(up to 3)</span></td>
               <td><strong>4+</strong> <span class="z-cmp-sub">/ multi-company</span></td>
             </tr>
             <tr>
-              <th scope="row">Follow-ups per day</th>
-              <td>15 / day</td>
-              <td class="z-cmp-cell-growth"><strong>50 / day</strong></td>
+              <th scope="row">QR Coexistence (keep your existing phone &amp; app)</th>
+              <td><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
+              <td class="z-cmp-cell-growth"><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
+              <td><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
+            </tr>
+            <tr>
+              <th scope="row">AI replies (Approval first &rarr; 24/7 Autopilot)</th>
+              <td><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
+              <td class="z-cmp-cell-growth"><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
+              <td><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Understands WhatsApp voice notes (EN, BM, 中文)</th>
+              <td><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
+              <td class="z-cmp-cell-growth"><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
+              <td><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Approved price list only (never invents discounts)</th>
+              <td><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
+              <td class="z-cmp-cell-growth"><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
+              <td><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Auto-pauses 24h when staff replies on WhatsApp</th>
+              <td><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
+              <td class="z-cmp-cell-growth"><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
+              <td><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
+            </tr>
+
+            <tr class="z-cmp-cat"><td colspan="4">Follow-ups &amp; Bookings</td></tr>
+            <tr>
+              <th scope="row">Daily follow-up limit</th>
+              <td>Up to 15 / day</td>
+              <td class="z-cmp-cell-growth"><strong>Up to 50 / day</strong></td>
               <td>Custom limit</td>
             </tr>
             <tr>
-              <th scope="row">AI replies (Approval first &rarr; Autopilot)</th>
+              <th scope="row">Excel / CSV import &amp; quiet-enquiry campaigns</th>
               <td><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
               <td class="z-cmp-cell-growth"><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
               <td><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
             </tr>
             <tr>
-              <th scope="row">Hot / Warm / Cold tags &amp; team alerts</th>
+              <th scope="row">Hot / Warm / Cold tags &amp; instant team alerts</th>
               <td><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
               <td class="z-cmp-cell-growth"><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
               <td><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
             </tr>
             <tr>
-              <th scope="row">Monday report (Dashboard &amp; Telegram)</th>
+              <th scope="row">Calendar booking requests &amp; Monday report</th>
               <td><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
               <td class="z-cmp-cell-growth"><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
               <td><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
             </tr>
+
+            <tr class="z-cmp-cat"><td colspan="4">Channels, Ads &amp; Reports</td></tr>
             <tr>
-              <th scope="row">Instagram, Facebook &amp; TikTok enquiries</th>
+              <th scope="row">Instagram comments &amp; DMs &rarr; WhatsApp</th>
               <td><span class="z-cmp-no" aria-label="Not included">&mdash;</span></td>
               <td class="z-cmp-cell-growth"><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
               <td><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
             </tr>
             <tr>
-              <th scope="row">Ad tracking &amp; sales dashboard</th>
+              <th scope="row">Facebook &amp; TikTok enquiries</th>
+              <td><span class="z-cmp-no" aria-label="Not included">&mdash;</span></td>
+              <td class="z-cmp-cell-growth"><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
+              <td><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Ad tracking (which ad brought each booking)</th>
+              <td><span class="z-cmp-no" aria-label="Not included">&mdash;</span></td>
+              <td class="z-cmp-cell-growth"><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
+              <td><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Conversion &amp; sales dashboard</th>
               <td><span class="z-cmp-no" aria-label="Not included">&mdash;</span></td>
               <td class="z-cmp-cell-growth"><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
               <td><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
@@ -603,6 +650,21 @@ const markup = `
               <td class="z-cmp-cell-growth"><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
               <td><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
             </tr>
+            <tr>
+              <th scope="row">Weekly ad advice &amp; custom reports</th>
+              <td><span class="z-cmp-no" aria-label="Not included">&mdash;</span></td>
+              <td class="z-cmp-cell-growth"><span class="z-cmp-no" aria-label="Not included">&mdash;</span></td>
+              <td><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
+            </tr>
+
+            <tr class="z-cmp-cat"><td colspan="4">Support</td></tr>
+            <tr>
+              <th scope="row">WhatsApp support response time</th>
+              <td>1 work day</td>
+              <td class="z-cmp-cell-growth"><strong>Same day</strong></td>
+              <td><strong>Dedicated</strong></td>
+            </tr>
+
             <tr class="z-cmp-cta-row">
               <th scope="row" class="z-cmp-foot-note">Cancel anytime &middot; no lock-in</th>
               <td><span class="z-plan-note">Pick after Month 1</span></td>

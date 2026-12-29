@@ -1661,6 +1661,18 @@ a, button, [role="button"] { touch-action: manipulation; }
   color: var(--text-body);
 }
 
+.z-cmp-cat td {
+  padding: 12px clamp(14px, 2vw, 22px) 10px !important;
+  background: rgba(255, 255, 255, 0.03);
+  border-top: 1px solid var(--border-strong);
+  text-align: left !important;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent-soft) !important;
+}
+
 .z-cmp-table tbody td {
   text-align: center;
   color: var(--text-body);
