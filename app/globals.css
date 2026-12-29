@@ -1578,46 +1578,104 @@ main > .z-section:nth-of-type(even) {
   color: rgba(255, 255, 255, 0.9);
 }
 
-/* --- Giant technical footer wordmark --- */
+/* --- Giant futuristic technical footer wordmark --- */
 .z-footer-wordmark {
   position: relative;
   overflow: hidden;
-  padding: clamp(18px, 3vw, 34px) 16px 0;
+  padding: clamp(28px, 4vw, 48px) clamp(16px, 4vw, 40px) 0;
   text-align: center;
-  border-top: 1px solid rgba(148, 163, 184, 0.14);
-  background: linear-gradient(180deg, rgba(10, 19, 40, 0.6) 0%, #050b18 100%);
+  border-top: 1px solid rgba(147, 197, 253, 0.22);
+  background: #040814;
   user-select: none;
   pointer-events: none;
+  perspective: 420px;
+}
+
+.z-footer-wordmark-glow {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 68% 58% at 50% 108%, rgba(37, 99, 235, 0.44), rgba(56, 189, 248, 0.14) 46%, transparent 74%),
+    radial-gradient(ellipse 46% 32% at 50% 0%, rgba(96, 165, 250, 0.14), transparent 72%);
 }
 
 .z-footer-wordmark-grid {
   position: absolute;
-  inset: 0;
+  inset: -12% -10% 0;
   background-image:
-    linear-gradient(to right, rgba(148, 163, 184, 0.08) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(148, 163, 184, 0.08) 1px, transparent 1px);
-  background-size: 40px 40px;
-  -webkit-mask-image: linear-gradient(180deg, #000 0%, transparent 92%);
-  mask-image: linear-gradient(180deg, #000 0%, transparent 92%);
+    linear-gradient(to right, rgba(96, 165, 250, 0.14) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(96, 165, 250, 0.14) 1px, transparent 1px);
+  background-size: 46px 46px;
+  transform: rotateX(58deg);
+  transform-origin: 50% 100%;
+  -webkit-mask-image: radial-gradient(ellipse 75% 85% at 50% 100%, #000 18%, transparent 82%);
+  mask-image: radial-gradient(ellipse 75% 85% at 50% 100%, #000 18%, transparent 82%);
+}
+
+.z-footer-wordmark-meta {
+  position: relative;
+  z-index: 2;
+  max-width: 1180px;
+  margin: 0 auto clamp(14px, 2vw, 24px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-family: 'DM Mono', var(--font-sans);
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(147, 197, 253, 0.62);
+}
+
+@media (max-width: 640px) {
+  .z-footer-wordmark-meta {
+    justify-content: center;
+  }
+  .z-footer-wordmark-meta span:nth-child(2) {
+    display: none;
+  }
 }
 
 .z-footer-wordmark-text {
   position: relative;
-  z-index: 1;
+  z-index: 2;
   display: block;
   font-family: var(--font-display);
   font-weight: 800;
-  font-size: clamp(50px, 13.8vw, 196px);
-  line-height: 0.86;
-  letter-spacing: -0.04em;
+  font-size: clamp(50px, 14vw, 204px);
+  line-height: 0.84;
+  letter-spacing: -0.045em;
   text-transform: uppercase;
   white-space: nowrap;
-  background: linear-gradient(180deg, rgba(226, 232, 240, 0.44) 0%, rgba(147, 197, 253, 0.18) 55%, rgba(5, 11, 24, 0.02) 100%);
+  background: linear-gradient(
+    105deg,
+    rgba(148, 163, 184, 0.24) 0%,
+    rgba(226, 232, 240, 0.68) 38%,
+    rgba(147, 197, 253, 0.95) 50%,
+    rgba(226, 232, 240, 0.52) 62%,
+    rgba(59, 130, 246, 0.16) 100%
+  );
+  background-size: 220% 100%;
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  -webkit-text-stroke: 1px rgba(147, 197, 253, 0.24);
+  -webkit-text-stroke: 1px rgba(147, 197, 253, 0.34);
+  filter: drop-shadow(0 -8px 28px rgba(37, 99, 235, 0.32));
   transform: translateY(10%);
+  animation: zFooterSweep 7s ease-in-out infinite alternate;
+}
+
+@keyframes zFooterSweep {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .z-footer-wordmark-text {
+    animation: none;
+    background-position: 50% 50%;
+  }
 }
 
 .z-stack-card-final .z-stack-text {

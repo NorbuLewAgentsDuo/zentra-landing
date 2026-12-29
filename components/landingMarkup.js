@@ -964,8 +964,14 @@ __CLIENT_FEEDBACK_SECTION__
   </div>
 
   <div class="z-footer-wordmark" aria-hidden="true">
+    <div class="z-footer-wordmark-glow"></div>
     <div class="z-footer-wordmark-grid"></div>
-    <span class="z-footer-wordmark-text">ZENTRA MY</span>
+    <div class="z-footer-wordmark-meta">
+      <span>SYS // ZENTRA MY</span>
+      <span>WHATSAPP RELAY ENGINE</span>
+      <span>KUALA LUMPUR &middot; MY</span>
+    </div>
+    <span class="z-footer-wordmark-text" data-text="ZENTRA MY">ZENTRA MY</span>
   </div>
 </footer>
 
