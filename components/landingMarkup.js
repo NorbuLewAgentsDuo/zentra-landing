@@ -530,80 +530,88 @@ const markup = `
       </article>
 
       <!-- Divider -->
-      <div class="z-plan-break" aria-hidden="true">
+      <div class="z-plan-break">
         <span>After Month 1, continue only if you want (no lock-in)</span>
       </div>
 
-      <!-- Row 2: Starter -->
-      <article class="z-plan-row" role="listitem">
-        <div class="z-plan-who">
-          <span class="z-plan-tag">Optional · Month 2+</span>
-          <h3 class="z-plan-name">Starter</h3>
-          <p class="z-plan-desc">Best for 1 business getting steady WhatsApp enquiries.</p>
-        </div>
-
-        <ul class="z-plan-feats">
-          <li><strong>1 WhatsApp number</strong> included (add up to 3 total)</li>
-          <li>Up to <strong>15 follow-ups / day</strong></li>
-          <li>AI replies (Approval first &rarr; Autopilot) &amp; Hot/Warm/Cold tags</li>
-          <li>Calendar bookings, team alerts &amp; Monday report</li>
-        </ul>
-
-        <div class="z-plan-action">
-          <div class="z-plan-price-wrap">
-            <span class="z-plan-price">RM800</span>
-            <span class="z-plan-unit">/month</span>
-          </div>
-          <span class="z-plan-note">Cancel anytime</span>
-        </div>
-      </article>
-
-      <!-- Row 3: Growth -->
-      <article class="z-plan-row z-plan-row-growth" role="listitem">
-        <div class="z-plan-who">
-          <span class="z-plan-tag z-plan-tag-blue">Optional · Month 2+</span>
-          <h3 class="z-plan-name">Growth</h3>
-          <p class="z-plan-desc">Best for businesses running ads across channels.</p>
-        </div>
-
-        <ul class="z-plan-feats">
-          <li><strong>Everything in Starter</strong> + <strong>1 WhatsApp number</strong> (up to 3 total)</li>
-          <li>Up to <strong>50 follow-ups / day</strong></li>
-          <li><strong>Instagram, Facebook &amp; TikTok</strong> enquiries</li>
-          <li><strong>Ad tracking</strong>, sales dashboard &amp; monthly 45-min review call</li>
-        </ul>
-
-        <div class="z-plan-action">
-          <div class="z-plan-price-wrap">
-            <span class="z-plan-price">RM1,500</span>
-            <span class="z-plan-unit">/month</span>
-          </div>
-          <span class="z-plan-note">Cancel anytime</span>
-        </div>
-      </article>
-
-      <!-- Row 4: Custom -->
-      <article class="z-plan-row" role="listitem">
-        <div class="z-plan-who">
-          <span class="z-plan-tag">Custom</span>
-          <h3 class="z-plan-name">Custom</h3>
-          <p class="z-plan-desc">Best for larger teams, branches, or multiple companies.</p>
-        </div>
-
-        <ul class="z-plan-feats">
-          <li><strong>4+ WhatsApp numbers</strong> or multiple companies</li>
-          <li>Higher daily follow-up limits tailored to your volume</li>
-          <li>Custom workflow setup &amp; team onboarding</li>
-          <li>Dedicated support with Rex &amp; Norbu</li>
-        </ul>
-
-        <div class="z-plan-action">
-          <div class="z-plan-price-wrap">
-            <span class="z-plan-price z-plan-price-custom">Custom</span>
-          </div>
-          <a href="__APPLY_URL__" class="z-btn-secondary z-plan-btn">Talk to us &rarr;</a>
-        </div>
-      </article>
+      <!-- Scannable comparison table (Starter vs Growth vs Custom) -->
+      <div class="z-cmp-wrap" role="region" aria-label="Compare Month 2 plans">
+        <table class="z-cmp-table">
+          <thead>
+            <tr>
+              <th scope="col" class="z-cmp-feat-col">Compare plans</th>
+              <th scope="col" class="z-cmp-col">
+                <div class="z-cmp-name">Starter</div>
+                <div class="z-cmp-price">RM800<span>/mo</span></div>
+              </th>
+              <th scope="col" class="z-cmp-col z-cmp-col-growth">
+                <div class="z-cmp-name">Growth</div>
+                <div class="z-cmp-price">RM1,500<span>/mo</span></div>
+              </th>
+              <th scope="col" class="z-cmp-col">
+                <div class="z-cmp-name">Custom</div>
+                <div class="z-cmp-price z-cmp-price-txt">Let&rsquo;s talk</div>
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">WhatsApp numbers included</th>
+              <td>1 <span class="z-cmp-sub">(up to 3)</span></td>
+              <td class="z-cmp-cell-growth">1 <span class="z-cmp-sub">(up to 3)</span></td>
+              <td><strong>4+</strong> <span class="z-cmp-sub">/ multi-company</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Follow-ups per day</th>
+              <td>15 / day</td>
+              <td class="z-cmp-cell-growth"><strong>50 / day</strong></td>
+              <td>Custom limit</td>
+            </tr>
+            <tr>
+              <th scope="row">AI replies (Approval first &rarr; Autopilot)</th>
+              <td><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
+              <td class="z-cmp-cell-growth"><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
+              <td><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Hot / Warm / Cold tags &amp; team alerts</th>
+              <td><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
+              <td class="z-cmp-cell-growth"><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
+              <td><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Monday report (Dashboard &amp; Telegram)</th>
+              <td><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
+              <td class="z-cmp-cell-growth"><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
+              <td><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Instagram, Facebook &amp; TikTok enquiries</th>
+              <td><span class="z-cmp-no" aria-label="Not included">&mdash;</span></td>
+              <td class="z-cmp-cell-growth"><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
+              <td><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Ad tracking &amp; sales dashboard</th>
+              <td><span class="z-cmp-no" aria-label="Not included">&mdash;</span></td>
+              <td class="z-cmp-cell-growth"><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
+              <td><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Monthly 45-minute review call</th>
+              <td><span class="z-cmp-no" aria-label="Not included">&mdash;</span></td>
+              <td class="z-cmp-cell-growth"><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
+              <td><span class="z-cmp-yes" aria-label="Included">&#10003;</span></td>
+            </tr>
+            <tr class="z-cmp-cta-row">
+              <th scope="row" class="z-cmp-foot-note">Cancel anytime &middot; no lock-in</th>
+              <td><span class="z-plan-note">Pick after Month 1</span></td>
+              <td class="z-cmp-cell-growth"><span class="z-plan-note">Pick after Month 1</span></td>
+              <td><a href="__APPLY_URL__" class="z-btn-secondary z-cmp-btn">Talk to us &rarr;</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
     </div>
 
     <div class="reveal z-meta-note">

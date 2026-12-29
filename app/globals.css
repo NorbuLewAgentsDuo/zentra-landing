@@ -1577,6 +1577,142 @@ a, button, [role="button"] { touch-action: manipulation; }
   color: var(--text-muted);
 }
 
+/* --- scannable Month 2+ comparison table --- */
+.z-cmp-wrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.z-cmp-table {
+  width: 100%;
+  min-width: 640px;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 14px;
+}
+
+.z-cmp-table th,
+.z-cmp-table td {
+  padding: 15px clamp(14px, 2vw, 22px);
+  border-top: 1px solid var(--border);
+  vertical-align: middle;
+}
+
+.z-cmp-table thead th {
+  padding: 22px clamp(14px, 2vw, 22px) 18px;
+  vertical-align: bottom;
+}
+
+.z-cmp-feat-col {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  width: 38%;
+}
+
+.z-cmp-col {
+  text-align: center;
+  width: 20.6%;
+}
+
+.z-cmp-col-growth,
+.z-cmp-cell-growth {
+  background: rgba(0, 33, 243, 0.11);
+}
+
+.z-cmp-col-growth {
+  box-shadow: inset 0 2px 0 #3b5bff;
+}
+
+.z-cmp-name {
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 4px;
+}
+
+.z-cmp-price {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 700;
+  color: #fff;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+}
+
+.z-cmp-price span {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--text-muted);
+  margin-left: 2px;
+}
+
+.z-cmp-price-txt {
+  font-size: 18px;
+}
+
+.z-cmp-table tbody th[scope="row"] {
+  font-weight: 500;
+  color: var(--text-body);
+}
+
+.z-cmp-table tbody td {
+  text-align: center;
+  color: var(--text-body);
+  font-variant-numeric: tabular-nums;
+}
+
+.z-cmp-table tbody td strong {
+  color: #fff;
+  font-weight: 600;
+}
+
+.z-cmp-sub {
+  color: var(--text-muted);
+  font-size: 12.5px;
+}
+
+.z-cmp-yes {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  background: rgba(0, 33, 243, 0.24);
+  color: #c7d2fe;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.z-cmp-no {
+  color: rgba(169, 167, 207, 0.45);
+  font-size: 15px;
+}
+
+.z-cmp-cta-row th,
+.z-cmp-cta-row td {
+  padding-top: 18px;
+  padding-bottom: 20px;
+}
+
+.z-cmp-foot-note {
+  font-size: 12.5px;
+  color: var(--text-muted);
+  font-weight: 400 !important;
+}
+
+.z-cmp-btn {
+  padding: 9px 15px;
+  font-size: 13.5px;
+  white-space: nowrap;
+}
+
 @media (max-width: 900px) {
   .z-plan-row {
     grid-template-columns: 1fr;
