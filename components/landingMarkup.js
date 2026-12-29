@@ -861,6 +861,8 @@ __CLIENT_FEEDBACK_SECTION__
         <div id="faq-a-7" class="z-faq-a" role="region" aria-labelledby="faq-q-7"><div class="z-faq-a-inner"><p>You keep 100% ownership of your customer list. It stays inside your private workspace and is never shared with other clients. Email us anytime and we permanently delete it within 30 days. Read our <a href="/privacy" class="z-link-inline">privacy notice</a>.</p></div></div>
       </div>
     </div>
+
+    <div id="z-faq-chat-root" class="reveal"></div>
   </div>
 </section>
 

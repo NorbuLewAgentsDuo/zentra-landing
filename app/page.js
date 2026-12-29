@@ -1,5 +1,6 @@
 import markup from '@/components/landingMarkup';
 import DesignInteractions from '@/components/DesignInteractions';
+import FaqChatbot from '@/components/FaqChatbot';
 import SiteChrome from '@/components/SiteChrome';
 import StructuredData from '@/components/StructuredData';
 import { leakFinderUrl, applyUrl } from '@/lib/config';
@@ -33,6 +34,7 @@ export default function Page() {
       <StructuredData />
       <div dangerouslySetInnerHTML={{ __html: html }} />
       <DesignInteractions />
+      <FaqChatbot />
       <SiteChrome />
     </>
   );
