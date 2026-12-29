@@ -2985,3 +2985,177 @@ input:focus-visible,
     transform: none !important;
   }
 }
+
+/* =====================================================================
+   FUTURISTIC / MODERN / PREMIUM VISUAL POLISH (same layout, elevated craft)
+   Unified with Aurora Horizon hero + 3D perspective ZENTRA MY footer
+   ===================================================================== */
+
+:root {
+  --bg: #040814;
+  --surface: #081022;
+  --surface-2: #0e1933;
+  --border: rgba(148, 163, 184, 0.16);
+  --border-strong: rgba(147, 197, 253, 0.28);
+  --accent: #2563eb;
+  --accent-hover: #3b82f6;
+  --accent-soft: #93c5fd;
+}
+
+/* Subtle metallic silver-to-white display headings */
+.z-h1,
+.z-h2 {
+  background: linear-gradient(180deg, #ffffff 34%, #cbd5e1 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.z-h1 .z-cobalt-underline {
+  background: linear-gradient(180deg, #eff6ff 10%, #93c5fd 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Precision futuristic eyebrow badges */
+.z-eyebrow {
+  padding: 5px 12px 5px 10px;
+  border-radius: 999px;
+  background: rgba(15, 28, 58, 0.72);
+  border: 1px solid rgba(147, 197, 253, 0.24);
+  font-family: 'DM Mono', var(--font-sans);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  box-shadow: inset 0 1px 0 rgba(191, 219, 254, 0.2);
+}
+
+.z-eyebrow-dot {
+  border-radius: 999px;
+  background: #60a5fa;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.28);
+}
+
+/* Sleek modern pill buttons with specular top edge */
+.z-btn-primary,
+.z-btn-secondary,
+.z-btn-white {
+  border-radius: 999px;
+  padding: 14px 26px;
+}
+
+.z-btn-primary {
+  background: linear-gradient(180deg, #3b82f6 0%, #1d4ed8 100%);
+  border: 1px solid rgba(147, 197, 253, 0.45);
+  box-shadow:
+    0 14px 36px -12px rgba(37, 99, 235, 0.85),
+    inset 0 1px 0 rgba(255, 255, 255, 0.34);
+}
+
+.z-btn-secondary {
+  background: rgba(12, 22, 46, 0.68);
+  border: 1px solid rgba(147, 197, 253, 0.28);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+
+.z-btn-white {
+  background: linear-gradient(180deg, #ffffff 0%, #e2e8f0 100%);
+  color: #040814;
+  box-shadow: 0 12px 30px -12px rgba(255, 255, 255, 0.42);
+}
+
+/* Architectural specular glass surfaces across all sections */
+.z-card,
+.z-diag-banner,
+.z-founders-box,
+.z-showcase-stage,
+.z-cmp-wrap,
+.z-faq,
+.z-faq-chat {
+  background: linear-gradient(180deg, rgba(13, 24, 48, 0.86) 0%, rgba(8, 15, 32, 0.94) 100%);
+  border: 1px solid rgba(147, 197, 253, 0.2);
+  box-shadow:
+    0 24px 60px -30px rgba(0, 0, 0, 0.85),
+    inset 0 1px 0 rgba(191, 219, 254, 0.22);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* Upgraded sticky stacking cards with luminous cobalt top bevel */
+.z-stack-card {
+  background: linear-gradient(175deg, rgba(16, 29, 58, 0.96) 0%, rgba(8, 15, 33, 0.98) 100%);
+  border: 1px solid rgba(147, 197, 253, 0.26);
+  box-shadow:
+    0 -18px 42px rgba(4, 8, 20, 0.92),
+    0 20px 44px -24px rgba(0, 0, 0, 0.9),
+    inset 0 1px 0 rgba(147, 197, 253, 0.34);
+}
+
+.z-stack-card-final {
+  background: linear-gradient(135deg, #0f2557 0%, #1d4ed8 58%, #2563eb 100%);
+  border-color: rgba(147, 197, 253, 0.55);
+  box-shadow:
+    0 -18px 44px rgba(4, 8, 20, 0.92),
+    0 28px 64px -22px rgba(37, 99, 235, 0.85),
+    inset 0 1px 0 rgba(255, 255, 255, 0.4);
+}
+
+/* Feature showcase tabs: crisp futuristic active rail */
+.z-ftab {
+  background: rgba(9, 17, 36, 0.72);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  transition: border-color 180ms ease, background-color 180ms ease, transform 180ms var(--ease-out), box-shadow 180ms ease;
+}
+
+.z-ftab.is-active {
+  background: linear-gradient(135deg, rgba(20, 39, 82, 0.95) 0%, rgba(11, 22, 48, 0.98) 100%);
+  border-color: rgba(96, 165, 250, 0.65);
+  box-shadow:
+    0 18px 40px -22px rgba(37, 99, 235, 0.75),
+    inset 0 1px 0 rgba(191, 219, 254, 0.36);
+}
+
+.z-app-shot-wrap {
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid rgba(147, 197, 253, 0.22);
+  box-shadow: 0 24px 54px -22px rgba(0, 0, 0, 0.85);
+}
+
+/* Roadmap glowing cobalt nodes */
+.z-rm-dot {
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.24), 0 0 18px rgba(59, 130, 246, 0.55);
+}
+
+/* Pricing Month 1 spotlight card with subtle futuristic horizon glow */
+.z-m1-banner,
+.z-price-m1 {
+  background: linear-gradient(135deg, #0d214f 0%, #1d4ed8 60%, #1e40af 100%);
+  border: 1px solid rgba(147, 197, 253, 0.45);
+  box-shadow:
+    0 28px 72px -28px rgba(37, 99, 235, 0.85),
+    inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+/* Alternating subtle atmospheric section depth */
+main > .z-section:nth-of-type(even) {
+  background:
+    radial-gradient(640px 260px at 50% 0%, rgba(37, 99, 235, 0.08), transparent 72%),
+    var(--surface);
+}
+
+/* Subtle interactive hover lift on cards */
+@media (hover: hover) and (pointer: fine) {
+  .z-card:hover,
+  .z-faq:hover {
+    border-color: rgba(147, 197, 253, 0.42);
+    transform: translateY(-2px);
+    transition: transform 180ms var(--ease-out), border-color 180ms ease;
+  }
+  .z-ftab:hover:not(.is-active) {
+    border-color: rgba(147, 197, 253, 0.34);
+    background: rgba(14, 26, 54, 0.86);
+  }
+}
