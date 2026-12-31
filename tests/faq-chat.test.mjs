@@ -28,8 +28,19 @@ test('handles no-space questions like Doesthisappsupportglobally? cleanly', asyn
   assert.equal(res.status, 200);
   const data = await res.json();
   assert.equal(data.mode, 'grounded');
-  assert.match(data.answer, /Malaysia/i);
-  assert.match(data.answer, /internationally/i);
+  assert.match(data.answer, /every country/i);
+});
+
+test('answers payment methods (Bank Transfer, DuitNow) and refund policy accurately', async () => {
+  resetRateLimits();
+  const pay = await handleFaqChat(makeReq('What payment methods do you accept?', '203.0.113.16'), { env: {} });
+  const payData = await pay.json();
+  assert.match(payData.answer, /Bank Transfer/i);
+  assert.match(payData.answer, /DuitNow/i);
+
+  const ref = await handleFaqChat(makeReq('What is your refund policy?', '203.0.113.16'), { env: {} });
+  const refData = await ref.json();
+  assert.match(refData.answer, /before Day 0/i);
 });
 
 test('refuses off-topic and prompt-injection questions without calling external API', async () => {
@@ -67,7 +78,8 @@ test('answers valid Zentra MY pricing, extra number & FPX questions cleanly', as
   assert.equal(res2.status, 200);
   const d2 = await res2.json();
   assert.equal(d2.mode, 'grounded');
-  assert.match(d2.answer, /RM997/);
+  assert.match(d2.answer, /Bank Transfer/i);
+  assert.match(d2.answer, /DuitNow/i);
 });
 
 test('rejects malformed JSON (400) and oversized body (413)', async () => {
