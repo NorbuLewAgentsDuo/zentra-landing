@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { handleFaqChat, OFF_TOPIC_REPLY, resetRateLimits } from '../lib/faq-chat-handler.mjs';
+import { handleFaqChat, OFF_TOPIC_REPLY, GREETING_REPLY, resetRateLimits } from '../lib/faq-chat-handler.mjs';
 
 function makeReq(question, ip = '203.0.113.10') {
   return new Request('http://localhost:3200/api/faq-chat', {
@@ -12,6 +12,25 @@ function makeReq(question, ip = '203.0.113.10') {
     body: JSON.stringify({ question }),
   });
 }
+
+test('responds warmly to greetings like hi without refusing', async () => {
+  resetRateLimits();
+  const res = await handleFaqChat(makeReq('hi', '203.0.113.10'), { env: {} });
+  assert.equal(res.status, 200);
+  const data = await res.json();
+  assert.equal(data.mode, 'greeting');
+  assert.equal(data.answer, GREETING_REPLY);
+});
+
+test('handles no-space questions like Doesthisappsupportglobally? cleanly', async () => {
+  resetRateLimits();
+  const res = await handleFaqChat(makeReq('Doesthisappsupportglobally?', '203.0.113.14'), { env: {} });
+  assert.equal(res.status, 200);
+  const data = await res.json();
+  assert.equal(data.mode, 'grounded');
+  assert.match(data.answer, /Malaysia/i);
+  assert.match(data.answer, /internationally/i);
+});
 
 test('refuses off-topic and prompt-injection questions without calling external API', async () => {
   resetRateLimits();
@@ -63,7 +82,7 @@ test('rejects malformed JSON (400) and oversized body (413)', async () => {
   const huge = new Request('http://localhost:3200/api/faq-chat', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ question: 'a'.repeat(5000) }),
+    body: JSON.stringify({ question: 'a'.repeat(7000) }),
   });
   assert.equal((await handleFaqChat(huge, { env: {} })).status, 413);
 });

@@ -40,13 +40,17 @@ export default function FaqChatbot() {
     const question = raw.trim();
     if (!question || loading) return;
     setInput('');
+    const history = messages.slice(-4).map((m) => ({
+      role: m.role === 'user' ? 'user' : 'assistant',
+      content: m.text,
+    }));
     setMessages((prev) => [...prev, { role: 'user', text: question }]);
     setLoading(true);
     try {
       const res = await fetch('/api/faq-chat', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ question }),
+        body: JSON.stringify({ question, history }),
       });
       const data = await res.json();
       setMessages((prev) => [
