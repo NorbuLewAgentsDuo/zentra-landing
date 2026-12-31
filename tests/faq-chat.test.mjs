@@ -31,12 +31,14 @@ test('handles no-space questions like Doesthisappsupportglobally? cleanly', asyn
   assert.match(data.answer, /every country/i);
 });
 
-test('answers payment methods (Bank Transfer, DuitNow) and refund policy accurately', async () => {
+test('answers payment methods (Bank Transfer, DuitNow, Wise, Stripe) and refund policy accurately', async () => {
   resetRateLimits();
   const pay = await handleFaqChat(makeReq('What payment methods do you accept?', '203.0.113.16'), { env: {} });
   const payData = await pay.json();
   assert.match(payData.answer, /Bank Transfer/i);
   assert.match(payData.answer, /DuitNow/i);
+  assert.match(payData.answer, /Wise/i);
+  assert.match(payData.answer, /Stripe/i);
 
   const ref = await handleFaqChat(makeReq('What is your refund policy?', '203.0.113.16'), { env: {} });
   const refData = await ref.json();
