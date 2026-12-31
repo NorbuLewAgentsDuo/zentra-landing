@@ -1,6 +1,7 @@
 import { siteUrl } from '@/lib/config';
+import { WAVE_1_GUIDES } from '@/lib/seo-guides.mjs';
 
-const LAST_MODIFIED = '2026-12-29';
+const LAST_MODIFIED = '2026-12-31';
 
 // Only include real, indexable public pages.
 // Exclude redirect-only short links (/li, /th, /x, /ig, /bio, /web, /audit),
@@ -19,6 +20,12 @@ export default function sitemap() {
       changeFrequency: 'weekly',
       priority: 0.9,
     },
+    ...WAVE_1_GUIDES.map((g) => ({
+      url: `${siteUrl}/${g.slug}`,
+      lastModified: LAST_MODIFIED,
+      changeFrequency: 'weekly',
+      priority: 0.85,
+    })),
     {
       url: `${siteUrl}/privacy`,
       lastModified: LAST_MODIFIED,
