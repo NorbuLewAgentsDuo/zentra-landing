@@ -942,9 +942,8 @@ __CLIENT_FEEDBACK_SECTION__
         <a href="/whatsapp-auto-reply-malaysia" class="z-footer-link">WhatsApp AI auto-reply</a>
         <a href="/whatsapp-crm-malaysia" class="z-footer-link">WhatsApp CRM for SMEs</a>
         <a href="/meta-ads-whatsapp-leads-malaysia" class="z-footer-link">Meta ads lead follow-up</a>
-        <a href="/whatsapp-follow-up-clinics-malaysia" class="z-footer-link">For clinics</a>
-        <a href="/whatsapp-follow-up-home-services-malaysia" class="z-footer-link">For home services</a>
-        <a href="/whatsapp-follow-up-automotive-malaysia" class="z-footer-link">For automotive</a>
+        <a href="/whatsapp-voice-note-ai-malaysia" class="z-footer-link">Voice-note AI (EN/BM/中文)</a>
+        <a href="/whatsapp-follow-up-malaysia" class="z-footer-link" style="color:#fff; font-weight:600;">All 12 Malaysia guides &rarr;</a>
       </div>
       <div style="display:flex; flex-direction:column; gap:11px;">
         <div class="z-mono" style="font-size:11px; letter-spacing:0.14em; text-transform:uppercase; color:var(--text-body); margin-bottom:2px;">Start here</div>

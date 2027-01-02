@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { applyUrl, leakFinderUrl, siteUrl } from '@/lib/config';
+import { ALL_GUIDES } from '@/lib/seo-guides.mjs';
 
 const PAGE_PATH = '/whatsapp-follow-up-malaysia';
 const PAGE_URL = `${siteUrl}${PAGE_PATH}`;
@@ -549,6 +550,21 @@ export default function WhatsAppFollowUpMalaysiaPage() {
               </Link>
             </div>
           </div>
+
+          <section style={{ marginTop: 42, paddingTop: 28, borderTop: '1px solid var(--border)' }}>
+            <h2 style={h2Style}>All 12 Malaysia WhatsApp Guides</h2>
+            <p style={pStyle}>
+              Explore tailored WhatsApp follow-up, AI auto-reply, and industry playbooks for Malaysian businesses:
+            </p>
+            <div className="z-guide-related-grid">
+              {ALL_GUIDES.map((g) => (
+                <Link key={g.slug} href={`/${g.slug}`} className="z-card z-guide-related-card">
+                  <strong>{g.breadcrumb}</strong>
+                  <span>{g.shortTag}</span>
+                </Link>
+              ))}
+            </div>
+          </section>
         </div>
       </main>
 
