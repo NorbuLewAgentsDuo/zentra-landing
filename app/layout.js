@@ -5,9 +5,9 @@ import { siteUrl } from '@/lib/config';
 const rawClarityId = (process.env.NEXT_PUBLIC_CLARITY_ID || 'xfoiggn8mm').trim();
 const clarityId = /^[a-z0-9]+$/i.test(rawClarityId) ? rawClarityId : '';
 
-const defaultTitle = 'WhatsApp AI Follow-Up & Auto-Reply Malaysia · Zentra MY (RM997)';
+const defaultTitle = 'WhatsApp Automation & AI Reply Malaysia · Zentra MY (RM997)';
 const description =
-  'Done-for-you WhatsApp AI follow-up for Malaysian SMEs. Keep your WhatsApp Business app, auto-transcribe EN/BM/中文 voice notes, start in Approval Mode then 24/7 Autopilot. RM997 Month 1.';
+  'Done-for-you WhatsApp automation and AI reply for Malaysian businesses. Keep your WhatsApp Business app, read EN/BM/中文 voice notes, and follow up quiet leads automatically. RM997.';
 
 export const metadata = {
   metadataBase: new URL(siteUrl),
@@ -22,14 +22,15 @@ export const metadata = {
   publisher: 'ZENTRA MY ENTERPRISE',
   category: 'Business Services',
   keywords: [
-    'WhatsApp follow-up service Malaysia',
-    'WhatsApp AI auto reply Malaysia',
-    'WhatsApp automation Malaysia SME',
+    'WhatsApp automation',
+    'WhatsApp AI reply',
+    'WhatsApp auto reply',
+    'WhatsApp follow up',
+    'WhatsApp CRM',
+    'WhatsApp automation Malaysia',
+    'WhatsApp AI reply Malaysia',
     'WhatsApp Business CRM Malaysia',
-    'WhatsApp enquiry follow-up Malaysia',
-    'WhatsApp Coexistence Malaysia',
-    'WhatsApp voice note AI Malaysia',
-    'done-for-you WhatsApp follow-up',
+    'WhatsApp follow-up service Malaysia',
     'Zentra MY',
   ],
   alternates: {
